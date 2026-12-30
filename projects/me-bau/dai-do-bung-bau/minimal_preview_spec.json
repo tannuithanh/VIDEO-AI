@@ -1,0 +1,79 @@
+{
+  "durationSec": 3.0,
+  "fps": 30,
+  "autoTransitionSfx": false,
+  "showSafeZone": false,
+  "hook": null,
+  "words": [],
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 1.0,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 36.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.0,
+      "transitionIn": "none",
+      "label": "Minimal v2 1 · 2-font keyword"
+    },
+    {
+      "startSec": 1.0,
+      "endSec": 2.0,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 16.5,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.0,
+      "transitionIn": "none",
+      "label": "Minimal v2 2 · Bigger sleek 3D pointer",
+      "pointerCallout": {
+        "label": "Dây chéo chữ X",
+        "targetX": 525,
+        "targetY": 1285,
+        "labelX": 785,
+        "labelY": 1135,
+        "minimal": true,
+        "enable3D": true,
+        "delayFrames": 0
+      }
+    },
+    {
+      "startSec": 2.0,
+      "endSec": 3.0,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 30.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.0,
+      "transitionIn": "none",
+      "label": "Minimal v2 3 · Bigger 2-font CTA",
+      "callout": {
+        "styleVariant": "clean-minimal",
+        "mainLine": "Mẹ bầu nặng bụng nên thử",
+        "highlightWord": "nên thử",
+        "highlightFont": "PlayfairDisplay-Black.ttf",
+        "accentColor": "#FFE44D",
+        "top": 220,
+        "showCartBadge": true,
+        "cartLabel": "Bấm giỏ hàng góc trái"
+      }
+    }
+  ],
+  "keywordPops": [
+    {
+      "text": "Vải lưới đục lỗ thoáng khí",
+      "highlightWord": "đục lỗ",
+      "highlightFont": "DelaGothicOne-Regular.ttf",
+      "accentColor": "#FFE44D",
+      "atSec": 0.0,
+      "durationSec": 1.0,
+      "top": 1360,
+      "style": "clean-minimal"
+    }
+  ],
+  "sfx": []
+}

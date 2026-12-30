@@ -1,0 +1,58 @@
+{
+  "defaultChannel": null,
+  "requireChannelSelectionOnNewProject": true,
+  "channels": {
+    "me-bau": {
+      "id": "me-bau",
+      "name": "Kênh Mẹ Bầu / Mẹ & Bé (Kênh 1)",
+      "aliases": ["me-bau", "mẹ bầu", "me bau", "kenh 1", "kênh 1", "kênh chính"],
+      "theme": {
+        "mode": "rotate",
+        "fixedTextPreset": null,
+        "allowedPresets": ["honey", "peach", "rose", "sky-pop"],
+        "description": "Xoay vòng 4 preset (honey / peach / rose / sky-pop) theo nền footage, không lặp preset của video liền trước.",
+        "thumbnailStyle": "Mẫu 1 — Hồng Kem Pastel Căn Giữa"
+      },
+      "voice": {
+        "promptFile": "prompts/voice_me_bim_tiktok.txt",
+        "voiceName": "Kore",
+        "ttsPreset": "tiktok"
+      },
+      "paths": {
+        "projectsDir": "projects/me-bau",
+        "outputDir": "output/me-bau",
+        "thumbnailsDir": "thumbnails/me-bau"
+      }
+    },
+    "tan-rom-beo": {
+      "id": "tan-rom-beo",
+      "name": "Tân Ròm Beo (Kênh 2)",
+      "aliases": ["tan-rom-beo", "tân ròm beo", "tan rom beo", "kenh 2", "kênh 2"],
+      "theme": {
+        "mode": "fixed",
+        "fixedTextPreset": "pastel-pink",
+        "allowedPresets": ["pastel-pink"],
+        "description": "Chủ đề CỐ ĐỊNH màu Hồng Phấn (Pastel Pink) xuyên suốt Hook, Key Callout, KeywordPops, đồ họa sản phẩm (mũi tên 3D, bảng màu, đường đo, nút giỏ hàng) và Thumbnail.",
+        "palette": {
+          "gradientStops": ["#E05286", "#FF85B3", "#FFE3F0"],
+          "primary": "#FF85B3",
+          "deepAccent": "#E05286",
+          "softPastel": "#FFB3D1",
+          "blushLight": "#FFE3F0",
+          "thumbnailBg": "radial-gradient(circle at 50% 48%, #FFFFFF 0%, #FFE6F1 52%, #FFC9E1 100%)"
+        },
+        "thumbnailStyle": "Series Nhật Ký Của Tân: CỐ ĐỊNH Mẫu 5 — Trang Nhật Ký Dán Ảnh Hồng Phấn (pastel-journal-collage); Review sản phẩm: Hồng Phấn Pastel Căn Giữa (#FFFFFF -> #FFE6F1 -> #FFC9E1, chữ nhấn #E05286 / #FF85B3)"
+      },
+      "voice": {
+        "promptFile": "prompts/voice_tan_rom_beo.txt",
+        "voiceName": "Puck",
+        "ttsPreset": "tiktok"
+      },
+      "paths": {
+        "projectsDir": "projects/tan-rom-beo",
+        "outputDir": "output/tan-rom-beo",
+        "thumbnailsDir": "thumbnails/tan-rom-beo"
+      }
+    }
+  }
+}

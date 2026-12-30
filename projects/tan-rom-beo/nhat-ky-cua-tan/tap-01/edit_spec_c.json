@@ -1,0 +1,293 @@
+{
+  "channel": "tan-rom-beo",
+  "textPreset": "pastel-pink",
+  "durationSec": 28.02,
+  "fps": 30,
+  "storyboardDir": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-01/storyboard",
+  "autoTransitionSfx": false,
+  "showSafeZone": false,
+  "voiceover": {
+    "src": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-01/voice_v2.wav",
+    "volume": 1.0
+  },
+  "bgm": {
+    "src": "assets/bgm/bgm_warm_cute.mp3",
+    "volume": 0.14
+  },
+  "words": [],
+  "hook": {
+    "styleVariant": "clean-minimal",
+    "textPreset": "pastel-pink",
+    "line1Font": "Kanit-ExtraBoldItalic.ttf",
+    "line2Font": "Kanit-Black.ttf",
+    "line1Size": 50,
+    "line2Size": 64,
+    "top": 825,
+    "startSec": 0.0,
+    "endSec": 3.3,
+    "headlineLines": [
+      "Dậy sớm trước 5 giờ",
+      "LỜI NGUYÊN BUỔI SÁNG!"
+    ]
+  },
+  "keywordPops": [
+    {
+      "text": "4H40 SÁNG",
+      "highlightWord": "4H40",
+      "textPreset": "pastel-pink",
+      "atSec": 3.6,
+      "durationSec": 1.5,
+      "top": 1320,
+      "style": "clean-minimal"
+    },
+    {
+      "text": "CHÁO NÓNG CHO CON",
+      "highlightWord": "CHÁO NÓNG",
+      "textPreset": "pastel-pink",
+      "atSec": 9.2,
+      "durationSec": 1.25,
+      "top": 1320,
+      "style": "clean-minimal"
+    },
+    {
+      "text": "LẠNH RÉT CĂM CĂM",
+      "highlightWord": "LẠNH RÉT",
+      "textPreset": "pastel-pink",
+      "atSec": 11.1,
+      "durationSec": 1.5,
+      "top": 1320,
+      "style": "clean-minimal"
+    },
+    {
+      "text": "BÁNH MÌ HEO QUAY",
+      "highlightWord": "HEO QUAY",
+      "textPreset": "pastel-pink",
+      "atSec": 19.4,
+      "durationSec": 1.45,
+      "top": 1320,
+      "style": "clean-minimal"
+    }
+  ],
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 3.3,
+      "footageSrc": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-01/clips/hook_strips_4.mp4",
+      "footageStartSec": 0.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "zoom-out-reveal",
+      "transitionIn": "none",
+      "label": "Hook Mẫu 5 (4 dải VIDEO chạy đồng thời)"
+    },
+    {
+      "startSec": 3.3,
+      "endSec": 5.7,
+      "footageSrc": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-01/clips/img_9518.mp4",
+      "footageStartSec": 6.5,
+      "playbackRate": 1.4,
+      "footageVolume": 0.4,
+      "cameraMotion": "punch-in",
+      "transitionIn": "none",
+      "label": "4h40 xỏ giày chạy bộ"
+    },
+    {
+      "startSec": 5.7,
+      "endSec": 7.5,
+      "footageSrc": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-01/clips/img_9519.mp4",
+      "footageStartSec": 0.4,
+      "footageVolume": 0.4,
+      "cameraMotion": "pan-up",
+      "transitionIn": "none",
+      "label": "Bước chân ra đường chạy (trống chữ)"
+    },
+    {
+      "startSec": 7.5,
+      "endSec": 9.1,
+      "footageSrc": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-01/clips/img_9521.mp4",
+      "footageStartSec": 0.5,
+      "footageVolume": 0.15,
+      "cameraMotion": "breathing",
+      "transitionIn": "none",
+      "label": "Chạy bộ sáng sớm kèm Strava GPS",
+      "imageOverlay": {
+        "src": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-01/raw/IMG_9527.PNG",
+        "top": 60,
+        "left": 320,
+        "width": 440,
+        "opacity": 0.96
+      }
+    },
+    {
+      "startSec": 9.1,
+      "endSec": 10.6,
+      "footageSrc": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-01/clips/img_9528.mp4",
+      "footageStartSec": 0.5,
+      "footageVolume": 0.25,
+      "cameraMotion": "pan-up",
+      "transitionIn": "whip-left",
+      "transitionSfx": "whoosh_whip.wav",
+      "transitionSfxVolume": 0.28,
+      "label": "Ghé tiệm Cháo Súp Win Win mua cháo cho con"
+    },
+    {
+      "startSec": 10.6,
+      "endSec": 13.0,
+      "footageSrc": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-01/clips/img_9529.mp4",
+      "footageStartSec": 0.4,
+      "footageVolume": 0.35,
+      "cameraMotion": "punch-in",
+      "transitionIn": "none",
+      "label": "Chạy xe sáng sớm ngoài đường lạnh rét"
+    },
+    {
+      "startSec": 13.0,
+      "endSec": 14.6,
+      "footageSrc": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-01/clips/img_9530.mp4",
+      "footageStartSec": 2.0,
+      "footageVolume": 0.2,
+      "cameraMotion": "pan-left",
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 8,
+      "label": "Ghé quán cà phê quen (trống chữ)"
+    },
+    {
+      "startSec": 14.6,
+      "endSec": 16.5,
+      "footageSrc": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-01/clips/img_9531.mp4",
+      "footageStartSec": 0.6,
+      "footageVolume": 0.2,
+      "cameraMotion": "focus-zoom",
+      "focusOrigin": [
+        50,
+        48
+      ],
+      "transitionIn": "none",
+      "label": "Ly cà phê sữa đá cho vợ",
+      "callout": {
+        "mainLine": "Ghé mua ly cà phê",
+        "subLine": "Tặng vợ buổi sáng",
+        "highlightWord": "cà phê",
+        "textPreset": "pastel-pink",
+        "styleVariant": "clean-editorial",
+        "accentColor": "#FF85B3",
+        "subColor": "#FFE3F0",
+        "top": 230
+      }
+    },
+    {
+      "startSec": 16.5,
+      "endSec": 19.0,
+      "footageSrc": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-01/clips/img_9533.mp4",
+      "footageStartSec": 1.2,
+      "footageVolume": 0.15,
+      "cameraMotion": "breathing",
+      "transitionIn": "whip-right",
+      "transitionSfx": "whoosh_whip.wav",
+      "transitionSfxVolume": 0.28,
+      "label": "Tắm rửa xong đi làm (trống chữ)"
+    },
+    {
+      "startSec": 19.0,
+      "endSec": 21.1,
+      "footageSrc": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-01/clips/img_9536.mp4",
+      "footageStartSec": 0.4,
+      "footageVolume": 0.3,
+      "cameraMotion": "bounce-pop",
+      "transitionIn": "none",
+      "label": "Ăn vội ổ bánh mì heo quay"
+    },
+    {
+      "startSec": 21.1,
+      "endSec": 23.3,
+      "footageSrc": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-01/clips/img_9537.mp4",
+      "footageStartSec": 0.5,
+      "footageVolume": 0.25,
+      "cameraMotion": "punch-in",
+      "transitionIn": "none",
+      "label": "Uống thêm ly cà phê đen",
+      "callout": {
+        "mainLine": "Thêm ly cà phê đen",
+        "subLine": "Tỉnh táo vô làm việc",
+        "highlightWord": "cà phê đen",
+        "textPreset": "pastel-pink",
+        "styleVariant": "clean-editorial",
+        "accentColor": "#FF85B3",
+        "subColor": "#FFE3F0",
+        "top": 230
+      }
+    },
+    {
+      "startSec": 23.3,
+      "endSec": 25.9,
+      "footageSrc": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-01/clips/img_9538.mp4",
+      "footageStartSec": 0.8,
+      "footageVolume": 0.0,
+      "cameraMotion": "breathing",
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 8,
+      "label": "Ngồi bàn làm việc (trống chữ)"
+    },
+    {
+      "startSec": 25.9,
+      "endSec": 28.02,
+      "footageSrc": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-01/clips/img_9538.mp4",
+      "footageStartSec": 4.5,
+      "footageVolume": 0.0,
+      "cameraMotion": "zoom-out-reveal",
+      "transitionIn": "none",
+      "label": "Chốt Nhật Ký Của Tân tập 1",
+      "callout": {
+        "mainLine": "Nhật Ký Của Tân",
+        "subLine": "Hẹn cả nhà tập sau nha",
+        "highlightWord": "Tân",
+        "textPreset": "pastel-pink",
+        "styleVariant": "clean-editorial",
+        "accentColor": "#FF85B3",
+        "subColor": "#FFE3F0",
+        "top": 230
+      }
+    }
+  ],
+  "sfx": [
+    {
+      "file": "whoosh_swish_clean.wav",
+      "atSec": 0.0,
+      "volume": 0.56
+    },
+    {
+      "file": "ui_open_chime.wav",
+      "atSec": 0.75,
+      "volume": 0.5
+    },
+    {
+      "file": "reveal_cute_pyui.wav",
+      "atSec": 7.65,
+      "volume": 0.52
+    },
+    {
+      "file": "pop_bloop.wav",
+      "atSec": 9.2,
+      "volume": 0.5
+    },
+    {
+      "file": "ui_scifi_click.wav",
+      "atSec": 11.1,
+      "volume": 0.48
+    },
+    {
+      "file": "sparkle_magic.wav",
+      "atSec": 14.75,
+      "volume": 0.52
+    },
+    {
+      "file": "ding_message.wav",
+      "atSec": 19.4,
+      "volume": 0.5
+    },
+    {
+      "file": "ui_success_chime.wav",
+      "atSec": 26.05,
+      "volume": 0.52
+    }
+  ]
+}

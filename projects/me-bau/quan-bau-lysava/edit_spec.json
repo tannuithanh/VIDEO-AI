@@ -1,0 +1,234 @@
+{
+  "durationSec": 35.2,
+  "fps": 30,
+  "storyboardDir": "projects/me-bau/quan-bau-lysava/storyboard",
+  "autoTransitionSfx": false,
+  "showSafeZone": false,
+  "voiceover": {
+    "src": "projects/me-bau/quan-bau-lysava/voice_v2.wav",
+    "volume": 1.0
+  },
+  "bgm": {
+    "src": "assets/bgm/bgm_happy_shopping.mp3",
+    "volume": 0.14
+  },
+  "words": [],
+  "hook": {
+    "styleVariant": "kanit-marker",
+    "startSec": 0.0,
+    "endSec": 3.5,
+    "headlineLines": [
+      "GIÁ HỜI ĐANG SALE",
+      "TRANH THỦ KẺO HẾT!"
+    ],
+    "subtitle": "Đủ màu pastel xinh · Chốt ngay kẻo lỡ",
+    "pill2Bg": "#E11D48",
+    "pill2Color": "#FFFFFF",
+    "headlineFontSize": 66
+  },
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 3.5,
+      "footageSrc": "projects/me-bau/quan-bau-lysava/clips/quan_bau_moi.mp4",
+      "footageStartSec": 86.0,
+      "footageVolume": 0.0,
+      "playbackRate": 1.0,
+      "cameraMotion": "punch-in",
+      "motionIntensity": 1.0,
+      "transitionIn": "none",
+      "label": "Hook Mẫu 5 · Cười tươi giơ 2 màu"
+    },
+    {
+      "startSec": 3.5,
+      "endSec": 6.2,
+      "footageSrc": "projects/me-bau/quan-bau-lysava/clips/quan_bau_moi.mp4",
+      "footageStartSec": 1.5,
+      "footageVolume": 0.0,
+      "playbackRate": 1.0,
+      "cameraMotion": "zoom-out-reveal",
+      "transitionIn": "whip-right",
+      "transitionFrames": 10,
+      "label": "Chính diện mặc xanh pastel"
+    },
+    {
+      "startSec": 6.2,
+      "endSec": 9.2,
+      "footageSrc": "projects/me-bau/quan-bau-lysava/clips/quan_bau_moi.mp4",
+      "footageStartSec": 5.8,
+      "footageVolume": 0.0,
+      "playbackRate": 1.0,
+      "cameraMotion": "pan-up",
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 8,
+      "label": "Ôm bụng góc nghiêng"
+    },
+    {
+      "startSec": 9.2,
+      "endSec": 12.8,
+      "footageSrc": "projects/me-bau/quan-bau-lysava/clips/quan_bau_moi.mp4",
+      "footageStartSec": 20.5,
+      "footageVolume": 0.25,
+      "playbackRate": 1.0,
+      "cameraMotion": "focus-zoom",
+      "focusOrigin": [50, 72],
+      "transitionIn": "zoom-blur",
+      "transitionFrames": 10,
+      "label": "Kéo giãn cạp chéo dưới bụng",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "topLine": "THIẾT KẾ ĐẶC BIỆT",
+        "mainLine": "CẠP CHÉO CHỮ V",
+        "subLine": "Nằm dưới bụng · Không siết không hằn",
+        "accentColor": "#E11D48",
+        "top": 175,
+        "preset": "A"
+      }
+    },
+    {
+      "startSec": 12.8,
+      "endSec": 16.5,
+      "footageSrc": "projects/me-bau/quan-bau-lysava/clips/quan_bau_moi.mp4",
+      "footageStartSec": 26.8,
+      "footageVolume": 0.0,
+      "playbackRate": 1.0,
+      "cameraMotion": "breathing",
+      "transitionIn": "whip-left",
+      "transitionFrames": 10,
+      "label": "Giơ quần xám be chính diện"
+    },
+    {
+      "startSec": 16.5,
+      "endSec": 19.2,
+      "footageSrc": "projects/me-bau/quan-bau-lysava/clips/quan_bau_moi.mp4",
+      "footageStartSec": 13.8,
+      "footageVolume": 0.0,
+      "playbackRate": 1.0,
+      "cameraMotion": "pan-right",
+      "transitionIn": "whip-right",
+      "transitionFrames": 10,
+      "label": "Xoay ngang khoe form vòng 3",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "topLine": "KHÔNG LỘ VIỀN",
+        "mainLine": "GẤU LƯỢN SÓNG ÊM",
+        "subLine": "Ôm gọn vòng 3 · Mặc váy đầm tự tin",
+        "accentColor": "#0F172A",
+        "top": 175,
+        "preset": "B"
+      }
+    },
+    {
+      "startSec": 19.2,
+      "endSec": 21.5,
+      "footageSrc": "projects/me-bau/quan-bau-lysava/clips/quan_bau_moi.mp4",
+      "footageStartSec": 11.5,
+      "footageVolume": 0.25,
+      "playbackRate": 1.05,
+      "cameraMotion": "bounce-pop",
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 8,
+      "label": "Cận cảnh kéo viền gấu lượn sóng"
+    },
+    {
+      "startSec": 21.5,
+      "endSec": 24.4,
+      "footageSrc": "projects/me-bau/quan-bau-lysava/clips/quan_bau_moi.mp4",
+      "footageStartSec": 33.2,
+      "footageVolume": 0.35,
+      "playbackRate": 1.25,
+      "cameraMotion": "punch-in",
+      "transitionIn": "flash-white",
+      "transitionFrames": 8,
+      "label": "Kéo giãn vải gân tăm cực căng",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "topLine": "THỬ NGHIỆM THỰC TẾ",
+        "mainLine": "CO GIÃN 4 CHIỀU",
+        "subLine": "Vải gân tăm mềm mát · Thoáng khí",
+        "accentColor": "#E11D48",
+        "top": 175,
+        "preset": "A"
+      }
+    },
+    {
+      "startSec": 24.4,
+      "endSec": 27.3,
+      "footageSrc": "projects/me-bau/quan-bau-lysava/clips/quan_bau_moi.mp4",
+      "footageStartSec": 53.0,
+      "footageVolume": 0.25,
+      "playbackRate": 1.15,
+      "cameraMotion": "zoom-out-reveal",
+      "transitionIn": "whip-left",
+      "transitionFrames": 10,
+      "label": "Cười tươi kéo giãn ngang bụng"
+    },
+    {
+      "startSec": 27.3,
+      "endSec": 30.1,
+      "footageSrc": "projects/me-bau/quan-bau-lysava/clips/quan_bau_moi.mp4",
+      "footageStartSec": 70.0,
+      "footageVolume": 0.0,
+      "playbackRate": 1.0,
+      "cameraMotion": "pan-left",
+      "transitionIn": "whip-up",
+      "transitionFrames": 10,
+      "label": "Khoe 2 màu xám be & kem vàng",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "topLine": "BẢNG MÀU PASTEL",
+        "mainLine": "ĐỦ MÀU DỄ PHỐI",
+        "subLine": "Xám be · Kem vàng · Xanh pastel",
+        "accentColor": "#0F172A",
+        "top": 175,
+        "preset": "B"
+      }
+    },
+    {
+      "startSec": 30.1,
+      "endSec": 32.3,
+      "footageSrc": "projects/me-bau/quan-bau-lysava/clips/quan_bau_moi.mp4",
+      "footageStartSec": 79.2,
+      "footageVolume": 0.0,
+      "playbackRate": 1.0,
+      "cameraMotion": "breathing",
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 8,
+      "label": "Chồng 2 chiếc trước bụng so sánh"
+    },
+    {
+      "startSec": 32.3,
+      "endSec": 35.2,
+      "footageSrc": "projects/me-bau/quan-bau-lysava/clips/quan_bau_moi.mp4",
+      "footageStartSec": 87.6,
+      "footageVolume": 0.0,
+      "playbackRate": 1.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "zoom-blur",
+      "transitionFrames": 10,
+      "label": "CTA · Chỉ tay xuống giỏ hàng góc trái",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "topLine": "ĐANG GIẢM GIÁ HỜI",
+        "mainLine": "CHỐT LIỀN KẺO HẾT!",
+        "subLine": "Quần bầu LYSAVA · Nhanh tay kẻo lỡ",
+        "accentColor": "#E11D48",
+        "top": 175,
+        "preset": "A",
+        "showCartBadge": true,
+        "cartLabel": "Bấm giỏ hàng góc trái ↙"
+      }
+    }
+  ],
+  "sfx": [
+    { "file": "whoosh_zoom.wav", "atSec": 0.0, "volume": 0.56 },
+    { "file": "fx_money_kaching.wav", "atSec": 0.72, "volume": 0.54 },
+    { "file": "reveal_cute_pyui.wav", "atSec": 9.25, "volume": 0.52 },
+    { "file": "ding_message.wav", "atSec": 16.55, "volume": 0.50 },
+    { "file": "ui_scifi_click.wav", "atSec": 21.55, "volume": 0.48 },
+    { "file": "sparkle_magic.wav", "atSec": 27.35, "volume": 0.50 },
+    { "file": "ui_success_chime.wav", "atSec": 32.35, "volume": 0.54 }
+  ]
+}

@@ -1,0 +1,390 @@
+{
+  "durationSec": 46.1,
+  "fps": 30,
+  "storyboardDir": "projects/me-bau/tam-lot-san-dich/storyboard",
+  "voiceover": {
+    "src": "projects/me-bau/tam-lot-san-dich/voice_v2.wav",
+    "volume": 1.0
+  },
+  "bgm": {
+    "src": "assets/bgm/bgm_warm_cute.mp3",
+    "volume": 0.06
+  },
+  "words": [],
+  "hook": {
+    "styleVariant": "review-collage-anton",
+    "startSec": 0.0,
+    "endSec": 6.4,
+    "leadText": "mấy mẹ sinh rồi khen quá trời...",
+    "headlineLines": [
+      "TEST THẬT TẤM LÓT",
+      "CÓ ĐỈNH NHƯ LỜI ĐỒN?"
+    ],
+    "stickerFile": "icons/question_mark.svg",
+    "headlineFont": "Anton-Regular.ttf",
+    "subtitleFont": "Carattere-Regular.ttf",
+    "reviewCards": [
+      {
+        "username": "m** n**g",
+        "avatarBg": "#FFE0EC",
+        "avatarColor": "#C2185B",
+        "variantText": "WAI LADY 60×90cm",
+        "reviewText": "Thấm hút nhanh thiệt sự, sinh xong nằm trở mình thoải mái không lo tràn ga.",
+        "width": 740,
+        "rotateDeg": -4.6,
+        "top": 278,
+        "left": 68,
+        "zIndex": 1,
+        "atSec": 0.15,
+        "compact": true
+      },
+      {
+        "username": "t** h**h",
+        "avatarBg": "#E3F2FD",
+        "avatarColor": "#1565C0",
+        "variantText": "Gói 10 miếng",
+        "reviewText": "Bề mặt dập nổi 3D mềm mịn, không hầm bí, giá quá hời luôn ạ.",
+        "width": 730,
+        "rotateDeg": 3.2,
+        "top": 444,
+        "right": 64,
+        "zIndex": 2,
+        "atSec": 0.85,
+        "compact": true
+      },
+      {
+        "username": "h** l**n",
+        "avatarBg": "#FFF3E0",
+        "avatarColor": "#E65100",
+        "variantText": "60×90cm · 3D",
+        "reviewText": "Dùng dư còn tận dụng lót thay bỉm cho bé được luôn, siêu tiện!",
+        "width": 710,
+        "rotateDeg": -1.8,
+        "top": 604,
+        "left": 96,
+        "zIndex": 3,
+        "atSec": 1.55,
+        "compact": true
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 3.5,
+      "footageSrc": "projects/me-bau/tam-lot-san-dich/clips/IMG_9108.mp4",
+      "footageStartSec": 10.0,
+      "footageVolume": 0.0,
+      "playbackRate": 1.0,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Hook Mẫu 1 · Cận gói WAI LADY"
+    },
+    {
+      "startSec": 3.5,
+      "endSec": 6.6,
+      "footageSrc": "projects/me-bau/tam-lot-san-dich/clips/IMG_9109.mp4",
+      "footageStartSec": 0.5,
+      "footageVolume": 0.90,
+      "playbackRate": 1.25,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Xé túi mở gói (foley thật)"
+    },
+    {
+      "startSec": 6.6,
+      "endSec": 9.5,
+      "footageSrc": "projects/me-bau/tam-lot-san-dich/clips/IMG_9109.mp4",
+      "footageStartSec": 24.0,
+      "footageVolume": 0.55,
+      "playbackRate": 1.4,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Rút xấp 10 miếng dày dặn",
+      "callout": {
+        "topLine": "xé gói ra thấy liền...",
+        "mainLine": "1 GÓI 10 MIẾNG",
+        "subLine": "Dày dặn · Cầm chắc tay",
+        "accentColor": "#FFE44D",
+        "top": 195,
+        "preset": "A"
+      }
+    },
+    {
+      "startSec": 9.5,
+      "endSec": 12.1,
+      "footageSrc": "projects/me-bau/tam-lot-san-dich/clips/IMG_9109.mp4",
+      "footageStartSec": 52.0,
+      "footageVolume": 0.55,
+      "playbackRate": 1.3,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Xòe quạt kiểm độ dày",
+      "callout": {
+        "mainLine": "KHÔNG HỀ MỎNG DÍNH",
+        "subLine": "10 miếng đều dày & chắc",
+        "accentColor": "#FFE44D",
+        "top": 205,
+        "preset": "A"
+      }
+    },
+    {
+      "startSec": 12.1,
+      "endSec": 15.3,
+      "footageSrc": "projects/me-bau/tam-lot-san-dich/clips/IMG_9110.mp4",
+      "footageStartSec": 58.0,
+      "footageVolume": 0.45,
+      "playbackRate": 1.2,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Cận bề mặt dập nổi tổ ong 3D",
+      "callout": {
+        "topLine": "điểm mình ưng nhất...",
+        "mainLine": "DẬP NỔI 3D MỀM MỊN",
+        "subLine": "Sờ vào cực kỳ êm da",
+        "accentColor": "#FFE44D",
+        "sticker": "icons/sparkle_star.svg",
+        "top": 195,
+        "preset": "A"
+      }
+    },
+    {
+      "startSec": 15.3,
+      "endSec": 18.5,
+      "footageSrc": "projects/me-bau/tam-lot-san-dich/clips/IMG_9110.mp4",
+      "footageStartSec": 76.0,
+      "footageVolume": 0.45,
+      "playbackRate": 1.2,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Sờ mặt trên khô thoáng",
+      "callout": {
+        "mainLine": "THẤM HÚT SIÊU NHANH",
+        "subLine": "Không hầm bí · Không rít da",
+        "accentColor": "#FFE44D",
+        "top": 205,
+        "preset": "A"
+      }
+    },
+    {
+      "startSec": 18.5,
+      "endSec": 21.3,
+      "footageSrc": "projects/me-bau/tam-lot-san-dich/clips/IMG_9110.mp4",
+      "footageStartSec": 103.0,
+      "footageVolume": 0.55,
+      "playbackRate": 1.2,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Lật mặt đáy chống thấm",
+      "callout": {
+        "topLine": "lật ra mặt sau...",
+        "mainLine": "ĐÁY CHỐNG THẤM KÍN",
+        "subLine": "Ngăn tràn ra ngoài hiệu quả",
+        "accentColor": "#FFE44D",
+        "sticker": "icons/check_green.svg",
+        "top": 195,
+        "preset": "A"
+      }
+    },
+    {
+      "startSec": 21.3,
+      "endSec": 23.9,
+      "footageSrc": "projects/me-bau/tam-lot-san-dich/clips/IMG_9110.mp4",
+      "footageStartSec": 112.0,
+      "footageVolume": 0.55,
+      "playbackRate": 1.2,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Giữ ga giường sạch cả đêm",
+      "callout": {
+        "mainLine": "SẠCH BONG GA GIƯỜNG",
+        "subLine": "Không lo thấm ngược cả đêm",
+        "accentColor": "#FFE44D",
+        "top": 205,
+        "preset": "A"
+      }
+    },
+    {
+      "startSec": 23.9,
+      "endSec": 27.1,
+      "footageSrc": "projects/me-bau/tam-lot-san-dich/clips/IMG_8281.mp4",
+      "footageStartSec": 0.2,
+      "footageVolume": 0.0,
+      "playbackRate": 1.0,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Trải phẳng nguyên tấm 60×90",
+      "dimensionLines": {
+        "left": 64,
+        "right": 982,
+        "top": 208,
+        "bottom": 1525,
+        "widthLabel": "60 CM",
+        "heightLabel": "90 CM",
+        "color": "#FFE44D"
+      },
+      "callout": {
+        "topLine": "kích thước thực tế...",
+        "mainLine": "KHỔ LỚN 60×90 CM",
+        "subLine": "Rộng thênh thang trên giường",
+        "accentColor": "#FFE44D",
+        "top": 195,
+        "preset": "A"
+      }
+    },
+    {
+      "startSec": 27.1,
+      "endSec": 30.4,
+      "footageSrc": "projects/me-bau/tam-lot-san-dich/clips/IMG_8282.mp4",
+      "footageStartSec": 4.2,
+      "footageVolume": 0.0,
+      "playbackRate": 1.35,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Mẹ nằm xuống test thực tế",
+      "privacyBlur": {
+        "x": 450,
+        "y": 1455,
+        "toX": 450,
+        "toY": 1435,
+        "width": 310,
+        "height": 220,
+        "blurPx": 30,
+        "rotateDeg": -12
+      },
+      "callout": {
+        "mainLine": "TEST NẰM THỰC TẾ",
+        "subLine": "Gọn trọn trong tấm lót",
+        "accentColor": "#FFE44D",
+        "top": 195,
+        "preset": "A"
+      }
+    },
+    {
+      "startSec": 30.4,
+      "endSec": 33.6,
+      "footageSrc": "projects/me-bau/tam-lot-san-dich/clips/IMG_8282.mp4",
+      "footageStartSec": 9.6,
+      "footageVolume": 0.0,
+      "playbackRate": 1.35,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Lăn trở mình trái phải thoải mái",
+      "privacyBlur": {
+        "x": 380,
+        "y": 1390,
+        "toX": 395,
+        "toY": 1370,
+        "width": 310,
+        "height": 220,
+        "blurPx": 30,
+        "rotateDeg": -8
+      },
+      "callout": {
+        "mainLine": "TRỞ MÌNH THOẢI MÁI",
+        "subLine": "Ngủ đêm yên tâm hơn hẳn",
+        "accentColor": "#FFE44D",
+        "sticker": "icons/heart_cute.svg",
+        "top": 195,
+        "preset": "A"
+      }
+    },
+    {
+      "startSec": 33.6,
+      "endSec": 36.8,
+      "footageSrc": "projects/me-bau/tam-lot-san-dich/clips/IMG_9111.mp4",
+      "footageStartSec": 22.0,
+      "footageVolume": 0.35,
+      "playbackRate": 1.5,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Tận dụng lót thay bỉm cho bé",
+      "callout": {
+        "topLine": "dùng không hết thì...",
+        "mainLine": "LÓT THAY BỈM CHO BÉ",
+        "subLine": "Siêu tiện · Dùng được nhiều việc",
+        "accentColor": "#FFE44D",
+        "top": 195,
+        "preset": "A"
+      }
+    },
+    {
+      "startSec": 36.8,
+      "endSec": 39.9,
+      "footageSrc": "projects/me-bau/tam-lot-san-dich/clips/IMG_9111.mp4",
+      "footageStartSec": 70.0,
+      "footageVolume": 0.35,
+      "playbackRate": 1.6,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Xếp gọn không lãng phí",
+      "callout": {
+        "mainLine": "KHÔNG LÃNG PHÍ",
+        "subLine": "Tận dụng từng miếng một",
+        "accentColor": "#FFE44D",
+        "sticker": "icons/check_green.svg",
+        "top": 205,
+        "preset": "A"
+      }
+    },
+    {
+      "startSec": 39.9,
+      "endSec": 42.8,
+      "footageSrc": "projects/me-bau/tam-lot-san-dich/clips/IMG_9112.mp4",
+      "footageStartSec": 3.0,
+      "footageVolume": 0.0,
+      "playbackRate": 1.2,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Chỉ thông số 10 PCS · 60×90cm",
+      "magnifier": {
+        "focusX": 570,
+        "focusY": 1275,
+        "lensX": 555,
+        "lensY": 960,
+        "radius": 210,
+        "zoom": 2.0,
+        "handleAngleDeg": 42
+      },
+      "callout": {
+        "mainLine": "CHUẨN REVIEW 5 SAO",
+        "subLine": "WAI LADY · 10 miếng 60×90cm",
+        "accentColor": "#FFE44D",
+        "sticker": "icons/sparkle_star.svg",
+        "top": 195,
+        "preset": "A"
+      }
+    },
+    {
+      "startSec": 42.8,
+      "endSec": 46.1,
+      "footageSrc": "projects/me-bau/tam-lot-san-dich/clips/016e8e9853c54430bee4ca051d2cabdf.mp4",
+      "footageStartSec": 0.3,
+      "footageVolume": 0.0,
+      "playbackRate": 1.0,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "CTA mẹ cười cầm gói WAI LADY",
+      "callout": {
+        "topLine": "mẹ bầu sắp sinh...",
+        "mainLine": "CHỐT NGAY 1–2 GÓI",
+        "subLine": "Giỏ hàng góc trái màn hình nha!",
+        "accentColor": "#FFE44D",
+        "sticker": "icons/arrow_curve.svg",
+        "top": 180,
+        "preset": "A",
+        "showCartBadge": true,
+        "cartLabel": "Bấm giỏ hàng góc trái ↙"
+      }
+    }
+  ],
+  "sfx": [
+    { "file": "pop_bloop.wav", "atSec": 0.15, "volume": 0.42 },
+    { "file": "pop_bloop.wav", "atSec": 0.85, "volume": 0.42 },
+    { "file": "ding_message.wav", "atSec": 1.55, "volume": 0.42 },
+    { "file": "sparkle_magic.wav", "atSec": 12.1, "volume": 0.40 },
+    { "file": "whoosh_deep.wav", "atSec": 23.9, "volume": 0.42 },
+    { "file": "ding_message.wav", "atSec": 40.0, "volume": 0.45 },
+    { "file": "sparkle_magic.wav", "atSec": 42.9, "volume": 0.42 }
+  ]
+}

@@ -1,0 +1,60 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Dependencies & build caches
+**/node_modules/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.remotion/
+dist/
+build/
+out/
+*.log
+
+# Windows directory junctions inside Remotion public/
+apps/remotion/public/assets
+apps/remotion/public/output
+apps/remotion/public/projects
+
+# Video files everywhere (heavy)
+*.mp4
+*.MP4
+*.mov
+*.MOV
+*.avi
+*.mkv
+*.webm
+*.m4v
+*.flv
+*.wmv
+
+# Rendered video outputs
+output/
+
+# Heavy project media & generated frames/audio (keep scripts, specs, srt, md)
+projects/**/raw/
+projects/**/clips/
+projects/**/storyboard/
+projects/**/hooks/
+projects/**/hook_frames/
+projects/**/hook_previews/
+projects/**/thumbnails/
+projects/**/sheets/
+projects/**/ref/
+projects/**/*.wav
+projects/**/*.mp3
+projects/**/*.m4a
+projects/**/*.aac
+projects/**/*.png
+projects/**/*.jpg
+projects/**/*.jpeg
+projects/**/*.webp
+projects/**/*.gif
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini

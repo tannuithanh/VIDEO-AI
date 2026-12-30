@@ -1,0 +1,244 @@
+{
+  "durationSec": 49.9,
+  "fps": 30,
+  "storyboardDir": "projects/me-bau/khan-uot/storyboard",
+  "voiceover": {
+    "src": "projects/me-bau/khan-uot/voice_v2.wav",
+    "volume": 1.0
+  },
+  "bgm": {
+    "src": "assets/bgm/bgm_warm_cute.mp3",
+    "volume": 0.06
+  },
+  "words": [],
+  "hook": {
+    "styleVariant": "korean-glass",
+    "startSec": 0.0,
+    "endSec": 4.8,
+    "leadText": "cận cảnh thớ vải 45gsm...",
+    "headlineLines": [
+      "KHĂN ƯỚT GIÁ MỀM",
+      "CÓ BỊ MỎNG NHƯ LỜI ĐỒN?"
+    ],
+    "subtitle": "Kéo căng thực tế · Không đổ lông · Không rách",
+    "headlineFont": "Montserrat-Bold.ttf",
+    "subtitleFont": "AlexBrush-Regular.ttf"
+  },
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 4.8,
+      "footageSrc": "projects/me-bau/khan-uot/clips/flatlay.mp4",
+      "footageStartSec": 34.0,
+      "footageVolume": 0.3,
+      "playbackRate": 1.15,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Hook Mẫu 4 · Macro kéo giãn thớ vải 45gsm"
+    },
+    {
+      "startSec": 4.8,
+      "endSec": 8.0,
+      "footageSrc": "projects/me-bau/khan-uot/clips/flatlay.mp4",
+      "footageStartSec": 10.5,
+      "footageVolume": 0.65,
+      "playbackRate": 1.15,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Khui nắp bật Nano Tissue không mùi"
+    },
+    {
+      "startSec": 8.0,
+      "endSec": 11.8,
+      "footageSrc": "projects/me-bau/khan-uot/clips/flatlay.mp4",
+      "footageStartSec": 16.2,
+      "footageVolume": 0.78,
+      "playbackRate": 1.35,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Bóc tem giữ ẩm & rút từng tờ"
+    },
+    {
+      "startSec": 11.8,
+      "endSec": 15.6,
+      "footageSrc": "projects/me-bau/khan-uot/clips/than.mp4",
+      "footageStartSec": 71.2,
+      "footageVolume": 0.0,
+      "playbackRate": 1.1,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Kéo căng ngang · Đo 15×20cm",
+      "dimensionLines": {
+        "left": 115,
+        "right": 965,
+        "top": 785,
+        "bottom": 1225,
+        "widthLabel": "20 CM",
+        "heightLabel": "15 CM",
+        "color": "#38BDF8"
+      },
+      "callout": {
+        "styleVariant": "korean-glass",
+        "topLine": "kích thước thực tế...",
+        "mainLine": "VẢI RAYON 45GSM",
+        "subLine": "Khổ 15×20cm · Dày dặn chắc tay",
+        "top": 175,
+        "preset": "B"
+      }
+    },
+    {
+      "startSec": 15.6,
+      "endSec": 18.8,
+      "footageSrc": "projects/me-bau/khan-uot/clips/than.mp4",
+      "footageStartSec": 95.5,
+      "footageVolume": 0.0,
+      "playbackRate": 1.15,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Kéo mạnh 2 chiều không đổ lông"
+    },
+    {
+      "startSec": 18.8,
+      "endSec": 22.6,
+      "footageSrc": "projects/me-bau/khan-uot/clips/than.mp4",
+      "footageStartSec": 30.5,
+      "footageVolume": 0.0,
+      "playbackRate": 1.05,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Mở nắp ngửi sát mũi kiểm 0% mùi"
+    },
+    {
+      "startSec": 22.6,
+      "endSec": 26.4,
+      "footageSrc": "projects/me-bau/khan-uot/clips/than.mp4",
+      "footageStartSec": 3.5,
+      "footageVolume": 0.0,
+      "playbackRate": 1.05,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Chuẩn 4 KHÔNG an toàn",
+      "callout": {
+        "styleVariant": "korean-glass",
+        "mainLine": "CHUẨN 4 KHÔNG AN TOÀN",
+        "subLine": "Không cồn · Không Paraben\nKhông Formaldehyde · Không chất tẩy trắng",
+        "top": 185,
+        "preset": "B"
+      }
+    },
+    {
+      "startSec": 26.4,
+      "endSec": 30.5,
+      "footageSrc": "projects/me-bau/khan-uot/clips/than.mp4",
+      "footageStartSec": 52.0,
+      "footageVolume": 0.0,
+      "playbackRate": 1.1,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "100% nước RO tinh khiết"
+    },
+    {
+      "startSec": 30.5,
+      "endSec": 33.1,
+      "footageSrc": "projects/me-bau/khan-uot/clips/flatlay.mp4",
+      "footageStartSec": 49.5,
+      "footageVolume": 0.35,
+      "playbackRate": 1.25,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Test lau cổ tay mát dịu"
+    },
+    {
+      "startSec": 33.1,
+      "endSec": 35.6,
+      "footageSrc": "projects/me-bau/khan-uot/clips/flatlay.mp4",
+      "footageStartSec": 55.5,
+      "footageVolume": 0.35,
+      "playbackRate": 1.25,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Lau lòng bàn tay không nhờn rít"
+    },
+    {
+      "startSec": 35.6,
+      "endSec": 38.8,
+      "footageSrc": "projects/me-bau/khan-uot/clips/than.mp4",
+      "footageStartSec": 56.2,
+      "footageVolume": 0.0,
+      "playbackRate": 1.1,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Gói 80 + 40 = 120 tờ",
+      "callout": {
+        "styleVariant": "korean-glass",
+        "topLine": "ưu đãi siêu hời...",
+        "mainLine": "80 + 40 = 120 TỜ / GÓI",
+        "subLine": "Xài hoài không hết · Siêu tiết kiệm",
+        "top": 175,
+        "preset": "B"
+      }
+    },
+    {
+      "startSec": 38.8,
+      "endSec": 41.4,
+      "footageSrc": "projects/me-bau/khan-uot/clips/flatlay.mp4",
+      "footageStartSec": 1.5,
+      "footageVolume": 0.0,
+      "playbackRate": 1.15,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Dàn combo 5 gói Nano trên thảm kem"
+    },
+    {
+      "startSec": 41.4,
+      "endSec": 45.1,
+      "footageSrc": "projects/me-bau/khan-uot/clips/flatlay.mp4",
+      "footageStartSec": 65.5,
+      "footageVolume": 0.5,
+      "playbackRate": 1.15,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Tặng kèm gói nhỏ Tini 20 tờ",
+      "callout": {
+        "styleVariant": "korean-glass",
+        "topLine": "quà tặng kèm...",
+        "mainLine": "TẶNG KÈM TINI 20 TỜ",
+        "subLine": "Nhỏ gọn tiện bỏ giỏ đi sinh",
+        "top": 175,
+        "preset": "B"
+      }
+    },
+    {
+      "startSec": 45.1,
+      "endSec": 49.9,
+      "footageSrc": "projects/me-bau/khan-uot/clips/flatlay.mp4",
+      "footageStartSec": 68.5,
+      "footageVolume": 0.0,
+      "playbackRate": 1.0,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "CTA combo 5 gói Nano + Tini",
+      "callout": {
+        "styleVariant": "korean-glass",
+        "topLine": "mẹ bầu sắp sinh...",
+        "mainLine": "GOM NGAY COMBO DÙNG DẦN",
+        "subLine": "An toàn cho bé · Tiện cho cả nhà",
+        "top": 175,
+        "preset": "B",
+        "showCartBadge": true,
+        "cartLabel": "Bấm giỏ hàng góc trái ↙"
+      }
+    }
+  ],
+  "sfx": [
+    { "file": "tension_low_end.wav", "atSec": 0.05, "volume": 0.42 },
+    { "file": "unbox_box_open.wav", "atSec": 5.0, "volume": 0.50 },
+    { "file": "unbox_peel_tape.wav", "atSec": 8.1, "volume": 0.52 },
+    { "file": "whoosh_deep.wav", "atSec": 11.9, "volume": 0.46 },
+    { "file": "ding_message.wav", "atSec": 19.0, "volume": 0.48 },
+    { "file": "ui_button_crisp.wav", "atSec": 26.5, "volume": 0.48 },
+    { "file": "ding_message.wav", "atSec": 35.7, "volume": 0.48 },
+    { "file": "reveal_cute_pyui.wav", "atSec": 41.5, "volume": 0.54 },
+    { "file": "sparkle_magic.wav", "atSec": 45.2, "volume": 0.48 }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "durationSec": 35.5,
+  "fps": 30,
+  "storyboardDir": "projects/me-bau/co-rua-binh-sua-zaxion/storyboard",
+  "voiceover": {
+    "src": "projects/me-bau/co-rua-binh-sua-zaxion/voice_v2.wav",
+    "volume": 1.0
+  },
+  "bgm": {
+    "src": "assets/bgm/bgm_warm_cute.mp3",
+    "volume": 0.07
+  },
+  "words": [],
+  "hook": {
+    "styleVariant": "clean-editorial",
+    "startSec": 0.0,
+    "endSec": 3.5,
+    "leadText": "ĐI SINH · DU LỊCH · VỀ QUÊ",
+    "headlineLines": [
+      "1 HỘP NHỎ XÍU",
+      "CÂN ĐỦ 6 CÔNG DỤNG"
+    ],
+    "subtitle": "Gọn nhẹ trong túi bỉm · Lấy ra rửa liền",
+    "headlineFont": "BeVietnamPro-Black.ttf",
+    "subtitleFont": "BeVietnamPro-SemiBold.ttf"
+  },
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 3.5,
+      "footageSrc": "projects/me-bau/co-rua-binh-sua-zaxion/clips/hook_zaxion.mp4",
+      "footageStartSec": 11.9,
+      "footageVolume": 0.45,
+      "playbackRate": 1.0,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Hook Mẫu 4 · Bung nắp hộp bất ngờ",
+      "cameraMotion": "punch-in"
+    },
+    {
+      "startSec": 3.5,
+      "endSec": 6.2,
+      "footageSrc": "projects/me-bau/co-rua-binh-sua-zaxion/clips/hook_zaxion.mp4",
+      "footageStartSec": 17.6,
+      "footageVolume": 0.0,
+      "playbackRate": 1.05,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Đưa hộp mở sát cam khoe trọn bộ",
+      "cameraMotion": "linear"
+    },
+    {
+      "startSec": 6.2,
+      "endSec": 9.0,
+      "footageSrc": "projects/me-bau/co-rua-binh-sua-zaxion/clips/main_zaxion.mp4",
+      "footageStartSec": 35.2,
+      "footageVolume": 0.4,
+      "playbackRate": 1.15,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Thân cọ đã gài thẳng mượt xoay khoe đầu silicon",
+      "cameraMotion": "focus-zoom",
+      "focusOrigin": [
+        50,
+        52
+      ]
+    },
+    {
+      "startSec": 9.0,
+      "endSec": 11.8,
+      "footageSrc": "projects/me-bau/co-rua-binh-sua-zaxion/clips/main_zaxion.mp4",
+      "footageStartSec": 149.5,
+      "footageVolume": 0.45,
+      "playbackRate": 1.25,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Cọ thật bình Hegen",
+      "callout": {
+        "styleVariant": "editorial-nobox",
+        "topLine": "THỬ NGHIỆM THỰC TẾ",
+        "mainLine": "CỌ SẠCH SÂU ĐÁY BÌNH",
+        "subLine": "Đầu silicon mềm dẻo · Không trầy bình",
+        "top": 170,
+        "preset": "B"
+      },
+      "cameraMotion": "pan-right",
+      "transitionIn": "flash-white",
+      "transitionFrames": 12
+    },
+    {
+      "startSec": 11.8,
+      "endSec": 14.4,
+      "footageSrc": "projects/me-bau/co-rua-binh-sua-zaxion/clips/main_zaxion.mp4",
+      "footageStartSec": 155.0,
+      "footageVolume": 0.45,
+      "playbackRate": 1.15,
+      "zoomFrom": 1.02,
+      "zoomTo": 1.06,
+      "label": "Cận cảnh xoay cọ đáy bình Hegen",
+      "cameraMotion": "focus-zoom",
+      "focusOrigin": [
+        50,
+        60
+      ]
+    },
+    {
+      "startSec": 14.4,
+      "endSec": 17.5,
+      "footageSrc": "projects/me-bau/co-rua-binh-sua-zaxion/clips/main_zaxion.mp4",
+      "footageStartSec": 39.0,
+      "footageVolume": 0.4,
+      "playbackRate": 1.2,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Test lông silicon mềm dẻo",
+      "cameraMotion": "breathing"
+    },
+    {
+      "startSec": 17.5,
+      "endSec": 19.8,
+      "footageSrc": "projects/me-bau/co-rua-binh-sua-zaxion/clips/main_zaxion.mp4",
+      "footageStartSec": 43.2,
+      "footageVolume": 0.4,
+      "playbackRate": 1.25,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Cọ núm ti · Đủ 6 món",
+      "callout": {
+        "styleVariant": "editorial-nobox",
+        "topLine": "TRỌN BỘ 6 TRONG 1",
+        "mainLine": "ĐỦ 6 MÓN TRONG 1 HỘP",
+        "subLine": "Cọ bình · Cọ núm ti · Cọ ống hút\nBình chiết · Giá úp · Hộp đựng",
+        "top": 170,
+        "preset": "A"
+      },
+      "cameraMotion": "linear"
+    },
+    {
+      "startSec": 19.8,
+      "endSec": 22.2,
+      "footageSrc": "projects/me-bau/co-rua-binh-sua-zaxion/clips/main_zaxion.mp4",
+      "footageStartSec": 51.0,
+      "footageVolume": 0.4,
+      "playbackRate": 1.3,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Cọ ống hút gọn gàng",
+      "cameraMotion": "pan-left"
+    },
+    {
+      "startSec": 22.2,
+      "endSec": 25.5,
+      "footageSrc": "projects/me-bau/co-rua-binh-sua-zaxion/clips/main_zaxion.mp4",
+      "footageStartSec": 65.0,
+      "footageVolume": 0.58,
+      "playbackRate": 1.6,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "label": "Cắm 2 thanh giá úp bình",
+      "callout": {
+        "styleVariant": "editorial-nobox",
+        "topLine": "ĐIỂM ĂN TIỀN NHẤT",
+        "mainLine": "TÍCH HỢP GIÁ ÚP BÌNH",
+        "subLine": "Cắm gọn 2 thanh ngay trên hộp",
+        "top": 170,
+        "preset": "B"
+      },
+      "cameraMotion": "punch-in",
+      "transitionIn": "film-burn",
+      "transitionFrames": 14
+    },
+    {
+      "startSec": 25.5,
+      "endSec": 28.9,
+      "footageSrc": "projects/me-bau/co-rua-binh-sua-zaxion/clips/main_zaxion.mp4",
+      "footageStartSec": 182.0,
+      "footageVolume": 0.55,
+      "playbackRate": 1.25,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Úp bình Hegen ráo nước",
+      "cameraMotion": "zoom-out-reveal"
+    },
+    {
+      "startSec": 28.9,
+      "endSec": 32.1,
+      "footageSrc": "projects/me-bau/co-rua-binh-sua-zaxion/clips/main_zaxion.mp4",
+      "footageStartSec": 8.5,
+      "footageVolume": 0.45,
+      "playbackRate": 1.2,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Hộp nâu gấp gọn bỏ túi bỉm",
+      "callout": {
+        "styleVariant": "editorial-nobox",
+        "topLine": "ĐI SINH · DU LỊCH · VỀ QUÊ",
+        "mainLine": "GỌN NHẸ BỎ TÚI BỈM",
+        "subLine": "Khỏi ôm rổ cọ lỉnh kỉnh",
+        "top": 170,
+        "preset": "B"
+      },
+      "cameraMotion": "pan-right"
+    },
+    {
+      "startSec": 32.1,
+      "endSec": 35.5,
+      "footageSrc": "projects/me-bau/co-rua-binh-sua-zaxion/clips/hook_zaxion.mp4",
+      "footageStartSec": 5.5,
+      "footageVolume": 0.0,
+      "playbackRate": 1.05,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "CTA giỏ hàng góc trái",
+      "callout": {
+        "styleVariant": "editorial-nobox",
+        "topLine": "CỌ RỬA BÌNH GẤP GỌN ZAXION",
+        "mainLine": "SẮM NGAY 1 BỘ MẸ ƠI",
+        "top": 165,
+        "preset": "A",
+        "showCartBadge": true,
+        "cartLabel": "Bấm giỏ hàng góc trái ↙"
+      },
+      "cameraMotion": "bounce-pop",
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 12
+    }
+  ],
+  "sfx": [
+    {
+      "file": "whoosh_swish_clean.wav",
+      "atSec": 0.0,
+      "volume": 0.56
+    },
+    {
+      "file": "ui_open_chime.wav",
+      "atSec": 0.65,
+      "volume": 0.56
+    },
+    {
+      "file": "whoosh_movie_flash.wav",
+      "atSec": 8.9,
+      "volume": 0.54
+    },
+    {
+      "file": "ui_success_chime.wav",
+      "atSec": 17.45,
+      "volume": 0.56
+    },
+    {
+      "file": "sparkle_magic.wav",
+      "atSec": 25.55,
+      "volume": 0.54
+    },
+    {
+      "file": "fx_money_kaching.wav",
+      "atSec": 32.15,
+      "volume": 0.58
+    }
+  ],
+  "autoTransitionSfx": false
+}

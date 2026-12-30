@@ -1,0 +1,1320 @@
+{
+  "audio": "D:\\ai-remotion\\episodes\\dai-do-bung-bau\\voice_v2.wav",
+  "model": "small",
+  "language": "vi",
+  "text": "Bầu 28 tuần mà, tăng tới 18 ký, mấy mẹ có sợ cái bụng bị trì xuống đi đứng nặng nèo? Trộm vía từ này tôi đeo cái đai đỡ bụng bầu này, chỉ cần xỏ dây qua vai, rồi dáng gọn dưới bụng là thấy nâng đỡ hẳn luôn. Vì sau có dây chéo chữ ít, chia lực đều lên vai với lưng, không có bị đau e ẩm như trước nữa. Chất vải thì mềm, đục lỗ thoáng kháy, nên đeo lâu cũng không biết nóng đâu nha, miễn dáng lại chắc nịch. Giờ tôi đi cầu thang hay ngồi nghỉ ngơi, đeo thấy nhẹ tinh, gọn gan thoải mái cực kỳ. Mẹ nào bụng nặng sớm thì nhất định phải thử em này nha.",
+  "words": [
+    {
+      "word": "Bầu",
+      "start": 0.0,
+      "end": 0.34
+    },
+    {
+      "word": "28",
+      "start": 0.34,
+      "end": 0.88
+    },
+    {
+      "word": "tuần",
+      "start": 0.88,
+      "end": 1.26
+    },
+    {
+      "word": "mà,",
+      "start": 1.26,
+      "end": 1.48
+    },
+    {
+      "word": "tăng",
+      "start": 1.82,
+      "end": 1.96
+    },
+    {
+      "word": "tới",
+      "start": 1.96,
+      "end": 2.06
+    },
+    {
+      "word": "18",
+      "start": 2.06,
+      "end": 2.42
+    },
+    {
+      "word": "ký,",
+      "start": 2.42,
+      "end": 2.72
+    },
+    {
+      "word": "mấy",
+      "start": 3.2,
+      "end": 3.32
+    },
+    {
+      "word": "mẹ",
+      "start": 3.32,
+      "end": 3.46
+    },
+    {
+      "word": "có",
+      "start": 3.46,
+      "end": 3.58
+    },
+    {
+      "word": "sợ",
+      "start": 3.58,
+      "end": 3.8
+    },
+    {
+      "word": "cái",
+      "start": 3.8,
+      "end": 3.94
+    },
+    {
+      "word": "bụng",
+      "start": 3.94,
+      "end": 4.14
+    },
+    {
+      "word": "bị",
+      "start": 4.14,
+      "end": 4.26
+    },
+    {
+      "word": "trì",
+      "start": 4.26,
+      "end": 4.54
+    },
+    {
+      "word": "xuống",
+      "start": 4.54,
+      "end": 4.88
+    },
+    {
+      "word": "đi",
+      "start": 4.88,
+      "end": 5.2
+    },
+    {
+      "word": "đứng",
+      "start": 5.2,
+      "end": 5.38
+    },
+    {
+      "word": "nặng",
+      "start": 5.38,
+      "end": 5.6
+    },
+    {
+      "word": "nèo?",
+      "start": 5.6,
+      "end": 5.94
+    },
+    {
+      "word": "Trộm",
+      "start": 6.44,
+      "end": 6.84
+    },
+    {
+      "word": "vía",
+      "start": 6.84,
+      "end": 7.08
+    },
+    {
+      "word": "từ",
+      "start": 7.08,
+      "end": 7.34
+    },
+    {
+      "word": "này",
+      "start": 7.34,
+      "end": 7.5
+    },
+    {
+      "word": "tôi",
+      "start": 7.5,
+      "end": 7.66
+    },
+    {
+      "word": "đeo",
+      "start": 7.66,
+      "end": 7.86
+    },
+    {
+      "word": "cái",
+      "start": 7.86,
+      "end": 7.94
+    },
+    {
+      "word": "đai",
+      "start": 7.94,
+      "end": 8.1
+    },
+    {
+      "word": "đỡ",
+      "start": 8.1,
+      "end": 8.24
+    },
+    {
+      "word": "bụng",
+      "start": 8.24,
+      "end": 8.44
+    },
+    {
+      "word": "bầu",
+      "start": 8.44,
+      "end": 8.6
+    },
+    {
+      "word": "này,",
+      "start": 8.6,
+      "end": 8.82
+    },
+    {
+      "word": "chỉ",
+      "start": 9.24,
+      "end": 9.42
+    },
+    {
+      "word": "cần",
+      "start": 9.42,
+      "end": 9.62
+    },
+    {
+      "word": "xỏ",
+      "start": 9.62,
+      "end": 10.0
+    },
+    {
+      "word": "dây",
+      "start": 10.0,
+      "end": 10.22
+    },
+    {
+      "word": "qua",
+      "start": 10.22,
+      "end": 10.38
+    },
+    {
+      "word": "vai,",
+      "start": 10.38,
+      "end": 10.66
+    },
+    {
+      "word": "rồi",
+      "start": 10.98,
+      "end": 11.14
+    },
+    {
+      "word": "dáng",
+      "start": 11.14,
+      "end": 11.4
+    },
+    {
+      "word": "gọn",
+      "start": 11.4,
+      "end": 11.58
+    },
+    {
+      "word": "dưới",
+      "start": 11.58,
+      "end": 11.76
+    },
+    {
+      "word": "bụng",
+      "start": 11.76,
+      "end": 12.0
+    },
+    {
+      "word": "là",
+      "start": 12.0,
+      "end": 12.44
+    },
+    {
+      "word": "thấy",
+      "start": 12.44,
+      "end": 12.6
+    },
+    {
+      "word": "nâng",
+      "start": 12.6,
+      "end": 12.8
+    },
+    {
+      "word": "đỡ",
+      "start": 12.8,
+      "end": 13.0
+    },
+    {
+      "word": "hẳn",
+      "start": 13.0,
+      "end": 13.22
+    },
+    {
+      "word": "luôn.",
+      "start": 13.22,
+      "end": 13.44
+    },
+    {
+      "word": "Vì",
+      "start": 14.04,
+      "end": 14.14
+    },
+    {
+      "word": "sau",
+      "start": 14.14,
+      "end": 14.36
+    },
+    {
+      "word": "có",
+      "start": 14.36,
+      "end": 14.54
+    },
+    {
+      "word": "dây",
+      "start": 14.54,
+      "end": 14.7
+    },
+    {
+      "word": "chéo",
+      "start": 14.7,
+      "end": 14.92
+    },
+    {
+      "word": "chữ",
+      "start": 14.92,
+      "end": 15.1
+    },
+    {
+      "word": "ít,",
+      "start": 15.1,
+      "end": 15.3
+    },
+    {
+      "word": "chia",
+      "start": 15.62,
+      "end": 15.76
+    },
+    {
+      "word": "lực",
+      "start": 15.76,
+      "end": 15.96
+    },
+    {
+      "word": "đều",
+      "start": 15.96,
+      "end": 16.24
+    },
+    {
+      "word": "lên",
+      "start": 16.24,
+      "end": 16.4
+    },
+    {
+      "word": "vai",
+      "start": 16.4,
+      "end": 16.62
+    },
+    {
+      "word": "với",
+      "start": 16.62,
+      "end": 16.76
+    },
+    {
+      "word": "lưng,",
+      "start": 16.76,
+      "end": 16.96
+    },
+    {
+      "word": "không",
+      "start": 17.32,
+      "end": 17.48
+    },
+    {
+      "word": "có",
+      "start": 17.48,
+      "end": 17.64
+    },
+    {
+      "word": "bị",
+      "start": 17.64,
+      "end": 17.74
+    },
+    {
+      "word": "đau",
+      "start": 17.74,
+      "end": 17.92
+    },
+    {
+      "word": "e",
+      "start": 17.92,
+      "end": 18.1
+    },
+    {
+      "word": "ẩm",
+      "start": 18.1,
+      "end": 18.32
+    },
+    {
+      "word": "như",
+      "start": 18.32,
+      "end": 18.46
+    },
+    {
+      "word": "trước",
+      "start": 18.46,
+      "end": 18.66
+    },
+    {
+      "word": "nữa.",
+      "start": 18.66,
+      "end": 18.88
+    },
+    {
+      "word": "Chất",
+      "start": 19.48,
+      "end": 19.7
+    },
+    {
+      "word": "vải",
+      "start": 19.7,
+      "end": 19.94
+    },
+    {
+      "word": "thì",
+      "start": 19.94,
+      "end": 20.12
+    },
+    {
+      "word": "mềm,",
+      "start": 20.12,
+      "end": 20.54
+    },
+    {
+      "word": "đục",
+      "start": 20.74,
+      "end": 20.86
+    },
+    {
+      "word": "lỗ",
+      "start": 20.86,
+      "end": 21.06
+    },
+    {
+      "word": "thoáng",
+      "start": 21.06,
+      "end": 21.28
+    },
+    {
+      "word": "kháy,",
+      "start": 21.28,
+      "end": 21.58
+    },
+    {
+      "word": "nên",
+      "start": 21.86,
+      "end": 22.02
+    },
+    {
+      "word": "đeo",
+      "start": 22.02,
+      "end": 22.22
+    },
+    {
+      "word": "lâu",
+      "start": 22.22,
+      "end": 22.4
+    },
+    {
+      "word": "cũng",
+      "start": 22.4,
+      "end": 22.56
+    },
+    {
+      "word": "không",
+      "start": 22.56,
+      "end": 22.74
+    },
+    {
+      "word": "biết",
+      "start": 22.74,
+      "end": 22.88
+    },
+    {
+      "word": "nóng",
+      "start": 22.88,
+      "end": 23.08
+    },
+    {
+      "word": "đâu",
+      "start": 23.08,
+      "end": 23.2
+    },
+    {
+      "word": "nha,",
+      "start": 23.2,
+      "end": 23.44
+    },
+    {
+      "word": "miễn",
+      "start": 23.84,
+      "end": 24.06
+    },
+    {
+      "word": "dáng",
+      "start": 24.06,
+      "end": 24.3
+    },
+    {
+      "word": "lại",
+      "start": 24.3,
+      "end": 24.44
+    },
+    {
+      "word": "chắc",
+      "start": 24.44,
+      "end": 24.66
+    },
+    {
+      "word": "nịch.",
+      "start": 24.66,
+      "end": 24.84
+    },
+    {
+      "word": "Giờ",
+      "start": 24.84,
+      "end": 25.58
+    },
+    {
+      "word": "tôi",
+      "start": 25.58,
+      "end": 25.7
+    },
+    {
+      "word": "đi",
+      "start": 25.7,
+      "end": 25.82
+    },
+    {
+      "word": "cầu",
+      "start": 25.82,
+      "end": 26.02
+    },
+    {
+      "word": "thang",
+      "start": 26.02,
+      "end": 26.32
+    },
+    {
+      "word": "hay",
+      "start": 26.32,
+      "end": 26.46
+    },
+    {
+      "word": "ngồi",
+      "start": 26.46,
+      "end": 26.66
+    },
+    {
+      "word": "nghỉ",
+      "start": 26.66,
+      "end": 26.82
+    },
+    {
+      "word": "ngơi,",
+      "start": 26.82,
+      "end": 27.12
+    },
+    {
+      "word": "đeo",
+      "start": 27.48,
+      "end": 27.62
+    },
+    {
+      "word": "thấy",
+      "start": 27.62,
+      "end": 27.72
+    },
+    {
+      "word": "nhẹ",
+      "start": 27.72,
+      "end": 28.0
+    },
+    {
+      "word": "tinh,",
+      "start": 28.0,
+      "end": 28.22
+    },
+    {
+      "word": "gọn",
+      "start": 28.62,
+      "end": 28.76
+    },
+    {
+      "word": "gan",
+      "start": 28.76,
+      "end": 28.98
+    },
+    {
+      "word": "thoải",
+      "start": 28.98,
+      "end": 29.16
+    },
+    {
+      "word": "mái",
+      "start": 29.16,
+      "end": 29.38
+    },
+    {
+      "word": "cực",
+      "start": 29.38,
+      "end": 29.58
+    },
+    {
+      "word": "kỳ.",
+      "start": 29.58,
+      "end": 29.76
+    },
+    {
+      "word": "Mẹ",
+      "start": 30.18,
+      "end": 30.48
+    },
+    {
+      "word": "nào",
+      "start": 30.48,
+      "end": 30.62
+    },
+    {
+      "word": "bụng",
+      "start": 30.62,
+      "end": 30.84
+    },
+    {
+      "word": "nặng",
+      "start": 30.84,
+      "end": 31.04
+    },
+    {
+      "word": "sớm",
+      "start": 31.04,
+      "end": 31.34
+    },
+    {
+      "word": "thì",
+      "start": 31.34,
+      "end": 31.48
+    },
+    {
+      "word": "nhất",
+      "start": 31.48,
+      "end": 31.72
+    },
+    {
+      "word": "định",
+      "start": 31.72,
+      "end": 31.94
+    },
+    {
+      "word": "phải",
+      "start": 31.94,
+      "end": 32.04
+    },
+    {
+      "word": "thử",
+      "start": 32.04,
+      "end": 32.18
+    },
+    {
+      "word": "em",
+      "start": 32.18,
+      "end": 32.36
+    },
+    {
+      "word": "này",
+      "start": 32.36,
+      "end": 32.52
+    },
+    {
+      "word": "nha.",
+      "start": 32.52,
+      "end": 32.74
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 5.94,
+      "text": "Bầu 28 tuần mà, tăng tới 18 ký, mấy mẹ có sợ cái bụng bị trì xuống đi đứng nặng nèo?",
+      "words": [
+        {
+          "word": "Bầu",
+          "start": 0.0,
+          "end": 0.34
+        },
+        {
+          "word": "28",
+          "start": 0.34,
+          "end": 0.88
+        },
+        {
+          "word": "tuần",
+          "start": 0.88,
+          "end": 1.26
+        },
+        {
+          "word": "mà,",
+          "start": 1.26,
+          "end": 1.48
+        },
+        {
+          "word": "tăng",
+          "start": 1.82,
+          "end": 1.96
+        },
+        {
+          "word": "tới",
+          "start": 1.96,
+          "end": 2.06
+        },
+        {
+          "word": "18",
+          "start": 2.06,
+          "end": 2.42
+        },
+        {
+          "word": "ký,",
+          "start": 2.42,
+          "end": 2.72
+        },
+        {
+          "word": "mấy",
+          "start": 3.2,
+          "end": 3.32
+        },
+        {
+          "word": "mẹ",
+          "start": 3.32,
+          "end": 3.46
+        },
+        {
+          "word": "có",
+          "start": 3.46,
+          "end": 3.58
+        },
+        {
+          "word": "sợ",
+          "start": 3.58,
+          "end": 3.8
+        },
+        {
+          "word": "cái",
+          "start": 3.8,
+          "end": 3.94
+        },
+        {
+          "word": "bụng",
+          "start": 3.94,
+          "end": 4.14
+        },
+        {
+          "word": "bị",
+          "start": 4.14,
+          "end": 4.26
+        },
+        {
+          "word": "trì",
+          "start": 4.26,
+          "end": 4.54
+        },
+        {
+          "word": "xuống",
+          "start": 4.54,
+          "end": 4.88
+        },
+        {
+          "word": "đi",
+          "start": 4.88,
+          "end": 5.2
+        },
+        {
+          "word": "đứng",
+          "start": 5.2,
+          "end": 5.38
+        },
+        {
+          "word": "nặng",
+          "start": 5.38,
+          "end": 5.6
+        },
+        {
+          "word": "nèo?",
+          "start": 5.6,
+          "end": 5.94
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 6.44,
+      "end": 13.44,
+      "text": "Trộm vía từ này tôi đeo cái đai đỡ bụng bầu này, chỉ cần xỏ dây qua vai, rồi dáng gọn dưới bụng là thấy nâng đỡ hẳn luôn.",
+      "words": [
+        {
+          "word": "Trộm",
+          "start": 6.44,
+          "end": 6.84
+        },
+        {
+          "word": "vía",
+          "start": 6.84,
+          "end": 7.08
+        },
+        {
+          "word": "từ",
+          "start": 7.08,
+          "end": 7.34
+        },
+        {
+          "word": "này",
+          "start": 7.34,
+          "end": 7.5
+        },
+        {
+          "word": "tôi",
+          "start": 7.5,
+          "end": 7.66
+        },
+        {
+          "word": "đeo",
+          "start": 7.66,
+          "end": 7.86
+        },
+        {
+          "word": "cái",
+          "start": 7.86,
+          "end": 7.94
+        },
+        {
+          "word": "đai",
+          "start": 7.94,
+          "end": 8.1
+        },
+        {
+          "word": "đỡ",
+          "start": 8.1,
+          "end": 8.24
+        },
+        {
+          "word": "bụng",
+          "start": 8.24,
+          "end": 8.44
+        },
+        {
+          "word": "bầu",
+          "start": 8.44,
+          "end": 8.6
+        },
+        {
+          "word": "này,",
+          "start": 8.6,
+          "end": 8.82
+        },
+        {
+          "word": "chỉ",
+          "start": 9.24,
+          "end": 9.42
+        },
+        {
+          "word": "cần",
+          "start": 9.42,
+          "end": 9.62
+        },
+        {
+          "word": "xỏ",
+          "start": 9.62,
+          "end": 10.0
+        },
+        {
+          "word": "dây",
+          "start": 10.0,
+          "end": 10.22
+        },
+        {
+          "word": "qua",
+          "start": 10.22,
+          "end": 10.38
+        },
+        {
+          "word": "vai,",
+          "start": 10.38,
+          "end": 10.66
+        },
+        {
+          "word": "rồi",
+          "start": 10.98,
+          "end": 11.14
+        },
+        {
+          "word": "dáng",
+          "start": 11.14,
+          "end": 11.4
+        },
+        {
+          "word": "gọn",
+          "start": 11.4,
+          "end": 11.58
+        },
+        {
+          "word": "dưới",
+          "start": 11.58,
+          "end": 11.76
+        },
+        {
+          "word": "bụng",
+          "start": 11.76,
+          "end": 12.0
+        },
+        {
+          "word": "là",
+          "start": 12.0,
+          "end": 12.44
+        },
+        {
+          "word": "thấy",
+          "start": 12.44,
+          "end": 12.6
+        },
+        {
+          "word": "nâng",
+          "start": 12.6,
+          "end": 12.8
+        },
+        {
+          "word": "đỡ",
+          "start": 12.8,
+          "end": 13.0
+        },
+        {
+          "word": "hẳn",
+          "start": 13.0,
+          "end": 13.22
+        },
+        {
+          "word": "luôn.",
+          "start": 13.22,
+          "end": 13.44
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 14.04,
+      "end": 18.88,
+      "text": "Vì sau có dây chéo chữ ít, chia lực đều lên vai với lưng, không có bị đau e ẩm như trước nữa.",
+      "words": [
+        {
+          "word": "Vì",
+          "start": 14.04,
+          "end": 14.14
+        },
+        {
+          "word": "sau",
+          "start": 14.14,
+          "end": 14.36
+        },
+        {
+          "word": "có",
+          "start": 14.36,
+          "end": 14.54
+        },
+        {
+          "word": "dây",
+          "start": 14.54,
+          "end": 14.7
+        },
+        {
+          "word": "chéo",
+          "start": 14.7,
+          "end": 14.92
+        },
+        {
+          "word": "chữ",
+          "start": 14.92,
+          "end": 15.1
+        },
+        {
+          "word": "ít,",
+          "start": 15.1,
+          "end": 15.3
+        },
+        {
+          "word": "chia",
+          "start": 15.62,
+          "end": 15.76
+        },
+        {
+          "word": "lực",
+          "start": 15.76,
+          "end": 15.96
+        },
+        {
+          "word": "đều",
+          "start": 15.96,
+          "end": 16.24
+        },
+        {
+          "word": "lên",
+          "start": 16.24,
+          "end": 16.4
+        },
+        {
+          "word": "vai",
+          "start": 16.4,
+          "end": 16.62
+        },
+        {
+          "word": "với",
+          "start": 16.62,
+          "end": 16.76
+        },
+        {
+          "word": "lưng,",
+          "start": 16.76,
+          "end": 16.96
+        },
+        {
+          "word": "không",
+          "start": 17.32,
+          "end": 17.48
+        },
+        {
+          "word": "có",
+          "start": 17.48,
+          "end": 17.64
+        },
+        {
+          "word": "bị",
+          "start": 17.64,
+          "end": 17.74
+        },
+        {
+          "word": "đau",
+          "start": 17.74,
+          "end": 17.92
+        },
+        {
+          "word": "e",
+          "start": 17.92,
+          "end": 18.1
+        },
+        {
+          "word": "ẩm",
+          "start": 18.1,
+          "end": 18.32
+        },
+        {
+          "word": "như",
+          "start": 18.32,
+          "end": 18.46
+        },
+        {
+          "word": "trước",
+          "start": 18.46,
+          "end": 18.66
+        },
+        {
+          "word": "nữa.",
+          "start": 18.66,
+          "end": 18.88
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 19.48,
+      "end": 24.84,
+      "text": "Chất vải thì mềm, đục lỗ thoáng kháy, nên đeo lâu cũng không biết nóng đâu nha, miễn dáng lại chắc nịch.",
+      "words": [
+        {
+          "word": "Chất",
+          "start": 19.48,
+          "end": 19.7
+        },
+        {
+          "word": "vải",
+          "start": 19.7,
+          "end": 19.94
+        },
+        {
+          "word": "thì",
+          "start": 19.94,
+          "end": 20.12
+        },
+        {
+          "word": "mềm,",
+          "start": 20.12,
+          "end": 20.54
+        },
+        {
+          "word": "đục",
+          "start": 20.74,
+          "end": 20.86
+        },
+        {
+          "word": "lỗ",
+          "start": 20.86,
+          "end": 21.06
+        },
+        {
+          "word": "thoáng",
+          "start": 21.06,
+          "end": 21.28
+        },
+        {
+          "word": "kháy,",
+          "start": 21.28,
+          "end": 21.58
+        },
+        {
+          "word": "nên",
+          "start": 21.86,
+          "end": 22.02
+        },
+        {
+          "word": "đeo",
+          "start": 22.02,
+          "end": 22.22
+        },
+        {
+          "word": "lâu",
+          "start": 22.22,
+          "end": 22.4
+        },
+        {
+          "word": "cũng",
+          "start": 22.4,
+          "end": 22.56
+        },
+        {
+          "word": "không",
+          "start": 22.56,
+          "end": 22.74
+        },
+        {
+          "word": "biết",
+          "start": 22.74,
+          "end": 22.88
+        },
+        {
+          "word": "nóng",
+          "start": 22.88,
+          "end": 23.08
+        },
+        {
+          "word": "đâu",
+          "start": 23.08,
+          "end": 23.2
+        },
+        {
+          "word": "nha,",
+          "start": 23.2,
+          "end": 23.44
+        },
+        {
+          "word": "miễn",
+          "start": 23.84,
+          "end": 24.06
+        },
+        {
+          "word": "dáng",
+          "start": 24.06,
+          "end": 24.3
+        },
+        {
+          "word": "lại",
+          "start": 24.3,
+          "end": 24.44
+        },
+        {
+          "word": "chắc",
+          "start": 24.44,
+          "end": 24.66
+        },
+        {
+          "word": "nịch.",
+          "start": 24.66,
+          "end": 24.84
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 24.84,
+      "end": 32.74,
+      "text": "Giờ tôi đi cầu thang hay ngồi nghỉ ngơi, đeo thấy nhẹ tinh, gọn gan thoải mái cực kỳ. Mẹ nào bụng nặng sớm thì nhất định phải thử em này nha.",
+      "words": [
+        {
+          "word": "Giờ",
+          "start": 24.84,
+          "end": 25.58
+        },
+        {
+          "word": "tôi",
+          "start": 25.58,
+          "end": 25.7
+        },
+        {
+          "word": "đi",
+          "start": 25.7,
+          "end": 25.82
+        },
+        {
+          "word": "cầu",
+          "start": 25.82,
+          "end": 26.02
+        },
+        {
+          "word": "thang",
+          "start": 26.02,
+          "end": 26.32
+        },
+        {
+          "word": "hay",
+          "start": 26.32,
+          "end": 26.46
+        },
+        {
+          "word": "ngồi",
+          "start": 26.46,
+          "end": 26.66
+        },
+        {
+          "word": "nghỉ",
+          "start": 26.66,
+          "end": 26.82
+        },
+        {
+          "word": "ngơi,",
+          "start": 26.82,
+          "end": 27.12
+        },
+        {
+          "word": "đeo",
+          "start": 27.48,
+          "end": 27.62
+        },
+        {
+          "word": "thấy",
+          "start": 27.62,
+          "end": 27.72
+        },
+        {
+          "word": "nhẹ",
+          "start": 27.72,
+          "end": 28.0
+        },
+        {
+          "word": "tinh,",
+          "start": 28.0,
+          "end": 28.22
+        },
+        {
+          "word": "gọn",
+          "start": 28.62,
+          "end": 28.76
+        },
+        {
+          "word": "gan",
+          "start": 28.76,
+          "end": 28.98
+        },
+        {
+          "word": "thoải",
+          "start": 28.98,
+          "end": 29.16
+        },
+        {
+          "word": "mái",
+          "start": 29.16,
+          "end": 29.38
+        },
+        {
+          "word": "cực",
+          "start": 29.38,
+          "end": 29.58
+        },
+        {
+          "word": "kỳ.",
+          "start": 29.58,
+          "end": 29.76
+        },
+        {
+          "word": "Mẹ",
+          "start": 30.18,
+          "end": 30.48
+        },
+        {
+          "word": "nào",
+          "start": 30.48,
+          "end": 30.62
+        },
+        {
+          "word": "bụng",
+          "start": 30.62,
+          "end": 30.84
+        },
+        {
+          "word": "nặng",
+          "start": 30.84,
+          "end": 31.04
+        },
+        {
+          "word": "sớm",
+          "start": 31.04,
+          "end": 31.34
+        },
+        {
+          "word": "thì",
+          "start": 31.34,
+          "end": 31.48
+        },
+        {
+          "word": "nhất",
+          "start": 31.48,
+          "end": 31.72
+        },
+        {
+          "word": "định",
+          "start": 31.72,
+          "end": 31.94
+        },
+        {
+          "word": "phải",
+          "start": 31.94,
+          "end": 32.04
+        },
+        {
+          "word": "thử",
+          "start": 32.04,
+          "end": 32.18
+        },
+        {
+          "word": "em",
+          "start": 32.18,
+          "end": 32.36
+        },
+        {
+          "word": "này",
+          "start": 32.36,
+          "end": 32.52
+        },
+        {
+          "word": "nha.",
+          "start": 32.52,
+          "end": 32.74
+        }
+      ]
+    }
+  ]
+}

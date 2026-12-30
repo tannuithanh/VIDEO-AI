@@ -1,0 +1,162 @@
+{
+  "durationSec": 11.0,
+  "fps": 30,
+  "autoTransitionSfx": false,
+  "showSafeZone": false,
+  "bgm": {
+    "src": "assets/bgm/bgm_warm_cute.mp3",
+    "volume": 0.16
+  },
+  "words": [],
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 2.8,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 15.2,
+      "footageVolume": 0.0,
+      "playbackRate": 1.0,
+      "cameraMotion": "punch-in",
+      "transitionIn": "none",
+      "label": "Demo 1 · Mũi tên chỉ chi tiết",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "accentColor": "#0F172A",
+        "topLine": "THIẾT KẾ CHIA LỰC",
+        "mainLine": "ĐAI NÂNG ĐỠ CHỮ X",
+        "subLine": "Ôm gọn bụng · Đỡ mỏi lưng",
+        "top": 175,
+        "preset": "A"
+      },
+      "pointerCallouts": [
+        {
+          "label": "Đai đỡ dưới bụng",
+          "subLabel": "Nâng lực nhẹ tênh",
+          "targetX": 445,
+          "targetY": 1615,
+          "labelX": 760,
+          "labelY": 1450,
+          "color": "#FFE44D",
+          "delayFrames": 6
+        },
+        {
+          "label": "Quai vai êm mềm",
+          "subLabel": "Không hằn đau vai",
+          "targetX": 455,
+          "targetY": 1080,
+          "labelX": 760,
+          "labelY": 920,
+          "color": "#38BDF8",
+          "delayFrames": 16
+        }
+      ]
+    },
+    {
+      "startSec": 2.8,
+      "endSec": 5.6,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 36.0,
+      "footageVolume": 0.0,
+      "playbackRate": 1.0,
+      "cameraMotion": "focus-zoom",
+      "focusOrigin": [50, 52],
+      "transitionIn": "whip-right",
+      "transitionFrames": 10,
+      "transitionSfx": "whoosh_whip.wav",
+      "transitionSfxVolume": 0.28,
+      "label": "Demo 2 · Kính lúp zoom vải lưới",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "accentColor": "#E11D48",
+        "topLine": "CHẤT LIỆU ĐẶC BIỆT",
+        "mainLine": "VẢI LƯỚI ĐỤC LỖ",
+        "subLine": "Thoáng khí · Không bí mồ hôi",
+        "top": 175,
+        "preset": "A"
+      },
+      "magnifier": {
+        "focusX": 520,
+        "focusY": 1010,
+        "lensX": 310,
+        "lensY": 1320,
+        "radius": 185,
+        "zoom": 2.2,
+        "handleAngleDeg": 35
+      }
+    },
+    {
+      "startSec": 5.6,
+      "endSec": 8.2,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 50.0,
+      "footageVolume": 0.0,
+      "playbackRate": 1.0,
+      "cameraMotion": "pan-up",
+      "motionIntensity": 0.6,
+      "transitionIn": "zoom-blur",
+      "transitionFrames": 10,
+      "transitionSfx": "whoosh_zoom.wav",
+      "transitionSfxVolume": 0.30,
+      "label": "Demo 3 · Thẻ ưu điểm bật lần lượt",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "accentColor": "#0F172A",
+        "topLine": "THỬ NGHIỆM THỰC TẾ",
+        "mainLine": "ĐI ĐỨNG NHẸ TÊNH",
+        "subLine": "Lên xuống cầu thang không trì",
+        "top": 175,
+        "preset": "B"
+      },
+      "compareBadges": {
+        "top": 1210,
+        "align": "center",
+        "items": [
+          { "text": "Hết nặng bụng trì xuống", "type": "pro" },
+          { "text": "Đi cầu thang vững vàng, nhẹ tênh", "type": "pro" },
+          { "text": "Không bí nóng, không cấn bụng", "type": "pro" }
+        ]
+      }
+    },
+    {
+      "startSec": 8.2,
+      "endSec": 11.0,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 30.2,
+      "footageVolume": 0.0,
+      "playbackRate": 1.0,
+      "cameraMotion": "zoom-out-reveal",
+      "transitionIn": "flash-white",
+      "transitionFrames": 8,
+      "transitionSfx": "transition_film_burn.wav",
+      "transitionSfxVolume": 0.26,
+      "label": "Demo 4 · Bảng màu + Nút giỏ hàng CTA",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "accentColor": "#E11D48",
+        "topLine": "MẸ BẦU NẶNG BỤNG",
+        "mainLine": "CHỐT NGAY KẺO LỠ!",
+        "subLine": "Đai đỡ bụng bầu · Giá đang hời",
+        "top": 175,
+        "preset": "A",
+        "showCartBadge": true,
+        "cartLabel": "Bấm giỏ hàng góc trái ↙"
+      },
+      "colorSwatches": {
+        "top": 1290,
+        "title": "TÔNG MÀU NHẸ NHÀNG DỄ PHỐI",
+        "items": [
+          { "name": "Kem be", "hex": "#E8DEC5", "active": true },
+          { "name": "Hồng phấn", "hex": "#F7C8D0" },
+          { "name": "Ghi nhạt", "hex": "#D6D8DC" }
+        ]
+      }
+    }
+  ],
+  "sfx": [
+    { "file": "whoosh_zoom.wav", "atSec": 0.0, "volume": 0.54 },
+    { "file": "reveal_cute_pyui.wav", "atSec": 0.65, "volume": 0.50 },
+    { "file": "sparkle_magic.wav", "atSec": 3.1, "volume": 0.50 },
+    { "file": "ding_message.wav", "atSec": 5.95, "volume": 0.50 },
+    { "file": "ui_success_chime.wav", "atSec": 8.5, "volume": 0.54 }
+  ]
+}

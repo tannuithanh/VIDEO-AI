@@ -1,0 +1,291 @@
+{
+  "durationSec": 38.3,
+  "fps": 30,
+  "storyboardDir": "projects/me-bau/tui-zip-gummi/storyboard",
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 3.55,
+      "footageSrc": "projects/me-bau/tui-zip-gummi/clips/clip_1_8625.mp4",
+      "footageStartSec": 1.0,
+      "playbackRate": 1.0,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Hook (Mẫu 2)"
+    },
+    {
+      "startSec": 3.55,
+      "endSec": 6.35,
+      "footageSrc": "projects/me-bau/tui-zip-gummi/clips/clip_4_videop.mp4",
+      "footageStartSec": 0.2,
+      "playbackRate": 1.5,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Chồng lục tung giỏ",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "topLine": "đẻ xong đang đau mà...",
+        "mainLine": "CHỒNG LỤC TUNG GIỎ?",
+        "subLine": "bươi hoài không thấy đồ con",
+        "accentColor": "#D92B6B",
+        "sticker": "icons/question_mark.svg",
+        "preset": "A",
+        "top": 220
+      }
+    },
+    {
+      "startSec": 6.35,
+      "endSec": 8.6,
+      "footageSrc": "projects/me-bau/tui-zip-gummi/clips/clip_1_8625.mp4",
+      "footageStartSec": 35.5,
+      "playbackRate": 2.0,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.06,
+      "label": "Tìm mãi không ra",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "mainLine": "TÌM MÃI KHÔNG RA",
+        "subLine": "cái tất với cái mũ cho bé!",
+        "accentColor": "#FFE44D",
+        "sticker": "icons/question_mark.svg",
+        "preset": "A",
+        "top": 230
+      }
+    },
+    {
+      "startSec": 8.6,
+      "endSec": 10.7,
+      "footageSrc": "projects/me-bau/tui-zip-gummi/clips/clip_1_8625.mp4",
+      "footageStartSec": 54.0,
+      "playbackRate": 2.0,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Rối tung cả giỏ",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "mainLine": "RỐI TUNG CẢ GIỎ",
+        "subLine": "mẹ mới sinh cực lắm nha!",
+        "accentColor": "#D92B6B",
+        "preset": "A",
+        "top": 230
+      }
+    },
+    {
+      "startSec": 10.7,
+      "endSec": 13.0,
+      "footageSrc": "projects/me-bau/tui-zip-gummi/clips/clip_1_8625.mp4",
+      "footageStartSec": 68.0,
+      "playbackRate": 1.8,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "1 set = 1 túi Gumi 3L",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "topLine": "cách nhàn nhất cho mẹ bầu",
+        "mainLine": "1 SET = 1 TÚI GUMI 3L",
+        "subLine": "chia sẵn gọn gàng từ ở nhà",
+        "accentColor": "#FFE44D",
+        "sticker": "icons/sparkle_star.svg",
+        "preset": "A",
+        "top": 215
+      }
+    },
+    {
+      "startSec": 13.0,
+      "endSec": 15.05,
+      "footageSrc": "projects/me-bau/tui-zip-gummi/clips/clip_1_8625.mp4",
+      "footageStartSec": 120.0,
+      "playbackRate": 1.3,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Áo khăn tất mũ",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "mainLine": "ÁO · KHĂN · TẤT · MŨ",
+        "subLine": "đủ nguyên 1 bộ cho bé",
+        "accentColor": "#D92B6B",
+        "sticker": "icons/check_green.svg",
+        "preset": "A",
+        "top": 230
+      }
+    },
+    {
+      "startSec": 15.05,
+      "endSec": 18.85,
+      "footageSrc": "projects/me-bau/tui-zip-gummi/clips/clip_1_8625.mp4",
+      "footageStartSec": 132.0,
+      "playbackRate": 1.2,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Gom gọn trong 1 túi",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "mainLine": "GOM GỌN TRONG 1 TÚI",
+        "subLine": "nhìn xuyên thấu cực dễ tìm",
+        "accentColor": "#FFE44D",
+        "sticker": "icons/check_green.svg",
+        "preset": "A",
+        "top": 225
+      }
+    },
+    {
+      "startSec": 18.85,
+      "endSec": 22.85,
+      "footageSrc": "projects/me-bau/tui-zip-gummi/clips/clip_2_8626.mp4",
+      "footageStartSec": 18.0,
+      "playbackRate": 1.2,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Khóa zip đôi mỏng dính",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "topLine": "ép nhẹ kéo khóa là...",
+        "mainLine": "KHÓA ZIP ĐÔI MỎNG DÍNH",
+        "subLine": "chống bụi bẩn · chống ẩm mốc",
+        "accentColor": "#D92B6B",
+        "sticker": "icons/sparkle_star.svg",
+        "preset": "A",
+        "top": 215
+      }
+    },
+    {
+      "startSec": 22.85,
+      "endSec": 25.8,
+      "footageSrc": "projects/me-bau/tui-zip-gummi/clips/clip_4_videop.mp4",
+      "footageStartSec": 2.0,
+      "playbackRate": 1.4,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Xếp đứng như ngăn kéo",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "mainLine": "XẾP ĐỨNG NHƯ NGĂN KÉO",
+        "subLine": "giỏ đi sinh gọn gàng hẳn",
+        "accentColor": "#FFE44D",
+        "sticker": "icons/check_green.svg",
+        "preset": "A",
+        "top": 225
+      }
+    },
+    {
+      "startSec": 25.8,
+      "endSec": 28.55,
+      "footageSrc": "projects/me-bau/tui-zip-gummi/clips/clip_4_videop.mp4",
+      "footageStartSec": 8.5,
+      "playbackRate": 1.2,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Chồng rút đúng bộ",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "mainLine": "CHỒNG RÚT ĐÚNG BỘ",
+        "subLine": "chỉ 3 giây cực nhàn!",
+        "accentColor": "#D92B6B",
+        "sticker": "icons/sparkle_star.svg",
+        "preset": "A",
+        "top": 225
+      }
+    },
+    {
+      "startSec": 28.55,
+      "endSec": 32.15,
+      "footageSrc": "projects/me-bau/tui-zip-gummi/clips/clip_3_video_vip.mp4",
+      "footageStartSec": 20.0,
+      "playbackRate": 1.2,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Hộp 30 túi 3L & 1L",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "topLine": "tiết kiệm cực kỳ",
+        "mainLine": "HỘP 30 TÚI · 3L & 1L",
+        "subLine": "đựng quần áo lẫn phụ kiện nhỏ",
+        "accentColor": "#FFE44D",
+        "sticker": "icons/sparkle_star.svg",
+        "preset": "A",
+        "top": 215
+      }
+    },
+    {
+      "startSec": 32.15,
+      "endSec": 35.75,
+      "footageSrc": "projects/me-bau/tui-zip-gummi/clips/clip_3_video_vip.mp4",
+      "footageStartSec": 43.0,
+      "playbackRate": 1.2,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "label": "Tái sử dụng sau sinh",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "mainLine": "TÁI SỬ DỤNG SAU SINH",
+        "subLine": "đựng đồ ăn dặm vẫn ngon ơ!",
+        "accentColor": "#D92B6B",
+        "sticker": "icons/check_green.svg",
+        "preset": "A",
+        "top": 225
+      }
+    },
+    {
+      "startSec": 35.75,
+      "endSec": 38.3,
+      "footageSrc": "projects/me-bau/tui-zip-gummi/clips/clip_4_videop.mp4",
+      "footageStartSec": 31.0,
+      "playbackRate": 1.3,
+      "zoomFrom": 1.0,
+      "zoomTo": 1.06,
+      "label": "Chốt CTA",
+      "callout": {
+        "styleVariant": "ribbon-kanit",
+        "mainLine": "CHỐT LIỀN 1 HỘP NHA!",
+        "subLine": "mẹ bầu sắp sinh cực nên có",
+        "accentColor": "#FFE44D",
+        "sticker": "icons/heart_cute.svg",
+        "preset": "A",
+        "top": 230
+      }
+    }
+  ],
+  "voiceover": {
+    "src": "projects/me-bau/tui-zip-gummi/voice_v2.wav",
+    "volume": 1.0
+  },
+  "bgm": {
+    "src": "assets/bgm/bgm_warm_cute.mp3",
+    "volume": 0.07
+  },
+  "hook": {
+    "styleVariant": "ribbon-kanit",
+    "channelTag": "KINH NGHIỆM XẾP GIỎ ĐI SINH",
+    "headlineLines": ["ĐỪNG NHÉT CHUNG ĐỒ SƠ SINH", "VÀO 1 GIỎ ĐI SINH NỮA!"],
+    "stickerFile": "icons/sparkle_star.svg",
+    "startSec": 0.0,
+    "endSec": 3.5,
+    "headlineFont": "Kanit-Black.ttf",
+    "subtitleFont": "Kanit-ExtraBoldItalic.ttf",
+    "preset": "A"
+  },
+  "words": [],
+  "captionFont": "BeVietnamPro-Bold.ttf",
+  "sfx": [
+    { "file": "whoosh_deep.wav", "atSec": 0.0, "volume": 0.50 },
+    { "file": "pop_bloop.wav", "atSec": 0.18, "volume": 0.60 },
+    { "file": "click_21.wav", "atSec": 0.50, "volume": 0.55 },
+    { "file": "transition_film_burn.wav", "atSec": 3.55, "volume": 0.50 },
+    { "file": "ui_button_crisp.wav", "atSec": 3.68, "volume": 0.58 },
+    { "file": "click_22.wav", "atSec": 6.35, "volume": 0.60 },
+    { "file": "pop_bloop.wav", "atSec": 8.60, "volume": 0.58 },
+    { "file": "click_23.wav", "atSec": 10.70, "volume": 0.60 },
+    { "file": "ding_message.wav", "atSec": 10.85, "volume": 0.54 },
+    { "file": "click_24.wav", "atSec": 13.00, "volume": 0.58 },
+    { "file": "ui_button_soft.wav", "atSec": 15.05, "volume": 0.58 },
+    { "file": "sparkle_magic.wav", "atSec": 18.85, "volume": 0.56 },
+    { "file": "click_22.wav", "atSec": 19.00, "volume": 0.54 },
+    { "file": "pop_bloop.wav", "atSec": 22.85, "volume": 0.60 },
+    { "file": "ding_message.wav", "atSec": 25.80, "volume": 0.56 },
+    { "file": "click_25.wav", "atSec": 28.55, "volume": 0.58 },
+    { "file": "sparkle_magic.wav", "atSec": 32.15, "volume": 0.54 },
+    { "file": "ui_game_pop.wav", "atSec": 35.75, "volume": 0.62 },
+    { "file": "sparkle_magic.wav", "atSec": 35.95, "volume": 0.54 }
+  ],
+  "stickers": []
+}

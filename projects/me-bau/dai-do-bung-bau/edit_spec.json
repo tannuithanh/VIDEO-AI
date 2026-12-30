@@ -1,0 +1,603 @@
+{
+  "durationSec": 34.25,
+  "fps": 30,
+  "textPreset": "honey",
+  "storyboardDir": "projects/me-bau/dai-do-bung-bau/storyboard/official",
+  "autoTransitionSfx": false,
+  "showSafeZone": false,
+  "voiceover": {
+    "src": "projects/me-bau/dai-do-bung-bau/voice_official.wav",
+    "volume": 1.0
+  },
+  "bgm": {
+    "src": "assets/bgm/bgm_warm_cute.mp3",
+    "volume": 0.14
+  },
+  "words": [],
+  "hook": {
+    "styleVariant": "clean-minimal",
+    "line1Font": "Kanit-ExtraBoldItalic.ttf",
+    "line2Font": "Kanit-Black.ttf",
+    "startSec": 0.0,
+    "endSec": 4.6,
+    "headlineLines": [
+      "Đang giảm giá mạnh",
+      "CHỚ LỠ KẺO TIẾC!"
+    ]
+  },
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 2.6,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 29.4,
+      "footageVolume": 0.0,
+      "cameraMotion": "punch-in",
+      "transitionIn": "none",
+      "label": "Hook Mẫu 5 · Chính diện cười tươi"
+    },
+    {
+      "startSec": 2.6,
+      "endSec": 4.8,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 32.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "zoom-out-reveal",
+      "transitionIn": "none",
+      "label": "Hook kết · Chuyển vào nội dung"
+    },
+    {
+      "startSec": 4.8,
+      "endSec": 7.9,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 22.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "breathing",
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 8,
+      "label": "Bầu 28 tuần (trống chữ)"
+    },
+    {
+      "startSec": 7.9,
+      "endSec": 10.3,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 10.6,
+      "footageVolume": 0.0,
+      "cameraMotion": "focus-zoom",
+      "focusOrigin": [
+        50,
+        72
+      ],
+      "transitionIn": "none",
+      "label": "Nỗi đau bụng trì xuống"
+    },
+    {
+      "startSec": 10.3,
+      "endSec": 13.4,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 0.8,
+      "footageVolume": 0.25,
+      "cameraMotion": "pan-up",
+      "motionIntensity": 0.55,
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 8,
+      "label": "Xỏ dây qua vai (trống chữ)"
+    },
+    {
+      "startSec": 13.4,
+      "endSec": 16.3,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 12.6,
+      "footageVolume": 0.25,
+      "cameraMotion": "bounce-pop",
+      "transitionIn": "none",
+      "label": "Dán gọn dưới bụng"
+    },
+    {
+      "startSec": 16.3,
+      "endSec": 19.6,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 15.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "punch-in",
+      "transitionIn": "none",
+      "label": "Dây chéo chữ X · Tracking 3D",
+      "pointerCallout": {
+        "label": "Dây chéo chữ X",
+        "targetX": 535,
+        "targetY": 1285,
+        "labelX": 785,
+        "labelY": 1135,
+        "followLabelOffset": [
+          255,
+          -135
+        ],
+        "minimal": true,
+        "enable3D": true,
+        "delayFrames": 0,
+        "targetTrack": [
+          {
+            "t": 0.0,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 0.067,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 0.133,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 0.2,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 0.267,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 0.333,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 0.4,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 0.467,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 0.533,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 0.6,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 0.667,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 0.733,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 0.8,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 0.867,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 0.933,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 1.0,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 1.067,
+            "x": 631.9,
+            "y": 1266.4,
+            "v": 0
+          },
+          {
+            "t": 1.133,
+            "x": 631.9,
+            "y": 1268.6,
+            "v": 1
+          },
+          {
+            "t": 1.2,
+            "x": 625.1,
+            "y": 1274.7,
+            "v": 1
+          },
+          {
+            "t": 1.267,
+            "x": 611.5,
+            "y": 1280.0,
+            "v": 1
+          },
+          {
+            "t": 1.333,
+            "x": 599.1,
+            "y": 1280.0,
+            "v": 1
+          },
+          {
+            "t": 1.4,
+            "x": 584.1,
+            "y": 1276.6,
+            "v": 1
+          },
+          {
+            "t": 1.467,
+            "x": 568.5,
+            "y": 1277.0,
+            "v": 1
+          },
+          {
+            "t": 1.533,
+            "x": 552.1,
+            "y": 1280.8,
+            "v": 1
+          },
+          {
+            "t": 1.6,
+            "x": 535.1,
+            "y": 1284.9,
+            "v": 1
+          },
+          {
+            "t": 1.667,
+            "x": 519.0,
+            "y": 1288.1,
+            "v": 1
+          },
+          {
+            "t": 1.733,
+            "x": 503.9,
+            "y": 1291.3,
+            "v": 1
+          },
+          {
+            "t": 1.8,
+            "x": 490.1,
+            "y": 1294.9,
+            "v": 1
+          },
+          {
+            "t": 1.867,
+            "x": 478.5,
+            "y": 1298.4,
+            "v": 1
+          },
+          {
+            "t": 1.933,
+            "x": 470.0,
+            "y": 1300.9,
+            "v": 1
+          },
+          {
+            "t": 2.0,
+            "x": 464.8,
+            "y": 1303.3,
+            "v": 1
+          },
+          {
+            "t": 2.067,
+            "x": 462.8,
+            "y": 1305.5,
+            "v": 1
+          },
+          {
+            "t": 2.133,
+            "x": 463.2,
+            "y": 1307.3,
+            "v": 1
+          },
+          {
+            "t": 2.2,
+            "x": 465.1,
+            "y": 1308.7,
+            "v": 1
+          },
+          {
+            "t": 2.267,
+            "x": 468.8,
+            "y": 1309.2,
+            "v": 1
+          },
+          {
+            "t": 2.333,
+            "x": 475.4,
+            "y": 1308.6,
+            "v": 1
+          },
+          {
+            "t": 2.4,
+            "x": 485.2,
+            "y": 1307.4,
+            "v": 1
+          },
+          {
+            "t": 2.467,
+            "x": 498.9,
+            "y": 1305.4,
+            "v": 1
+          },
+          {
+            "t": 2.533,
+            "x": 517.4,
+            "y": 1302.1,
+            "v": 1
+          },
+          {
+            "t": 2.6,
+            "x": 539.9,
+            "y": 1297.5,
+            "v": 1
+          },
+          {
+            "t": 2.667,
+            "x": 565.0,
+            "y": 1292.7,
+            "v": 1
+          },
+          {
+            "t": 2.733,
+            "x": 588.0,
+            "y": 1287.7,
+            "v": 1
+          },
+          {
+            "t": 2.8,
+            "x": 597.5,
+            "y": 1280.5,
+            "v": 1
+          },
+          {
+            "t": 2.867,
+            "x": 600.6,
+            "y": 1277.4,
+            "v": 0
+          },
+          {
+            "t": 2.933,
+            "x": 600.6,
+            "y": 1277.4,
+            "v": 0
+          },
+          {
+            "t": 3.0,
+            "x": 600.6,
+            "y": 1277.4,
+            "v": 0
+          },
+          {
+            "t": 3.067,
+            "x": 600.6,
+            "y": 1277.4,
+            "v": 0
+          },
+          {
+            "t": 3.133,
+            "x": 600.6,
+            "y": 1277.4,
+            "v": 0
+          },
+          {
+            "t": 3.2,
+            "x": 600.6,
+            "y": 1277.4,
+            "v": 0
+          },
+          {
+            "t": 3.267,
+            "x": 600.6,
+            "y": 1277.4,
+            "v": 0
+          },
+          {
+            "t": 3.333,
+            "x": 600.6,
+            "y": 1277.4,
+            "v": 0
+          },
+          {
+            "t": 3.4,
+            "x": 600.6,
+            "y": 1277.4,
+            "v": 0
+          },
+          {
+            "t": 3.467,
+            "x": 600.6,
+            "y": 1277.4,
+            "v": 0
+          },
+          {
+            "t": 3.5,
+            "x": 600.6,
+            "y": 1277.4,
+            "v": 0
+          }
+        ]
+      }
+    },
+    {
+      "startSec": 19.6,
+      "endSec": 21.5,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 24.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "zoom-out-reveal",
+      "transitionIn": "none",
+      "label": "Đỡ đau ê ẩm (trống chữ)"
+    },
+    {
+      "startSec": 21.5,
+      "endSec": 24.4,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 36.0,
+      "footageVolume": 0.25,
+      "cameraMotion": "focus-zoom",
+      "focusOrigin": [
+        50,
+        52
+      ],
+      "transitionIn": "whip-right",
+      "transitionFrames": 10,
+      "transitionSfx": "whoosh_whip.wav",
+      "transitionSfxVolume": 0.28,
+      "label": "Vải lưới đục lỗ mềm mát"
+    },
+    {
+      "startSec": 24.4,
+      "endSec": 26.5,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 39.2,
+      "footageVolume": 0.35,
+      "cameraMotion": "bounce-pop",
+      "transitionIn": "none",
+      "label": "Miếng dán chắc nịch"
+    },
+    {
+      "startSec": 26.5,
+      "endSec": 30.0,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 50.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "pan-up",
+      "motionIntensity": 0.55,
+      "transitionIn": "zoom-blur",
+      "transitionFrames": 10,
+      "transitionSfx": "whoosh_zoom.wav",
+      "transitionSfxVolume": 0.3,
+      "label": "Đi cầu thang nhẹ tênh (trống chữ)"
+    },
+    {
+      "startSec": 30.0,
+      "endSec": 34.25,
+      "footageSrc": "projects/me-bau/dai-do-bung-bau/footage.mp4",
+      "footageStartSec": 30.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "transitionIn": "flash-white",
+      "transitionFrames": 8,
+      "transitionSfx": "transition_film_burn.wav",
+      "transitionSfxVolume": 0.26,
+      "label": "Chốt CTA giỏ hàng",
+      "callout": {
+        "styleVariant": "clean-minimal",
+        "baseFont": "Kanit-ExtraBoldItalic.ttf",
+        "highlightFont": "Kanit-Black.ttf",
+        "mainLine": "Chốt liền kẻo hết ưu đãi",
+        "highlightWord": "ưu đãi",
+        "top": 210,
+        "preset": "A",
+        "showCartBadge": true,
+        "cartLabel": "Bấm giỏ hàng góc trái"
+      }
+    }
+  ],
+  "keywordPops": [
+    {
+      "atSec": 8.0,
+      "durationSec": 1.9,
+      "text": "Bụng bị trì xuống",
+      "highlightWord": "trì xuống",
+      "baseFont": "Kanit-ExtraBoldItalic.ttf",
+      "highlightFont": "Kanit-Black.ttf",
+      "style": "clean-minimal",
+      "top": 1350
+    },
+    {
+      "atSec": 14.3,
+      "durationSec": 1.8,
+      "text": "Dán gọn nâng đỡ hẳn",
+      "highlightWord": "nâng đỡ",
+      "baseFont": "Kanit-ExtraBoldItalic.ttf",
+      "highlightFont": "Kanit-Black.ttf",
+      "style": "clean-minimal",
+      "top": 1350
+    },
+    {
+      "atSec": 21.7,
+      "durationSec": 2.3,
+      "text": "Vải lưới đục lỗ mát",
+      "highlightWord": "đục lỗ",
+      "baseFont": "Kanit-ExtraBoldItalic.ttf",
+      "highlightFont": "Kanit-Black.ttf",
+      "style": "clean-minimal",
+      "top": 1360
+    },
+    {
+      "atSec": 24.9,
+      "durationSec": 1.4,
+      "text": "Miếng dán chắc nịch",
+      "highlightWord": "chắc nịch",
+      "baseFont": "Kanit-ExtraBoldItalic.ttf",
+      "highlightFont": "Kanit-Black.ttf",
+      "style": "clean-minimal",
+      "top": 1360
+    }
+  ],
+  "sfx": [
+    {
+      "file": "whoosh_zoom.wav",
+      "atSec": 0.0,
+      "volume": 0.55
+    },
+    {
+      "file": "pop_bloop.wav",
+      "atSec": 8.0,
+      "volume": 0.5
+    },
+    {
+      "file": "ding_message.wav",
+      "atSec": 14.3,
+      "volume": 0.52
+    },
+    {
+      "file": "reveal_cute_pyui.wav",
+      "atSec": 17.5,
+      "volume": 0.52
+    },
+    {
+      "file": "sparkle_magic.wav",
+      "atSec": 21.7,
+      "volume": 0.5
+    },
+    {
+      "file": "ui_scifi_click.wav",
+      "atSec": 24.9,
+      "volume": 0.5
+    },
+    {
+      "file": "ui_success_chime.wav",
+      "atSec": 30.4,
+      "volume": 0.54
+    }
+  ]
+}

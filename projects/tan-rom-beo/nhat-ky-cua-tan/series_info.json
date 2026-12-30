@@ -1,0 +1,33 @@
+{
+  "seriesSlug": "nhat-ky-cua-tan",
+  "seriesTitle": "Nhật Ký Của Tân",
+  "channel": "tan-rom-beo",
+  "channelName": "Tân Ròm Beo (Kênh 2)",
+  "textPreset": "pastel-pink",
+  "voicePrompt": "prompts/voice_tan_rom_beo.txt",
+  "voiceName": "Puck",
+  "ttsPreset": "tiktok",
+  "contentStyle": "Daily life / morning routine / quay cảnh xung quanh trong ngày (linh hoạt 1 buổi sáng hoặc cả ngày)",
+  "thumbnailTemplate": {
+    "id": "pastel-journal-collage",
+    "name": "Mẫu 5 — Trang Nhật Ký Dán Ảnh Hồng Phấn",
+    "locked": true,
+    "background": "linear-gradient(180deg, #FFF5F9 0%, #FFE3F0 55%, #FFD1E6 100%)",
+    "fonts": {
+      "lead": "GreatVibes-Regular.ttf",
+      "headline": "PlayfairDisplay-Black.ttf",
+      "stamp": "BeVietnamPro-Bold.ttf"
+    },
+    "layout": "1 ảnh chân dung chính bo góc viền trắng + tem tròn hồng phấn TẬP XX góc trên phải + 2 ảnh khoảnh khắc nhỏ nghiêng -6deg và +6deg góc dưới"
+  },
+  "episodePathTemplate": "projects/tan-rom-beo/nhat-ky-cua-tan/tap-{num}/",
+  "episodes": [
+    {
+      "id": "tap-01",
+      "title": "Tập 1 — Buổi sáng 4h40",
+      "status": "completed",
+      "videoOutput": "output/tan-rom-beo/nhat-ky-cua-tan-tap-01.mp4",
+      "thumbnailOutput": "thumbnails/tan-rom-beo/nhat-ky-cua-tan-tap-01_thumbnail.png"
+    }
+  ]
+}
