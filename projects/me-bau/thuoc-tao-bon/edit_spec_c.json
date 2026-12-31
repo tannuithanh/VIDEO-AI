@@ -1,0 +1,340 @@
+{
+  "channel": "me-bau",
+  "durationSec": 42.3,
+  "fps": 30,
+  "textPreset": "honey",
+  "storyboardDir": "projects/me-bau/thuoc-tao-bon/storyboard",
+  "autoTransitionSfx": false,
+  "showSafeZone": false,
+  "voiceover": {
+    "src": "projects/me-bau/thuoc-tao-bon/voice_v2.wav",
+    "volume": 1.0
+  },
+  "bgm": {
+    "src": "assets/bgm/bgm_upbeat_unbox.mp3",
+    "volume": 0.14
+  },
+  "words": [],
+  "hook": {
+    "channelTag": "BẦU 29W TĂNG 20KG",
+    "styleVariant": "clean-editorial",
+    "textPreset": "honey",
+    "line1Font": "Carattere-Regular.ttf",
+    "line1Size": 88,
+    "line2Font": "PlayfairDisplay-Black.ttf",
+    "line2Size": 74,
+    "startSec": 0.0,
+    "endSec": 4.25,
+    "headlineLines": [
+      "Không sợ mập, chỉ sợ...",
+      "CHƯA ĐẺ ĐÃ BỊ TRĨ"
+    ]
+  },
+  "keywordPops": [
+    {
+      "text": "ĐẦU RA KHỔ QUÁ",
+      "highlightWord": "KHỔ QUÁ",
+      "textPreset": "honey",
+      "atSec": 8.4,
+      "durationSec": 1.85,
+      "top": 1160,
+      "style": "clean-minimal"
+    },
+    {
+      "text": "KHÔNG ĂN THUA",
+      "highlightWord": "KHÔNG ĂN THUA",
+      "textPreset": "honey",
+      "atSec": 14.3,
+      "durationSec": 1.25,
+      "top": 1180,
+      "style": "clean-minimal"
+    }
+  ],
+  "sfx": [
+    {
+      "file": "whoosh_swish_clean.wav",
+      "atSec": 0.0,
+      "volume": 0.5
+    },
+    {
+      "file": "pop_bloop.wav",
+      "atSec": 0.65,
+      "volume": 0.54
+    },
+    {
+      "file": "ding_message.wav",
+      "atSec": 1.4,
+      "volume": 0.52
+    },
+    {
+      "file": "pop_bloop.wav",
+      "atSec": 8.4,
+      "volume": 0.5
+    },
+    {
+      "file": "fx_negative_glitch_1.wav",
+      "atSec": 14.3,
+      "volume": 0.5
+    },
+    {
+      "file": "reveal_cute_pyui.wav",
+      "atSec": 16.0,
+      "volume": 0.54
+    },
+    {
+      "file": "sparkle_magic.wav",
+      "atSec": 23.0,
+      "volume": 0.5
+    },
+    {
+      "file": "pop_bloop.wav",
+      "atSec": 27.6,
+      "volume": 0.52
+    },
+    {
+      "file": "ding_message.wav",
+      "atSec": 38.6,
+      "volume": 0.52
+    }
+  ],
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 4.25,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/b144d34162514996b22d6e6c2d05ea25.mp4",
+      "footageStartSec": 19.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "transitionIn": "none",
+      "label": "Hook 5 (4 video 2×2 line vàng)",
+      "collage": {
+        "layout": "grid-2x2",
+        "bgColor": "#F59E0B",
+        "frames": [
+          "projects/me-bau/thuoc-tao-bon/hook_frames/f1_pho_bowl.jpg",
+          "projects/me-bau/thuoc-tao-bon/hook_frames/f8_pho_lift.jpg",
+          "projects/me-bau/thuoc-tao-bon/hook_frames/f3_bac_xiu.jpg",
+          "projects/me-bau/thuoc-tao-bon/hook_frames/f4_biogaia_smile.jpg"
+        ],
+        "positions": [
+          "50% 48%",
+          "50% 24%",
+          "50% 26%",
+          "50% 34%"
+        ],
+        "videos": [
+          {
+            "src": "projects/me-bau/thuoc-tao-bon/clips/img_8972.mp4",
+            "startSec": 0.0,
+            "position": "50% 48%"
+          },
+          {
+            "src": "projects/me-bau/thuoc-tao-bon/clips/b144d34162514996b22d6e6c2d05ea25.mp4",
+            "startSec": 19.0,
+            "position": "50% 24%"
+          },
+          {
+            "src": "projects/me-bau/thuoc-tao-bon/clips/66e9d207d2cc4ee2a9d619027ef6cd49.mp4",
+            "startSec": 0.5,
+            "position": "50% 26%"
+          },
+          {
+            "src": "projects/me-bau/thuoc-tao-bon/clips/b86016d4c316477cac3ecbc45f91e9fa.mp4",
+            "startSec": 45.0,
+            "position": "50% 34%"
+          }
+        ]
+      }
+    },
+    {
+      "startSec": 4.25,
+      "endSec": 6.8,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/img_8972.mp4",
+      "footageStartSec": 0.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "focus-zoom",
+      "focusOrigin": [
+        50,
+        52
+      ],
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 8,
+      "label": "Tô phở sáng (trống chữ)"
+    },
+    {
+      "startSec": 6.8,
+      "endSec": 10.45,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/b144d34162514996b22d6e6c2d05ea25.mp4",
+      "footageStartSec": 20.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "punch-in",
+      "transitionIn": "none",
+      "label": "Ăn phở + KeywordPop đầu ra khổ quá"
+    },
+    {
+      "startSec": 10.45,
+      "endSec": 14.1,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/66e9d207d2cc4ee2a9d619027ef6cd49.mp4",
+      "footageStartSec": 0.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "zoom-out-reveal",
+      "transitionIn": "whip-left",
+      "transitionFrames": 8,
+      "transitionSfx": "whoosh_whip.wav",
+      "transitionSfxVolume": 0.26,
+      "label": "Uống bạc xỉu (trống chữ)"
+    },
+    {
+      "startSec": 14.1,
+      "endSec": 15.65,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/66e9d207d2cc4ee2a9d619027ef6cd49.mp4",
+      "footageStartSec": 3.6,
+      "footageVolume": 0.0,
+      "cameraMotion": "punch-in",
+      "transitionIn": "none",
+      "label": "Cận mặt + KeywordPop không ăn thua"
+    },
+    {
+      "startSec": 15.65,
+      "endSec": 19.75,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/b86016d4c316477cac3ecbc45f91e9fa.mp4",
+      "footageStartSec": 10.5,
+      "footageVolume": 0.25,
+      "cameraMotion": "focus-zoom",
+      "focusOrigin": [
+        50,
+        52
+      ],
+      "transitionIn": "whip-right",
+      "transitionFrames": 8,
+      "transitionSfx": "whoosh_whip.wav",
+      "transitionSfxVolume": 0.26,
+      "label": "Reveal hộp BioGaia",
+      "callout": {
+        "mainLine": "MEN VI SINH BIOGAIA",
+        "subLine": "Dạng viên dành cho mẹ bầu",
+        "highlightWord": "BIOGAIA",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 220,
+        "preset": "A",
+        "styleVariant": "clean-editorial"
+      }
+    },
+    {
+      "startSec": 19.75,
+      "endSec": 23.85,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/b86016d4c316477cac3ecbc45f91e9fa.mp4",
+      "footageStartSec": 29.5,
+      "footageVolume": 0.0,
+      "cameraMotion": "pan-up",
+      "motionIntensity": 0.5,
+      "transitionIn": "none",
+      "label": "Chủng lợi khuẩn L.reuteri Protectis",
+      "callout": {
+        "mainLine": "L.REUTERI PROTECTIS",
+        "subLine": "Lợi khuẩn có nguồn gốc từ sữa mẹ",
+        "highlightWord": "L.REUTERI",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 220,
+        "preset": "B",
+        "styleVariant": "clean-editorial"
+      }
+    },
+    {
+      "startSec": 23.85,
+      "endSec": 26.9,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/b86016d4c316477cac3ecbc45f91e9fa.mp4",
+      "footageStartSec": 46.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "breathing",
+      "transitionIn": "none",
+      "label": "Hơn 200 nghiên cứu lâm sàng",
+      "callout": {
+        "mainLine": "HƠN 200 NGHIÊN CỨU",
+        "subLine": "Lâm sàng theo thông tin hãng",
+        "highlightWord": "200",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 210,
+        "preset": "A",
+        "styleVariant": "clean-editorial"
+      }
+    },
+    {
+      "startSec": 26.9,
+      "endSec": 30.75,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/f8dbb8aa97224079afb98c1ab6711367.mp4",
+      "footageStartSec": 18.0,
+      "footageVolume": 0.35,
+      "cameraMotion": "punch-in",
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 6,
+      "label": "Viên nhai vị dâu (Tracking 3D)",
+      "pointerCallout": {
+        "label": "Viên nhai vị dâu",
+        "targetX": 390,
+        "targetY": 885,
+        "labelX": 320,
+        "labelY": 440,
+        "minimal": true,
+        "enable3D": true,
+        "delayFrames": 4
+      }
+    },
+    {
+      "startSec": 30.75,
+      "endSec": 34.6,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/f8dbb8aa97224079afb98c1ab6711367.mp4",
+      "footageStartSec": 23.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "zoom-out-reveal",
+      "transitionIn": "none",
+      "label": "Uống nước + Kiên trì 2 tuần - 1 tháng",
+      "callout": {
+        "mainLine": "KIÊN TRÌ 2 TUẦN ĐẾN 1 THÁNG",
+        "subLine": "Dùng đều đặn theo hướng dẫn",
+        "highlightWord": "2 TUẦN ĐẾN 1 THÁNG",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 210,
+        "preset": "B",
+        "styleVariant": "clean-editorial"
+      }
+    },
+    {
+      "startSec": 34.6,
+      "endSec": 38.0,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/b86016d4c316477cac3ecbc45f91e9fa.mp4",
+      "footageStartSec": 45.8,
+      "footageVolume": 0.0,
+      "cameraMotion": "breathing",
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 8,
+      "label": "Hỏi thăm các mom (trống chữ)"
+    },
+    {
+      "startSec": 38.0,
+      "endSec": 42.3,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/b86016d4c316477cac3ecbc45f91e9fa.mp4",
+      "footageStartSec": 50.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "punch-in",
+      "transitionIn": "none",
+      "label": "CTA + Nút giỏ hàng góc trái",
+      "callout": {
+        "mainLine": "MẤY NGÀY ĐI 1 LẦN?",
+        "subLine": "Khai thiệt cho tui đỡ cô đơn coi!",
+        "highlightWord": "1 LẦN?",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 210,
+        "preset": "A",
+        "styleVariant": "clean-editorial",
+        "showCartBadge": true,
+        "cartLabel": "Tham khảo BioGaia góc trái ↙"
+      }
+    }
+  ]
+}

@@ -12,7 +12,7 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
-ROOT_DIR = Path(r"D:\ai-remotion")
+ROOT_DIR = Path(__file__).resolve().parent.parent
 ENV_PATH = ROOT_DIR / ".env"
 CHANNELS_CONFIG_PATH = ROOT_DIR / "prompts" / "channels_config.json"
 HOOK_TEMPLATES_PATH = ROOT_DIR / "prompts" / "hook_templates_7_groups.md"

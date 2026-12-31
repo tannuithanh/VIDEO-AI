@@ -12,7 +12,7 @@ import sys
 import unicodedata
 from pathlib import Path
 
-ROOT_DIR = Path(r"D:\ai-remotion")
+ROOT_DIR = Path(__file__).resolve().parent.parent
 VIDEO_EXTS = {".mov", ".mp4", ".m4v", ".mkv"}
 
 

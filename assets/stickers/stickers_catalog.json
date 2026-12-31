@@ -1,12 +1,12 @@
 {
   "version": "1.0",
   "total": 12,
-  "icons_dir": "D:\\ai-remotion\\assets\\stickers\\icons",
-  "memes_dir": "D:\\ai-remotion\\assets\\stickers\\memes",
+  "icons_dir": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\stickers\\icons",
+  "memes_dir": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\stickers\\memes",
   "items": [
     {
       "file": "sparkle_star.svg",
-      "path": "D:\\ai-remotion\\assets\\stickers\\icons\\sparkle_star.svg",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\stickers\\icons\\sparkle_star.svg",
       "tier": "core_icon",
       "category": "accent",
       "when_to_use": "Nhấn mạnh sản phẩm xịn, chân ái, hiệu quả lấp lánh, điểm cộng nổi bật",
@@ -15,7 +15,7 @@
     },
     {
       "file": "arrow_curve.svg",
-      "path": "D:\\ai-remotion\\assets\\stickers\\icons\\arrow_curve.svg",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\stickers\\icons\\arrow_curve.svg",
       "tier": "core_icon",
       "category": "pointer",
       "when_to_use": "Chỉ vào sản phẩm, thành phần, giá hời hoặc nút mua/giỏ hàng",
@@ -24,7 +24,7 @@
     },
     {
       "file": "circle_highlight.svg",
-      "path": "D:\\ai-remotion\\assets\\stickers\\icons\\circle_highlight.svg",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\stickers\\icons\\circle_highlight.svg",
       "tier": "core_icon",
       "category": "pointer",
       "when_to_use": "Khoanh tròn điểm quan trọng, con số, dòng chữ cần người xem chú ý ngay",
@@ -33,7 +33,7 @@
     },
     {
       "file": "check_green.svg",
-      "path": "D:\\ai-remotion\\assets\\stickers\\icons\\check_green.svg",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\stickers\\icons\\check_green.svg",
       "tier": "core_icon",
       "category": "status",
       "when_to_use": "Đánh dấu ưu điểm, an toàn cho mẹ & bé, điều nên làm",
@@ -42,7 +42,7 @@
     },
     {
       "file": "cross_red.svg",
-      "path": "D:\\ai-remotion\\assets\\stickers\\icons\\cross_red.svg",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\stickers\\icons\\cross_red.svg",
       "tier": "core_icon",
       "category": "status",
       "when_to_use": "Đánh dấu sai lầm hay gặp, nỗi lo cũ, điều nên tránh",
@@ -51,7 +51,7 @@
     },
     {
       "file": "heart_cute.svg",
-      "path": "D:\\ai-remotion\\assets\\stickers\\icons\\heart_cute.svg",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\stickers\\icons\\heart_cute.svg",
       "tier": "core_icon",
       "category": "emotion",
       "when_to_use": "Thể hiện cảm xúc yêu thích, lời khuyên chân thành, gắn kết mẹ & bé",
@@ -60,7 +60,7 @@
     },
     {
       "file": "question_mark.svg",
-      "path": "D:\\ai-remotion\\assets\\stickers\\icons\\question_mark.svg",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\stickers\\icons\\question_mark.svg",
       "tier": "core_icon",
       "category": "hook",
       "when_to_use": "Câu hỏi hook 1–3 giây đầu video, tạo sự tò mò và giữ chân người xem",
@@ -69,7 +69,7 @@
     },
     {
       "file": "exclamation_alert.svg",
-      "path": "D:\\ai-remotion\\assets\\stickers\\icons\\exclamation_alert.svg",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\stickers\\icons\\exclamation_alert.svg",
       "tier": "core_icon",
       "category": "hook",
       "when_to_use": "Cảnh báo quan trọng, lưu ý mẹ bỉm cần nhớ, điểm gây bất ngờ",
@@ -78,7 +78,7 @@
     },
     {
       "file": "burst_rays.svg",
-      "path": "D:\\ai-remotion\\assets\\stickers\\icons\\burst_rays.svg",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\stickers\\icons\\burst_rays.svg",
       "tier": "core_icon",
       "category": "accent",
       "when_to_use": "Tia nhấn tỏa ra quanh từ khóa/hình ảnh khi khen hoặc reveal bất ngờ",
@@ -87,7 +87,7 @@
     },
     {
       "file": "crown_top.svg",
-      "path": "D:\\ai-remotion\\assets\\stickers\\icons\\crown_top.svg",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\stickers\\icons\\crown_top.svg",
       "tier": "core_icon",
       "category": "badge",
       "when_to_use": "Gắn lên sản phẩm Top 1, chân ái, khuyên dùng số 1",
@@ -96,7 +96,7 @@
     },
     {
       "file": "fire_hot.svg",
-      "path": "D:\\ai-remotion\\assets\\stickers\\icons\\fire_hot.svg",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\stickers\\icons\\fire_hot.svg",
       "tier": "core_icon",
       "category": "badge",
       "when_to_use": "Nhấn deal hot, giá quá hời, ưu đãi giới hạn, sản phẩm đang bán chạy",
@@ -105,7 +105,7 @@
     },
     {
       "file": "chat_bubble.svg",
-      "path": "D:\\ai-remotion\\assets\\stickers\\icons\\chat_bubble.svg",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\stickers\\icons\\chat_bubble.svg",
       "tier": "core_icon",
       "category": "frame",
       "when_to_use": "Khung bong bóng chat bo tròn pastel (giống Mike Like Design) để đặt câu hỏi hoặc ghi chú ngắn",

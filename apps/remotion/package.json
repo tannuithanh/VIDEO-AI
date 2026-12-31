@@ -2,7 +2,7 @@
   "name": "ai-remotion-engine",
   "version": "1.0.0",
   "private": true,
-  "description": "Headless Remotion rendering engine for D:\\ai-remotion",
+  "description": "Headless Remotion rendering engine for E:\\PROJECT NEW\\VIDEO-AI",
   "scripts": {
     "render": "remotion render src/index.ts TikTokVideo",
     "studio": "remotion studio src/index.ts"

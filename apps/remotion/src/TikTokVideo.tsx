@@ -186,7 +186,11 @@ const SceneVideoLayer: React.FC<{ scene: SceneCue; durationFrames: number }> = (
               display: "grid",
               gridTemplateColumns: "1fr 1fr",
               gridTemplateRows: "1fr 1fr",
-              gap: 8,
+              gap:
+                scene.collage.bgColor === "#F59E0B" ||
+                scene.collage.bgColor === "#14110B"
+                  ? 4
+                  : 8,
             };
 
     const videoItems = scene.collage.videos ?? [];
@@ -344,7 +348,7 @@ const SceneCallout: React.FC<{
         <div
           style={{
             fontFamily: baseFont,
-            fontSize: 54,
+            fontSize: callout.accentColor ? 46 : 54,
             lineHeight: 1.35,
             color: "#FFFFFF",
             letterSpacing: 0.2,
@@ -367,17 +371,34 @@ const SceneCallout: React.FC<{
             return (
               <>
                 {callout.mainLine.slice(0, idx)}
-                <GradientText
-                  stops={preset.stops}
-                  shadow={preset.shadow}
-                  style={{
-                    fontFamily: hiFont,
-                    fontSize: 78,
-                    margin: "0 10px",
-                  }}
-                >
-                  {callout.mainLine.slice(idx, idx + hw.length)}
-                </GradientText>
+                {callout.accentColor ? (
+                  <span
+                    style={{
+                      fontFamily: hiFont,
+                      fontSize: 76,
+                      color: callout.accentColor,
+                      margin: "0 10px",
+                      textShadow:
+                        "0 4px 0 rgba(0,0,0,0.55), 0 10px 24px rgba(0,0,0,0.85), 0 2px 10px rgba(0,0,0,0.75)",
+                      display: "inline-block",
+                      lineHeight: 1.25,
+                    }}
+                  >
+                    {callout.mainLine.slice(idx, idx + hw.length)}
+                  </span>
+                ) : (
+                  <GradientText
+                    stops={preset.stops}
+                    shadow={preset.shadow}
+                    style={{
+                      fontFamily: hiFont,
+                      fontSize: 78,
+                      margin: "0 10px",
+                    }}
+                  >
+                    {callout.mainLine.slice(idx, idx + hw.length)}
+                  </GradientText>
+                )}
                 {callout.mainLine.slice(idx + hw.length)}
               </>
             );
@@ -983,6 +1004,118 @@ const HookOverlay: React.FC<{
       TEXT_PRESETS[hook.textPreset ?? defaultPreset ?? "honey"];
     const baseFont = fontFamilyFromFile(hook.line1Font ?? preset.baseFont);
     const hiFont = fontFamilyFromFile(hook.line2Font ?? preset.highlightFont);
+    const tagFont = fontFamilyFromFile("Montserrat-Bold.ttf");
+
+    if (lines.length === 3) {
+      const f1 = fontFamilyFromFile(hook.line1Font ?? "Kanit-Black.ttf");
+      const f2 = fontFamilyFromFile(hook.line2Font ?? "Kanit-ExtraBoldItalic.ttf");
+      const s1 = hook.line1Size ?? 64;
+      const s2 = hook.line2Size ?? 48;
+      const SHADOW_3L =
+        "0 4px 0 rgba(0,0,0,0.55), 0 10px 26px rgba(0,0,0,0.88), 0 2px 12px rgba(0,0,0,0.78)";
+      const l1Op = interpolate(frame, [0, 8], [0, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
+      const l1Y = spring({
+        frame,
+        fps,
+        config: { damping: 14, stiffness: 210 },
+        from: 14,
+        to: 0,
+      });
+      const l2Op = interpolate(frame, [8, 15], [0, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
+      const l2Y = spring({
+        frame: Math.max(0, frame - 8),
+        fps,
+        config: { damping: 14, stiffness: 210 },
+        from: 14,
+        to: 0,
+      });
+      const l3Op = interpolate(frame, [18, 23], [0, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
+      const l3S = spring({
+        frame: Math.max(0, frame - 18),
+        fps,
+        config: { damping: 11, stiffness: 250 },
+        from: 0.86,
+        to: 1,
+      });
+
+      return (
+        <div
+          style={{
+            position: "absolute",
+            top: 0,
+            bottom: 0,
+            left: 96,
+            right: 112,
+            paddingBottom: 60,
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "flex-start",
+            justifyContent: "center",
+            textAlign: "left",
+            opacity: fadeOut,
+            pointerEvents: "none",
+            zIndex: 10,
+          }}
+        >
+          <div
+            style={{
+              fontFamily: f1,
+              fontSize: s1,
+              lineHeight: 1.18,
+              color: "#FFE44D",
+              letterSpacing: 0.5,
+              textShadow: SHADOW_3L,
+              whiteSpace: "nowrap",
+              opacity: l1Op,
+              transform: `translateY(${l1Y}px)`,
+            }}
+          >
+            {lines[0]}
+          </div>
+          <div
+            style={{
+              fontFamily: f2,
+              fontSize: s2,
+              lineHeight: 1.22,
+              marginTop: 4,
+              color: "#FFFFFF",
+              textShadow: SHADOW_3L,
+              whiteSpace: "nowrap",
+              opacity: l2Op,
+              transform: `translateY(${l2Y}px)`,
+            }}
+          >
+            {lines[1]}
+          </div>
+          <div
+            style={{
+              alignSelf: "flex-end",
+              fontFamily: f1,
+              fontSize: s1,
+              lineHeight: 1.18,
+              marginTop: 6,
+              color: "#FFE44D",
+              letterSpacing: 0.5,
+              textShadow: SHADOW_3L,
+              whiteSpace: "nowrap",
+              opacity: l3Op,
+              transform: `scale(${l3S})`,
+            }}
+          >
+            {lines[2]}
+          </div>
+        </div>
+      );
+    }
     const enterOpacity = interpolate(frame, [0, 8], [0, 1], {
       extrapolateRight: "clamp",
     });
@@ -990,6 +1123,22 @@ const HookOverlay: React.FC<{
       extrapolateRight: "clamp",
       easing: Easing.out(Easing.cubic),
     });
+    const l2Scale = spring({
+      frame: Math.max(0, frame - 18),
+      fps,
+      config: { damping: 11, stiffness: 250 },
+      from: 0.84,
+      to: 1,
+    });
+    const l2Opacity = interpolate(frame, [18, 22], [0, 1], {
+      extrapolateLeft: "clamp",
+      extrapolateRight: "clamp",
+    });
+    const deepGoldShadow =
+      "drop-shadow(0 3px 0 rgba(22,18,10,0.78)) drop-shadow(0 10px 22px rgba(0,0,0,0.68)) drop-shadow(0 20px 34px rgba(0,0,0,0.42))";
+    const deepWhiteShadow =
+      "0 4px 0 rgba(20,16,8,0.52), 0 8px 22px rgba(0,0,0,0.78), 0 2px 8px rgba(0,0,0,0.65)";
+
     return (
       <div
         style={{
@@ -1001,31 +1150,68 @@ const HookOverlay: React.FC<{
           flexDirection: "column",
           alignItems: "center",
           textAlign: "center",
-          opacity: enterOpacity * fadeOut,
-          transform: `translateY(${enterY}px)`,
+          opacity: fadeOut,
           pointerEvents: "none",
           zIndex: 10,
         }}
       >
+        {hook.channelTag ? (
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: 14,
+              marginBottom: 10,
+              backgroundColor: "rgba(18,15,10,0.72)",
+              padding: "8px 24px",
+              borderRadius: 999,
+              border: "1.5px solid rgba(253,233,169,0.58)",
+              boxShadow: "0 8px 22px rgba(0,0,0,0.42)",
+              opacity: enterOpacity,
+            }}
+          >
+            <div style={{ width: 28, height: 2, backgroundColor: "#FDE9A9" }} />
+            <div
+              style={{
+                fontFamily: tagFont,
+                fontSize: 30,
+                letterSpacing: 3,
+                color: "#FDE9A9",
+                whiteSpace: "nowrap",
+              }}
+            >
+              {hook.channelTag}
+            </div>
+            <div style={{ width: 28, height: 2, backgroundColor: "#FDE9A9" }} />
+          </div>
+        ) : null}
         {lines[0] ? (
           <div
             style={{
               fontFamily: baseFont,
               fontSize: hook.line1Size ?? 52,
-              lineHeight: 1.35,
-              color: "#FFFFFF",
-              textShadow: preset.baseShadow,
+              lineHeight: hook.channelTag ? 1.15 : 1.35,
+              color: "#FFFDF5",
+              textShadow: hook.channelTag ? deepWhiteShadow : preset.baseShadow,
               whiteSpace: "nowrap",
+              opacity: enterOpacity,
+              transform: `translateY(${enterY}px)`,
             }}
           >
             {lines[0]}
           </div>
         ) : null}
         {lines[1] ? (
-          <div style={{ marginTop: 2 }}>
+          <div
+            style={{
+              marginTop: 2,
+              opacity: hook.channelTag ? l2Opacity : enterOpacity,
+              transform: hook.channelTag ? `scale(${l2Scale})` : undefined,
+            }}
+          >
             <GradientText
               stops={preset.stops}
-              shadow={preset.shadow}
+              shadow={hook.channelTag ? deepGoldShadow : preset.shadow}
               style={{
                 fontFamily: hiFont,
                 fontSize: hook.line2Size ?? 74,

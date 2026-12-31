@@ -1,4 +1,4 @@
-# Danh Mục Lỗi Đã Gặp & Tiêu Chuẩn Đã Chốt Của Kênh (`D:\ai-remotion`)
+# Danh Mục Lỗi Đã Gặp & Tiêu Chuẩn Đã Chốt Của Kênh (`E:\PROJECT NEW\VIDEO-AI`)
 
 > Tài liệu này ghi lại toàn bộ các lỗi thực tế đã gặp và những điều chủ kênh **không ưng / bắt buộc sửa** (đúc kết từ dự án `tam-lot-san-dich` và các dự án trước). **BẮT BUỘC đọc trước khi dựng bất kỳ video mới nào.**
 
@@ -34,7 +34,7 @@
 - **Lỗi đã gặp:** Đặt 3 thẻ review 5★ ở sát đỉnh màn hình và đẩy chữ Hook xuống tận dưới cùng (cách nhau 500–700px) → rời rạc, không giống video mẫu `@kieneditcuong`.
 - **Quy tắc bắt buộc:**
   - Thẻ đánh giá 5★ và cụm chữ Hook phải **gom chặt thành 1 khối trung tâm duy nhất** (cách nhau chỉ `16–24px`), tạo 1 điểm nhìn mạnh ngay giây đầu tiên.
-  - Component tái sử dụng: `D:\ai-remotion\apps\remotion\src\ReviewCard.tsx`.
+  - Component tái sử dụng: `E:\PROJECT NEW\VIDEO-AI\apps\remotion\src\ReviewCard.tsx`.
 
 ## 5. Che mờ vùng nhạy cảm trên cơ thể
 - **Lỗi đã gặp:** Cảnh nằm/lăn trên giường để lộ khe quần đùi sát đùi trong — dễ bị người xem soi hoặc vi phạm kiểm duyệt TikTok.
@@ -47,7 +47,7 @@
   - **Cảnh đo kích thước / trải sản phẩm:** Dùng **`DimensionLinesOverlay`** (đường line + mũi tên 2 đầu + viền nét đứt + pill số đo sát rìa sản phẩm).
   - **Cảnh chỉ thông số nhỏ / chi tiết bao bì:** Dùng **`MagnifierOverlay`** (kính lúp tròn phóng to quang học `2.0×`, đặt tách gọn không che chữ gốc & ngón tay).
   - **Cảnh CTA cuối video:** Luôn gắn **`ShoppingCartBadge`** (`🛒 Bấm giỏ hàng góc trái ↙`) lắc nhẹ `±5.5°` ngay dưới câu CTA.
-- Component tái sử dụng: `D:\ai-remotion\apps\remotion\src\SceneEffects.tsx`.
+- Component tái sử dụng: `E:\PROJECT NEW\VIDEO-AI\apps\remotion\src\SceneEffects.tsx`.
 
 ## 7. Chuẩn Thumbnail duy nhất cho TẤT CẢ video (Mẫu 1 — Hồng Kem Pastel Căn Giữa)
 - **Lỗi đã gặp:**
@@ -100,7 +100,7 @@
 ## 12. Tách nền nhân vật Thumbnail PHẢI nguyên vẹn (KHÔNG cắt thẳng đứng vào vai/tay)
 - **Lỗi đã gặp:** Cắt bỏ phần thùng carton bên trái của `mom_raw.jpg` bằng crop dọc cứng → nhân vật bị **mất một mảng người/cánh tay thẳng đứng** trông lở dở, kỳ cục.
 - **Quy tắc bắt buộc:**
-  - Khi tách nền nhân vật bằng `rembg` (`bria-rmbg`), **giữ NGUYÊN CHIỀU NGANG khung hình** (hoặc crop thoáng ngoài hẳn tay/vai/sản phẩm cầm trên tay) để tạo đường cắt tự nhiên, đầy đủ như [tam-lot-san-dich_thumbnail.png](file:///d:/ai-remotion/thumbnails/tam-lot-san-dich_thumbnail.png).
+  - Khi tách nền nhân vật bằng `rembg` (`bria-rmbg`), **giữ NGUYÊN CHIỀU NGANG khung hình** (hoặc crop thoáng ngoài hẳn tay/vai/sản phẩm cầm trên tay) để tạo đường cắt tự nhiên, đầy đủ như [tam-lot-san-dich_thumbnail.png](file:///E:/PROJECT NEW/VIDEO-AI/thumbnails/tam-lot-san-dich_thumbnail.png).
   - **Không bao giờ** crop sát cắt cụt thân người hay để lại đường cắt dọc thẳng băng trên Thumbnail.
 
 ## 13. Bổ sung kho SFX: luôn kiểm tra nhạc nền & ưu tiên nguồn sạch
@@ -194,7 +194,7 @@
 ---
 
 ## 23. Quy tắc đa kênh TikTok & cấu hình kênh 2 `Tân Ròm Beo` (`pastel-pink`)
-- **Nguồn cấu hình chuẩn:** `D:\ai-remotion\prompts\channels_config.json` (và workspace rule tự động nạp tại `D:\ai-remotion\GEMINI.md`).
+- **Nguồn cấu hình chuẩn:** `E:\PROJECT NEW\VIDEO-AI\prompts\channels_config.json` (và workspace rule tự động nạp tại `E:\PROJECT NEW\VIDEO-AI\GEMINI.md`).
 - **Quy tắc bắt buộc khi bắt đầu dự án mới:** Nếu người dùng chưa nêu rõ video dành cho kênh nào, **PHẢI hỏi ngay** trước khi viết kịch bản, tạo voiceover, làm Hook hay dựng video.
 - **2 kênh đã cấu hình:**
   1. **`me-bau` (Kênh 1 — Mẹ Bầu / Mẹ & Bé chính):** Xoay vòng 4 preset (`honey` / `peach` / `rose` / `sky-pop`), prompt giọng `prompts\voice_me_bim_tiktok.txt`.

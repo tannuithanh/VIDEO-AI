@@ -5,7 +5,7 @@
   "items": [
     {
       "file": "bgm_warm_cute.mp3",
-      "path": "D:\\ai-remotion\\assets\\bgm\\bgm_warm_cute.mp3",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\bgm\\bgm_warm_cute.mp3",
       "mood": "ấm áp, dễ thương, nhẹ nhàng — không lấn giọng đọc",
       "when_to_use": "Review nhẹ nhàng, đời sống mẹ & bé hằng ngày",
       "recommended_volume": 0.14,
@@ -14,7 +14,7 @@
     },
     {
       "file": "bgm_upbeat_unbox.mp3",
-      "path": "D:\\ai-remotion\\assets\\bgm\\bgm_upbeat_unbox.mp3",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\bgm\\bgm_upbeat_unbox.mp3",
       "mood": "tươi vui, dễ thương, nhịp nhanh vừa",
       "when_to_use": "Unbox & review sản phẩm mẹ & bé",
       "recommended_volume": 0.14,
@@ -23,7 +23,7 @@
     },
     {
       "file": "bgm_soft_lullaby_mom.mp3",
-      "path": "D:\\ai-remotion\\assets\\bgm\\bgm_soft_lullaby_mom.mp3",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\bgm\\bgm_soft_lullaby_mom.mp3",
       "mood": "êm dịu, ấm áp, tình cảm",
       "when_to_use": "Mẹ bầu, đồ sơ sinh, tâm sự nhẹ nhàng",
       "recommended_volume": 0.14,
@@ -32,7 +32,7 @@
     },
     {
       "file": "bgm_aesthetic_cafe.mp3",
-      "path": "D:\\ai-remotion\\assets\\bgm\\bgm_aesthetic_cafe.mp3",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\bgm\\bgm_aesthetic_cafe.mp3",
       "mood": "lo-fi chill hiện đại kiểu Hàn",
       "when_to_use": "Phong cách korean-glass / clean-editorial, khăn ướt & mỹ phẩm",
       "recommended_volume": 0.14,
@@ -41,7 +41,7 @@
     },
     {
       "file": "bgm_happy_shopping.mp3",
-      "path": "D:\\ai-remotion\\assets\\bgm\\bgm_happy_shopping.mp3",
+      "path": "E:\\PROJECT NEW\\VIDEO-AI\\assets\\bgm\\bgm_happy_shopping.mp3",
       "mood": "rộn ràng, vui tươi, năng động",
       "when_to_use": "Deal hời, combo đi sinh, nhiều món",
       "recommended_volume": 0.14,

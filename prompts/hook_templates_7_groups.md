@@ -1,4 +1,4 @@
-# Bộ 7 Nhóm Câu Hook Chuẩn Cho Video TikTok (`D:\ai-remotion`)
+# Bộ 7 Nhóm Câu Hook Chuẩn Cho Video TikTok (`E:\PROJECT NEW\VIDEO-AI`)
 
 Mỗi khi làm video mới có Hook, **bắt buộc tạo đủ 7 kiểu Hook** (mỗi nhóm chọn/biến tấu 1 câu phù hợp nhất với sản phẩm) để gửi người dùng duyệt trước ở **Cổng 1 — Duyệt Hook**.
 

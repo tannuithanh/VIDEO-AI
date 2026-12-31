@@ -19,7 +19,7 @@ from dotenv import load_dotenv
 from google import genai
 from google.genai import types
 
-ROOT_DIR = Path(r"D:\ai-remotion")
+ROOT_DIR = Path(__file__).resolve().parent.parent
 ENV_PATH = ROOT_DIR / ".env"
 CHANNELS_CONFIG_PATH = ROOT_DIR / "prompts" / "channels_config.json"
 DEFAULT_PROMPT_PATH = ROOT_DIR / "prompts" / "voice_me_bim_tiktok.txt"

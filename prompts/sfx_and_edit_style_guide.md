@@ -9,7 +9,7 @@ Tài liệu được phân tích trực tiếp từ **7 video mẫu** do ngườ
 ## PHẦN 1: BẢNG PHÂN TÍCH SFX TỪ 3 FACEBOOK REELS
 
 > [!TIP]
-> Cả 3 video Facebook đều **không có giọng nói và không có nhạc nền đè lên** — hoàn toàn **đủ sạch để cắt trực tiếp bằng `FFmpeg`** lưu vào `D:\ai-remotion\assets\sfx\`, sau đó chuẩn hóa âm lượng và đánh nhãn trong `sfx_catalog.json`.
+> Cả 3 video Facebook đều **không có giọng nói và không có nhạc nền đè lên** — hoàn toàn **đủ sạch để cắt trực tiếp bằng `FFmpeg`** lưu vào `E:\PROJECT NEW\VIDEO-AI\assets\sfx\`, sau đó chuẩn hóa âm lượng và đánh nhãn trong `sfx_catalog.json`.
 
 ### FB1 — Viral Sound Effects (15s)
 | Mốc thời gian | Tên gốc | Đặc trưng âm thanh | Thời điểm nên dùng | Mức độ hợp review mẹ & bé |
@@ -110,9 +110,9 @@ Tài liệu được phân tích trực tiếp từ **7 video mẫu** do ngườ
 
 ---
 
-## PHẦN 3: QUY TẮC ÁP DỤNG CHO HỆ THỐNG `D:\ai-remotion`
+## PHẦN 3: QUY TẮC ÁP DỤNG CHO HỆ THỐNG `E:\PROJECT NEW\VIDEO-AI`
 
-### Bộ SFX cốt lõi nên trích xuất ngay vào `D:\ai-remotion\assets\sfx\`
+### Bộ SFX cốt lõi nên trích xuất ngay vào `E:\PROJECT NEW\VIDEO-AI\assets\sfx\`
 Đề xuất cắt từ 3 video FB (đã kiểm chứng sạch) thành các file đặt tên **theo công dụng** + lưu vào `sfx_catalog.json`:
 1. `pop_bloop.wav` *(từ FB1 — BLOOP)* → Bật sticker, icon, bong bóng chat
 2. `transition_film_burn.wav` *(từ FB1 — FILM BURN)* → Cắt nhanh B-roll

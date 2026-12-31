@@ -1,152 +1,92 @@
 import React, { useMemo } from "react";
 import { AbsoluteFill, Img, staticFile, useCurrentFrame } from "remotion";
-import { GradientText, TEXT_PRESETS } from "./SceneEffects";
-import type { TextPresetName } from "./types";
+
+const FRAMES_DIR = "projects/me-bau/thuoc-tao-bon/hook_frames";
 
 const FONT_FILES = [
-  "AlexBrush-Regular.ttf",
   "Anton-Regular.ttf",
-  "BeVietnamPro-Black.ttf",
-  "BeVietnamPro-Medium.ttf",
   "Carattere-Regular.ttf",
   "DancingScript-Bold.ttf",
   "DelaGothicOne-Regular.ttf",
-  "Georama-Regular.ttf",
-  "GreatVibes-Regular.ttf",
-  "Inter-Regular.ttf",
-  "Italianno-Regular.ttf",
+  "Inter-SemiBold.ttf",
   "Kanit-Black.ttf",
   "Kanit-ExtraBoldItalic.ttf",
   "Montserrat-Bold.ttf",
-  "NotoSans-Regular.ttf",
   "Oswald-Bold.ttf",
   "PlayfairDisplay-Black.ttf",
-  "PlayfairDisplay-Bold.ttf",
 ];
 
 function ff(file: string): string {
-  return `hgl_${file.replace(/[^a-zA-Z0-9]/g, "_")}`;
+  return `hgl5_${file.replace(/[^a-zA-Z0-9]/g, "_")}`;
 }
 
-type GridLayoutType = "single" | "grid-2x2" | "strips-4" | "polaroid-2x2";
+const SHADOW_3L =
+  "0 4px 0 rgba(0,0,0,0.55), 0 10px 26px rgba(0,0,0,0.88), 0 2px 12px rgba(0,0,0,0.78)";
 
-interface HookSlideSpec {
+const CELLS = [
+  { file: "f1_pho_bowl.jpg", pos: "50% 48%" },
+  { file: "f8_pho_lift.jpg", pos: "50% 24%" },
+  { file: "f3_bac_xiu.jpg", pos: "50% 26%" },
+  { file: "f7_biogaia_clean_box.jpg", pos: "50% 44%" },
+];
+
+interface FontOption {
   badge: string;
-  singleFrame?: string;
-  gridFrames?: [string, string, string, string];
-  gridPositions?: [string, string, string, string];
-  gridLayout: GridLayoutType;
-  preset: TextPresetName;
-  line1: string;
-  line1Font: string;
-  line1Size: number;
-  line2: string;
-  line2Font: string;
-  line2Size: number;
-  top: number;
+  hiFont: string;
+  hiSize: number;
+  subFont: string;
+  subSize: number;
+  hiLetterSpacing?: number;
 }
 
-const SLIDES: HookSlideSpec[] = [
+const OPTIONS: FontOption[] = [
   {
-    badge: "Mẫu 1/7  |  Nhóm 1: Giật mình  |  Rose  |  Carattere + Anton Regular",
-    singleFrame: "projects/me-bau/dai-bau-peewees/hook_frames/f1_stairs_smile.jpg",
-    gridLayout: "single",
-    preset: "rose",
-    line1: "Sao giờ em mới biết",
-    line1Font: "Carattere-Regular.ttf",
-    line1Size: 86,
-    line2: "ĐAI BẦU NHẸ BỤNG NÀY?!",
-    line2Font: "Anton-Regular.ttf",
-    line2Size: 78,
-    top: 215,
+    badge: "Font 1/5  |  Kanit Black + Kanit ExtraBold Italic (Năng động TikTok)",
+    hiFont: "Kanit-Black.ttf",
+    hiSize: 64,
+    subFont: "Kanit-ExtraBoldItalic.ttf",
+    subSize: 48,
+    hiLetterSpacing: 0.5,
   },
   {
-    badge: "Mẫu 2/7  |  Nhóm 2: Đánh nỗi đau  |  Peach  |  Be Vietnam Pro + Kanit Black",
-    singleFrame: "projects/me-bau/dai-bau-peewees/hook_frames/f2_side_bump.jpg",
-    gridLayout: "single",
-    preset: "peach",
-    line1: "Bụng bị trì xuống, đau lưng?",
-    line1Font: "BeVietnamPro-Medium.ttf",
-    line1Size: 46,
-    line2: "ĐEO NGAY EM ĐAI NÀY!",
-    line2Font: "Kanit-Black.ttf",
-    line2Size: 64,
-    top: 235,
+    badge: "Font 2/5  |  Playfair Black + Carattere (Sang trọng tạp chí + viết tay)",
+    hiFont: "PlayfairDisplay-Black.ttf",
+    hiSize: 60,
+    subFont: "Carattere-Regular.ttf",
+    subSize: 76,
+    hiLetterSpacing: 0.3,
   },
   {
-    badge: "Mẫu 3/7  |  Nhóm 3: Đời sống  |  Rose  |  Dancing Script + Dela Gothic One",
-    singleFrame: "projects/me-bau/dai-bau-peewees/hook_frames/f3_stairs_walk.jpg",
-    gridLayout: "single",
-    preset: "rose",
-    line1: "Bầu tháng cuối đi vẫn nhẹ tênh",
-    line1Font: "DancingScript-Bold.ttf",
-    line1Size: 70,
-    line2: "NHỜ TRỢ THỦ NÀY ĐÂY!",
-    line2Font: "DelaGothicOne-Regular.ttf",
-    line2Size: 50,
-    top: 1290,
+    badge: "Font 3/5  |  Anton + Dancing Script (Poster cao sắc nét + viết tay)",
+    hiFont: "Anton-Regular.ttf",
+    hiSize: 76,
+    subFont: "DancingScript-Bold.ttf",
+    subSize: 66,
+    hiLetterSpacing: 1.2,
   },
   {
-    badge: "Mẫu 4/7  |  Nhóm 4: Review thực tế  |  Sky Pop  |  Noto Sans + Oswald Bold",
-    singleFrame: "projects/me-bau/dai-bau-peewees/hook_frames/f4_lycra_stretch.jpg",
-    gridLayout: "single",
-    preset: "sky-pop",
-    line1: "Đai bầu Peewees có đáng mua?",
-    line1Font: "NotoSans-Regular.ttf",
-    line1Size: 46,
-    line2: "TRẢI NGHIỆM THỰC TẾ ĐÂY!",
-    line2Font: "Oswald-Bold.ttf",
-    line2Size: 70,
-    top: 1180,
+    badge: "Font 4/5  |  Oswald Bold + Montserrat Bold (Sắc gọn, hiện đại dễ đọc)",
+    hiFont: "Oswald-Bold.ttf",
+    hiSize: 72,
+    subFont: "Montserrat-Bold.ttf",
+    subSize: 46,
+    hiLetterSpacing: 1.0,
   },
   {
-    badge: "Mẫu 5/7  |  Nhóm 5: Deal hời  |  Peach  |  Kanit ExtraBold Italic + Black",
-    singleFrame: "projects/me-bau/dai-bau-peewees/hook_frames/f5_extension_piece.jpg",
-    gridLayout: "single",
-    preset: "peach",
-    line1: "Tặng kèm miếng nối tăng size",
-    line1Font: "Kanit-ExtraBoldItalic.ttf",
-    line1Size: 48,
-    line2: "DÙNG TRỌN THAI KỲ QUÁ HỜI!",
-    line2Font: "Kanit-Black.ttf",
-    line2Size: 58,
-    top: 1280,
-  },
-  {
-    badge: "Mẫu 6/7  |  Nhóm 6: Giải pháp  |  Rose  |  Georama + Playfair Display Black",
-    singleFrame: "projects/me-bau/dai-bau-peewees/hook_frames/f6_back_logo.jpg",
-    gridLayout: "single",
-    preset: "rose",
-    line1: "Giải pháp nhỏ cho mẹ bầu lớn",
-    line1Font: "Georama-Regular.ttf",
-    line1Size: 46,
-    line2: "ĐỠ BỤNG, GIẢM ĐAU LƯNG",
-    line2Font: "PlayfairDisplay-Black.ttf",
-    line2Size: 58,
-    top: 230,
-  },
-  {
-    badge: "Mẫu 7/7  |  Nhóm 7: Cấp bách  |  Rose  |  AlexBrush + Be Vietnam Pro Black",
-    singleFrame: "projects/me-bau/dai-bau-peewees/hook_frames/f7_chair_reading.jpg",
-    gridLayout: "single",
-    preset: "rose",
-    line1: "Ước gì biết sớm hơn",
-    line1Font: "AlexBrush-Regular.ttf",
-    line1Size: 86,
-    line2: "CHÂN ÁI CHO MẸ BẦU!",
-    line2Font: "BeVietnamPro-Black.ttf",
-    line2Size: 56,
-    top: 225,
+    badge: "Font 5/5  |  Dela Gothic One + Dancing Script (Khối dày bản rộng)",
+    hiFont: "DelaGothicOne-Regular.ttf",
+    hiSize: 48,
+    subFont: "DancingScript-Bold.ttf",
+    subSize: 66,
+    hiLetterSpacing: 0.2,
   },
 ];
 
 export const HookGallery: React.FC = () => {
   const frame = useCurrentFrame();
-  const idx = Math.max(0, Math.min(SLIDES.length - 1, frame));
-  const slide = SLIDES[idx];
-  const preset = TEXT_PRESETS[slide.preset];
+  const opt = OPTIONS[Math.max(0, Math.min(OPTIONS.length - 1, frame))];
 
-  const fontFaceCss = useMemo(
+  const fontCss = useMemo(
     () =>
       FONT_FILES.map(
         (f) => `
@@ -159,208 +99,117 @@ export const HookGallery: React.FC = () => {
     []
   );
 
-  const renderGrid = () => {
-    if (slide.gridLayout === "single" && slide.singleFrame) {
-      return (
-        <div style={{ position: "absolute", inset: 0 }}>
-          <Img
-            src={staticFile(slide.singleFrame)}
-            style={{
-              width: "100%",
-              height: "100%",
-              objectFit: "cover",
-            }}
-          />
-        </div>
-      );
-    }
-
-    const frames = slide.gridFrames ?? [
-      slide.singleFrame ?? "",
-      slide.singleFrame ?? "",
-      slide.singleFrame ?? "",
-      slide.singleFrame ?? "",
-    ];
-    const positions = slide.gridPositions ?? ["50% 50%", "50% 50%", "50% 50%", "50% 50%"];
-    if (slide.gridLayout === "strips-4") {
-      return (
-        <div
-          style={{
-            position: "absolute",
-            inset: 0,
-            backgroundColor: "#FFFFFF",
-            display: "grid",
-            gridTemplateColumns: "1fr",
-            gridTemplateRows: "repeat(4, 1fr)",
-            gap: 6,
-          }}
-        >
-          {frames.map((src, i) => (
-            <div key={i} style={{ overflow: "hidden", width: "100%", height: "100%" }}>
-              <Img
-                src={staticFile(src)}
-                style={{
-                  width: "100%",
-                  height: "100%",
-                  objectFit: "cover",
-                  objectPosition: positions[i],
-                }}
-              />
-            </div>
-          ))}
-        </div>
-      );
-    }
-
-    if (slide.gridLayout === "polaroid-2x2") {
-      return (
-        <div
-          style={{
-            position: "absolute",
-            inset: 0,
-            backgroundColor: slide.preset === "pastel-pink" ? "#FFF5F9" : "#FFFDF9",
-            padding: "210px 28px 180px 28px",
-            boxSizing: "border-box",
-            display: "grid",
-            gridTemplateColumns: "1fr 1fr",
-            gridTemplateRows: "1fr 1fr",
-            gap: 18,
-          }}
-        >
-          {frames.map((src, i) => (
-            <div
-              key={i}
-              style={{
-                overflow: "hidden",
-                width: "100%",
-                height: "100%",
-                borderRadius: 24,
-                boxShadow: "0 10px 26px rgba(0,0,0,0.12)",
-                backgroundColor: "#F5F5F4",
-              }}
-            >
-              <Img
-                src={staticFile(src)}
-                style={{
-                  width: "100%",
-                  height: "100%",
-                  objectFit: "cover",
-                  objectPosition: positions[i],
-                }}
-              />
-            </div>
-          ))}
-        </div>
-      );
-    }
-
-    // Default: grid-2x2 full bleed
-    return (
+  return (
+    <AbsoluteFill style={{ backgroundColor: "#14110B", overflow: "hidden" }}>
+      <style>{fontCss}</style>
       <div
         style={{
           position: "absolute",
           inset: 0,
-          backgroundColor: "#FFFFFF",
+          backgroundColor: "#14110B",
           display: "grid",
           gridTemplateColumns: "1fr 1fr",
           gridTemplateRows: "1fr 1fr",
-          gap: 8,
+          gap: 4,
         }}
       >
-        {frames.map((src, i) => (
-          <div key={i} style={{ overflow: "hidden", width: "100%", height: "100%" }}>
+        {CELLS.map((c, i) => (
+          <div key={i} style={{ width: "100%", height: "100%", overflow: "hidden" }}>
             <Img
-              src={staticFile(src)}
-              style={{
-                width: "100%",
-                height: "100%",
-                objectFit: "cover",
-                objectPosition: positions[i],
-              }}
+              src={staticFile(`${FRAMES_DIR}/${c.file}`)}
+              style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: c.pos }}
             />
           </div>
         ))}
       </div>
-    );
-  };
 
-  return (
-    <AbsoluteFill style={{ backgroundColor: "#111", overflow: "hidden" }}>
-      <style>{fontFaceCss}</style>
-
-      {/* 4-frame vlog layout — 100% original video color, ZERO full-screen dark scrim */}
-      {renderGrid()}
-
-      {/* Discreet selection badge at top for Gate 1 review only */}
+      {/* Tiny label pill at top */}
       <div
         style={{
           position: "absolute",
-          top: 72,
-          left: 24,
-          right: 24,
+          top: 64,
+          left: 32,
+          right: 32,
           display: "flex",
           justifyContent: "center",
-          zIndex: 10,
+          zIndex: 30,
         }}
       >
         <div
           style={{
-            padding: "8px 22px",
+            padding: "8px 20px",
             borderRadius: 999,
-            backgroundColor: "rgba(15,23,42,0.74)",
+            backgroundColor: "rgba(18,16,12,0.78)",
             backdropFilter: "blur(10px)",
-            border: "1px solid rgba(255,255,255,0.28)",
-            color: "#FFFFFF",
-            fontFamily: ff("Inter-Regular.ttf"),
-            fontSize: 19,
-            letterSpacing: 0.2,
+            border: "1px solid rgba(255,228,77,0.55)",
+            color: "#FFFDF5",
+            fontFamily: ff("Inter-SemiBold.ttf"),
+            fontSize: 18,
             whiteSpace: "nowrap",
-            boxShadow: "0 8px 20px rgba(0,0,0,0.28)",
+            boxShadow: "0 8px 20px rgba(0,0,0,0.36)",
           }}
         >
-          {slide.badge}
+          {opt.badge}
         </div>
       </div>
 
-      {/* Exact guide font pair + 3-stop gradient + 3-layer drop-shadow (localized soft glow only, no full-screen scrim) */}
+      {/* Staggered 3-line Hook text */}
       <div
         style={{
           position: "absolute",
-          top: slide.top,
-          left: 72,
-          right: 72,
+          top: 0,
+          bottom: 0,
+          left: 96,
+          right: 112,
           display: "flex",
           flexDirection: "column",
-          alignItems: "center",
-          textAlign: "center",
-          zIndex: 8,
-          filter: "drop-shadow(0 6px 18px rgba(0,0,0,0.45))",
+          alignItems: "flex-start",
+          justifyContent: "center",
+          textAlign: "left",
+          zIndex: 20,
+          paddingBottom: 60,
         }}
       >
         <div
           style={{
-            fontFamily: ff(slide.line1Font),
-            fontSize: slide.line1Size,
-            lineHeight: 1.32,
-            color: "#FFFFFF",
-            textShadow: `${preset.baseShadow}, 0 4px 18px rgba(0,0,0,0.58)`,
+            fontFamily: ff(opt.hiFont),
+            fontSize: opt.hiSize,
+            lineHeight: 1.18,
+            color: "#FFE44D",
+            letterSpacing: opt.hiLetterSpacing ?? 0.5,
+            textShadow: SHADOW_3L,
             whiteSpace: "nowrap",
           }}
         >
-          {slide.line1}
+          BẦU 29W TĂNG 20KG
         </div>
-        <div style={{ marginTop: 2 }}>
-          <GradientText
-            stops={preset.stops}
-            shadow={preset.shadow}
-            style={{
-              fontFamily: ff(slide.line2Font),
-              fontSize: slide.line2Size,
-              whiteSpace: "nowrap",
-            }}
-          >
-            {slide.line2}
-          </GradientText>
+        <div
+          style={{
+            fontFamily: ff(opt.subFont),
+            fontSize: opt.subSize,
+            lineHeight: 1.22,
+            marginTop: 4,
+            color: "#FFFFFF",
+            textShadow: SHADOW_3L,
+            whiteSpace: "nowrap",
+          }}
+        >
+          Không sợ mập chỉ sợ...
+        </div>
+        <div
+          style={{
+            alignSelf: "flex-end",
+            fontFamily: ff(opt.hiFont),
+            fontSize: opt.hiSize,
+            lineHeight: 1.18,
+            marginTop: 6,
+            color: "#FFE44D",
+            letterSpacing: opt.hiLetterSpacing ?? 0.5,
+            textShadow: SHADOW_3L,
+            whiteSpace: "nowrap",
+          }}
+        >
+          CHƯA ĐẺ ĐÃ BỊ TRĨ
         </div>
       </div>
     </AbsoluteFill>

@@ -1,0 +1,727 @@
+{
+  "channel": "me-bau",
+  "durationSec": 42.3,
+  "fps": 30,
+  "textPreset": "honey",
+  "storyboardDir": "projects/me-bau/thuoc-tao-bon/storyboard",
+  "autoTransitionSfx": false,
+  "showSafeZone": false,
+  "voiceover": {
+    "src": "projects/me-bau/thuoc-tao-bon/voice_v2.wav",
+    "volume": 1.0
+  },
+  "bgm": {
+    "src": "assets/bgm/bgm_upbeat_unbox.mp3",
+    "volume": 0.14
+  },
+  "words": [],
+  "hook": {
+    "styleVariant": "clean-minimal",
+    "textPreset": "honey",
+    "line1Font": "Kanit-Black.ttf",
+    "line1Size": 64,
+    "line2Font": "Kanit-ExtraBoldItalic.ttf",
+    "line2Size": 48,
+    "startSec": 0.0,
+    "endSec": 4.25,
+    "headlineLines": [
+      "BẦU 29W TĂNG 20KG",
+      "Không sợ mập chỉ sợ...",
+      "CHƯA ĐẺ ĐÃ BỊ TRĨ"
+    ]
+  },
+  "keywordPops": [
+    {
+      "text": "ĐẦU RA KHỔ QUÁ",
+      "highlightWord": "KHỔ QUÁ",
+      "textPreset": "honey",
+      "atSec": 8.4,
+      "durationSec": 1.85,
+      "top": 1160,
+      "style": "clean-minimal",
+      "accentColor": "#FFE44D",
+      "baseFont": "Kanit-ExtraBoldItalic.ttf",
+      "highlightFont": "Kanit-Black.ttf"
+    },
+    {
+      "text": "KHÔNG ĂN THUA",
+      "highlightWord": "KHÔNG ĂN THUA",
+      "textPreset": "honey",
+      "atSec": 14.3,
+      "durationSec": 1.25,
+      "top": 1180,
+      "style": "clean-minimal",
+      "accentColor": "#FFE44D",
+      "baseFont": "Kanit-ExtraBoldItalic.ttf",
+      "highlightFont": "Kanit-Black.ttf"
+    }
+  ],
+  "sfx": [
+    {
+      "file": "whoosh_swish_clean.wav",
+      "atSec": 0.0,
+      "volume": 0.5
+    },
+    {
+      "file": "pop_bloop.wav",
+      "atSec": 0.65,
+      "volume": 0.54
+    },
+    {
+      "file": "ding_message.wav",
+      "atSec": 1.4,
+      "volume": 0.52
+    },
+    {
+      "file": "pop_bloop.wav",
+      "atSec": 8.4,
+      "volume": 0.5
+    },
+    {
+      "file": "fx_negative_glitch_1.wav",
+      "atSec": 14.3,
+      "volume": 0.5
+    },
+    {
+      "file": "reveal_cute_pyui.wav",
+      "atSec": 16.0,
+      "volume": 0.54
+    },
+    {
+      "file": "sparkle_magic.wav",
+      "atSec": 23.0,
+      "volume": 0.5
+    },
+    {
+      "file": "pop_bloop.wav",
+      "atSec": 27.6,
+      "volume": 0.52
+    },
+    {
+      "file": "ding_message.wav",
+      "atSec": 38.6,
+      "volume": 0.52
+    }
+  ],
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 4.25,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/b144d34162514996b22d6e6c2d05ea25.mp4",
+      "footageStartSec": 19.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "transitionIn": "none",
+      "label": "Hook 5 (4 video 2×2 line vàng)",
+      "collage": {
+        "layout": "grid-2x2",
+        "bgColor": "#14110B",
+        "frames": [
+          "projects/me-bau/thuoc-tao-bon/hook_frames/f1_pho_bowl.jpg",
+          "projects/me-bau/thuoc-tao-bon/hook_frames/f8_pho_lift.jpg",
+          "projects/me-bau/thuoc-tao-bon/hook_frames/f3_bac_xiu.jpg",
+          "projects/me-bau/thuoc-tao-bon/hook_frames/f7_biogaia_clean_box.jpg"
+        ],
+        "positions": [
+          "50% 48%",
+          "50% 24%",
+          "50% 26%",
+          "50% 44%"
+        ],
+        "videos": [
+          {
+            "src": "projects/me-bau/thuoc-tao-bon/clips/img_8972.mp4",
+            "startSec": 0.0,
+            "position": "50% 48%"
+          },
+          {
+            "src": "projects/me-bau/thuoc-tao-bon/clips/b144d34162514996b22d6e6c2d05ea25.mp4",
+            "startSec": 19.0,
+            "position": "50% 24%"
+          },
+          {
+            "src": "projects/me-bau/thuoc-tao-bon/clips/66e9d207d2cc4ee2a9d619027ef6cd49.mp4",
+            "startSec": 0.5,
+            "position": "50% 26%"
+          },
+          {
+            "src": "projects/me-bau/thuoc-tao-bon/clips/b86016d4c316477cac3ecbc45f91e9fa.mp4",
+            "startSec": 10.5,
+            "position": "50% 44%"
+          }
+        ]
+      }
+    },
+    {
+      "startSec": 4.25,
+      "endSec": 6.8,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/img_8972.mp4",
+      "footageStartSec": 0.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "focus-zoom",
+      "focusOrigin": [
+        50,
+        52
+      ],
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 8,
+      "label": "Tô phở sáng (trống chữ)"
+    },
+    {
+      "startSec": 6.8,
+      "endSec": 10.45,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/b144d34162514996b22d6e6c2d05ea25.mp4",
+      "footageStartSec": 20.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "punch-in",
+      "transitionIn": "none",
+      "label": "Ăn phở + KeywordPop đầu ra khổ quá"
+    },
+    {
+      "startSec": 10.45,
+      "endSec": 14.1,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/66e9d207d2cc4ee2a9d619027ef6cd49.mp4",
+      "footageStartSec": 0.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "transitionIn": "whip-left",
+      "transitionFrames": 8,
+      "transitionSfx": "whoosh_whip.wav",
+      "transitionSfxVolume": 0.26,
+      "label": "Uống bạc xỉu (trống chữ)",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.03
+    },
+    {
+      "startSec": 14.1,
+      "endSec": 15.65,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/66e9d207d2cc4ee2a9d619027ef6cd49.mp4",
+      "footageStartSec": 3.85,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "transitionIn": "none",
+      "label": "Cận mặt + KeywordPop không ăn thua",
+      "zoomFrom": 1.03,
+      "zoomTo": 1.06
+    },
+    {
+      "startSec": 15.65,
+      "endSec": 19.75,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/b86016d4c316477cac3ecbc45f91e9fa.mp4",
+      "footageStartSec": 10.5,
+      "footageVolume": 0.25,
+      "cameraMotion": "focus-zoom",
+      "focusOrigin": [
+        50,
+        52
+      ],
+      "transitionIn": "whip-right",
+      "transitionFrames": 8,
+      "transitionSfx": "whoosh_whip.wav",
+      "transitionSfxVolume": 0.26,
+      "label": "Reveal hộp BioGaia",
+      "callout": {
+        "mainLine": "MEN VI SINH BIOGAIA",
+        "subLine": "Dạng viên dành cho mẹ bầu",
+        "highlightWord": "BIOGAIA",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 220,
+        "preset": "A",
+        "styleVariant": "clean-minimal",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf"
+      }
+    },
+    {
+      "startSec": 19.75,
+      "endSec": 23.85,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/b86016d4c316477cac3ecbc45f91e9fa.mp4",
+      "footageStartSec": 29.5,
+      "footageVolume": 0.0,
+      "cameraMotion": "pan-up",
+      "motionIntensity": 0.5,
+      "transitionIn": "none",
+      "label": "Chủng lợi khuẩn L.reuteri Protectis",
+      "callout": {
+        "mainLine": "L.REUTERI PROTECTIS",
+        "subLine": "Lợi khuẩn có nguồn gốc từ sữa mẹ",
+        "highlightWord": "L.REUTERI",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 220,
+        "preset": "B",
+        "styleVariant": "clean-minimal",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf"
+      }
+    },
+    {
+      "startSec": 23.85,
+      "endSec": 26.9,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/f8dbb8aa97224079afb98c1ab6711367.mp4",
+      "footageStartSec": 4.5,
+      "footageVolume": 0.0,
+      "cameraMotion": "breathing",
+      "transitionIn": "none",
+      "label": "Hơn 200 nghiên cứu lâm sàng (hộp + vỉ)",
+      "callout": {
+        "mainLine": "HƠN 200 NGHIÊN CỨU",
+        "subLine": "Lâm sàng theo thông tin hãng",
+        "highlightWord": "200",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 210,
+        "preset": "A",
+        "styleVariant": "clean-minimal",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf"
+      }
+    },
+    {
+      "startSec": 26.9,
+      "endSec": 30.75,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/f8dbb8aa97224079afb98c1ab6711367.mp4",
+      "footageStartSec": 18.0,
+      "footageVolume": 0.35,
+      "cameraMotion": "linear",
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 6,
+      "label": "Viên nhai vị dâu (Tracking 3D)",
+      "pointerCallout": {
+        "label": "Viên nhai vị dâu",
+        "targetX": 390,
+        "targetY": 885,
+        "labelX": 320,
+        "labelY": 440,
+        "followLabelOffset": [
+          -70,
+          -445
+        ],
+        "minimal": true,
+        "enable3D": true,
+        "delayFrames": 0,
+        "targetTrack": [
+          {
+            "t": 0.0,
+            "x": 302.8,
+            "y": 862.7,
+            "v": 1
+          },
+          {
+            "t": 0.067,
+            "x": 312.2,
+            "y": 867.0,
+            "v": 1
+          },
+          {
+            "t": 0.133,
+            "x": 331.8,
+            "y": 863.0,
+            "v": 1
+          },
+          {
+            "t": 0.2,
+            "x": 352.8,
+            "y": 849.6,
+            "v": 1
+          },
+          {
+            "t": 0.267,
+            "x": 372.0,
+            "y": 837.6,
+            "v": 1
+          },
+          {
+            "t": 0.333,
+            "x": 380.9,
+            "y": 833.9,
+            "v": 1
+          },
+          {
+            "t": 0.4,
+            "x": 382.0,
+            "y": 835.8,
+            "v": 1
+          },
+          {
+            "t": 0.467,
+            "x": 379.8,
+            "y": 839.5,
+            "v": 1
+          },
+          {
+            "t": 0.533,
+            "x": 379.0,
+            "y": 841.0,
+            "v": 1
+          },
+          {
+            "t": 0.6,
+            "x": 377.5,
+            "y": 842.5,
+            "v": 1
+          },
+          {
+            "t": 0.667,
+            "x": 370.2,
+            "y": 844.3,
+            "v": 1
+          },
+          {
+            "t": 0.733,
+            "x": 357.5,
+            "y": 842.5,
+            "v": 1
+          },
+          {
+            "t": 0.8,
+            "x": 340.1,
+            "y": 836.3,
+            "v": 1
+          },
+          {
+            "t": 0.867,
+            "x": 320.8,
+            "y": 835.0,
+            "v": 1
+          },
+          {
+            "t": 0.933,
+            "x": 314.4,
+            "y": 845.4,
+            "v": 1
+          },
+          {
+            "t": 1.0,
+            "x": 332.1,
+            "y": 849.8,
+            "v": 1
+          },
+          {
+            "t": 1.067,
+            "x": 364.8,
+            "y": 845.6,
+            "v": 1
+          },
+          {
+            "t": 1.133,
+            "x": 394.3,
+            "y": 853.3,
+            "v": 1
+          },
+          {
+            "t": 1.2,
+            "x": 407.3,
+            "y": 868.9,
+            "v": 1
+          },
+          {
+            "t": 1.267,
+            "x": 404.5,
+            "y": 881.3,
+            "v": 1
+          },
+          {
+            "t": 1.333,
+            "x": 398.2,
+            "y": 886.8,
+            "v": 1
+          },
+          {
+            "t": 1.4,
+            "x": 395.3,
+            "y": 886.6,
+            "v": 1
+          },
+          {
+            "t": 1.467,
+            "x": 392.4,
+            "y": 885.1,
+            "v": 1
+          },
+          {
+            "t": 1.533,
+            "x": 387.9,
+            "y": 884.9,
+            "v": 1
+          },
+          {
+            "t": 1.6,
+            "x": 385.6,
+            "y": 885.0,
+            "v": 1
+          },
+          {
+            "t": 1.667,
+            "x": 388.1,
+            "y": 884.5,
+            "v": 1
+          },
+          {
+            "t": 1.733,
+            "x": 396.3,
+            "y": 887.2,
+            "v": 1
+          },
+          {
+            "t": 1.8,
+            "x": 418.1,
+            "y": 902.1,
+            "v": 1
+          },
+          {
+            "t": 1.867,
+            "x": 470.4,
+            "y": 922.6,
+            "v": 1
+          },
+          {
+            "t": 1.933,
+            "x": 540.9,
+            "y": 959.0,
+            "v": 1
+          },
+          {
+            "t": 2.0,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 2.067,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 2.133,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 2.2,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 2.267,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 2.333,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 2.4,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 2.467,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 2.533,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 2.6,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 2.667,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 2.733,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 2.8,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 2.867,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 2.933,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 3.0,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 3.067,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 3.133,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 3.2,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 3.267,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 3.333,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 3.4,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 3.467,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 3.533,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 3.6,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 3.667,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 3.733,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 3.8,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          },
+          {
+            "t": 3.867,
+            "x": 574.4,
+            "y": 988.7,
+            "v": 0
+          }
+        ]
+      },
+      "zoomFrom": 1.0,
+      "zoomTo": 1.0
+    },
+    {
+      "startSec": 30.75,
+      "endSec": 34.6,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/f8dbb8aa97224079afb98c1ab6711367.mp4",
+      "footageStartSec": 23.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "zoom-out-reveal",
+      "transitionIn": "none",
+      "label": "Uống nước + Kiên trì 2 tuần - 1 tháng",
+      "callout": {
+        "mainLine": "KIÊN TRÌ 2 TUẦN ĐẾN 1 THÁNG",
+        "subLine": "Dùng đều đặn theo hướng dẫn",
+        "highlightWord": "2 TUẦN ĐẾN 1 THÁNG",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 210,
+        "preset": "B",
+        "styleVariant": "clean-minimal",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf"
+      }
+    },
+    {
+      "startSec": 34.6,
+      "endSec": 38.0,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/b86016d4c316477cac3ecbc45f91e9fa.mp4",
+      "footageStartSec": 45.8,
+      "footageVolume": 0.0,
+      "cameraMotion": "breathing",
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 8,
+      "label": "Hỏi thăm các mom (trống chữ)"
+    },
+    {
+      "startSec": 38.0,
+      "endSec": 42.3,
+      "footageSrc": "projects/me-bau/thuoc-tao-bon/clips/b86016d4c316477cac3ecbc45f91e9fa.mp4",
+      "footageStartSec": 50.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "punch-in",
+      "transitionIn": "none",
+      "label": "CTA + Nút giỏ hàng góc trái",
+      "callout": {
+        "mainLine": "MẤY NGÀY ĐI 1 LẦN?",
+        "subLine": "Khai thiệt cho tui đỡ cô đơn coi!",
+        "highlightWord": "1 LẦN?",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 210,
+        "preset": "A",
+        "styleVariant": "clean-minimal",
+        "showCartBadge": true,
+        "cartLabel": "Tham khảo BioGaia góc trái ↙",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf"
+      }
+    }
+  ]
+}

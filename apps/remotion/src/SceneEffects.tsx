@@ -1378,18 +1378,36 @@ export const KeywordPopOverlay: React.FC<{
             >
               {segments.map((seg, i) =>
                 seg.match ? (
-                  <GradientText
-                    key={i}
-                    stops={preset.stops}
-                    shadow={preset.shadow}
-                    style={{
-                      fontFamily: highlightFontFamily || fontFamily,
-                      fontSize: 76,
-                      margin: "0 10px",
-                    }}
-                  >
-                    {seg.part}
-                  </GradientText>
+                  spec.accentColor ? (
+                    <span
+                      key={i}
+                      style={{
+                        fontFamily: highlightFontFamily || fontFamily,
+                        fontSize: 76,
+                        color: spec.accentColor,
+                        margin: "0 10px",
+                        textShadow:
+                          "0 4px 0 rgba(0,0,0,0.55), 0 10px 24px rgba(0,0,0,0.85), 0 2px 10px rgba(0,0,0,0.75)",
+                        display: "inline-block",
+                        lineHeight: 1.25,
+                      }}
+                    >
+                      {seg.part}
+                    </span>
+                  ) : (
+                    <GradientText
+                      key={i}
+                      stops={preset.stops}
+                      shadow={preset.shadow}
+                      style={{
+                        fontFamily: highlightFontFamily || fontFamily,
+                        fontSize: 76,
+                        margin: "0 10px",
+                      }}
+                    >
+                      {seg.part}
+                    </GradientText>
+                  )
                 ) : (
                   <span key={i}>{seg.part}</span>
                 )

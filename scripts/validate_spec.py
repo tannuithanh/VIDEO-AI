@@ -11,7 +11,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-ROOT_DIR = Path(r"D:\ai-remotion")
+ROOT_DIR = Path(__file__).resolve().parent.parent
 CHANNELS_CONFIG_PATH = ROOT_DIR / "prompts" / "channels_config.json"
 RAW_ENGLISH_WORDS = ("test", "review", "3d", "set", "box", "full")
 
