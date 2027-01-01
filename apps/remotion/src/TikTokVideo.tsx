@@ -340,7 +340,7 @@ const SceneCallout: React.FC<{
           alignItems: "center",
           textAlign: "center",
           opacity: fadeOut * opacity,
-          transform: `translateY(${translateY}px)`,
+          transform: `translate(${callout.offsetX ?? 0}px, ${translateY}px)`,
           pointerEvents: "none",
           zIndex: 10,
         }}
@@ -348,7 +348,7 @@ const SceneCallout: React.FC<{
         <div
           style={{
             fontFamily: baseFont,
-            fontSize: callout.accentColor ? 46 : 54,
+            fontSize: callout.mainSize ?? (callout.accentColor ? 46 : 54),
             lineHeight: 1.35,
             color: "#FFFFFF",
             letterSpacing: 0.2,
@@ -375,7 +375,7 @@ const SceneCallout: React.FC<{
                   <span
                     style={{
                       fontFamily: hiFont,
-                      fontSize: 76,
+                      fontSize: callout.highlightSize ?? 76,
                       color: callout.accentColor,
                       margin: "0 10px",
                       textShadow:
@@ -392,7 +392,7 @@ const SceneCallout: React.FC<{
                     shadow={preset.shadow}
                     style={{
                       fontFamily: hiFont,
-                      fontSize: 78,
+                      fontSize: callout.highlightSize ?? 78,
                       margin: "0 10px",
                     }}
                   >
@@ -530,7 +530,7 @@ const SceneCallout: React.FC<{
           flexDirection: "column",
           alignItems: "center",
           opacity: fadeOut * opacity,
-          transform: `translateY(${translateY}px)`,
+          transform: `translate(${callout.offsetX ?? 0}px, ${translateY}px)`,
           pointerEvents: "none",
           zIndex: 10,
         }}
@@ -629,7 +629,7 @@ const SceneCallout: React.FC<{
           flexDirection: "column",
           alignItems: "center",
           opacity: fadeOut * opacity,
-          transform: `translateY(${translateY}px)`,
+          transform: `translate(${callout.offsetX ?? 0}px, ${translateY}px)`,
           pointerEvents: "none",
           zIndex: 10,
         }}
@@ -1006,6 +1006,146 @@ const HookOverlay: React.FC<{
     const hiFont = fontFamilyFromFile(hook.line2Font ?? preset.highlightFont);
     const tagFont = fontFamilyFromFile("Montserrat-Bold.ttf");
 
+    if (hook.layout === "metric-split" && lines.length === 4) {
+      const f1 = fontFamilyFromFile(hook.line1Font ?? "Kanit-Black.ttf");
+      const f2 = fontFamilyFromFile(hook.line2Font ?? "Kanit-ExtraBoldItalic.ttf");
+      const SHADOW_3L =
+        "0 4px 0 rgba(0,0,0,0.55), 0 10px 26px rgba(0,0,0,0.88), 0 2px 12px rgba(0,0,0,0.78)";
+      const totalHookFrames = Math.max(40, Math.round((hook.endSec - hook.startSec) * fps));
+
+      // Unified single-block entrance + smooth exit
+      const topOp = interpolate(frame, [0, 8], [0, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
+      const topY = interpolate(frame, [0, 10], [18, 0], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
+      const numOp = interpolate(frame, [8, 15], [0, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
+      const numS = spring({
+        frame: Math.max(0, frame - 8),
+        fps,
+        config: { damping: 11, stiffness: 240 },
+        from: 0.84,
+        to: 1,
+      });
+      const rightOp = interpolate(frame, [10, 18], [0, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
+      const rightY = interpolate(frame, [10, 20], [18, 0], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
+
+      const outOp = interpolate(frame, [totalHookFrames - 8, totalHookFrames], [1, 0], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
+      const outY = interpolate(frame, [totalHookFrames - 8, totalHookFrames], [0, -20], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
+      const outS = interpolate(frame, [totalHookFrames - 8, totalHookFrames], [1, 0.94], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+      });
+
+      return (
+        <div
+          style={{
+            position: "absolute",
+            left: 80,
+            right: 175,
+            top: hook.top ?? 875,
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            justifyContent: "center",
+            zIndex: 20,
+            pointerEvents: "none",
+            opacity: outOp,
+            transform: `translate(${hook.offsetX ?? 0}px, ${outY.toFixed(1)}px) scale(${outS.toFixed(4)})`,
+          }}
+        >
+          <div
+            style={{
+              fontFamily: f1,
+              fontSize: hook.topLineSize ?? 54,
+              color: "#FFE44D",
+              lineHeight: 1.3,
+              textAlign: "center",
+              textShadow: SHADOW_3L,
+              opacity: topOp,
+              transform: `translateY(${topY.toFixed(1)}px)`,
+              marginBottom: 6,
+              whiteSpace: "nowrap",
+            }}
+          >
+            {lines[0]}
+          </div>
+          <div
+            style={{
+              display: "flex",
+              flexDirection: "row",
+              alignItems: "center",
+              justifyContent: "center",
+              gap: 20,
+            }}
+          >
+            <div
+              style={{
+                fontFamily: f1,
+                fontSize: hook.headlineFontSize ?? 108,
+                color: "#FFE44D",
+                lineHeight: 1.0,
+                textShadow: SHADOW_3L,
+                opacity: numOp,
+                transform: `scale(${numS.toFixed(4)})`,
+                flexShrink: 0,
+              }}
+            >
+              {lines[1]}
+            </div>
+            <div
+              style={{
+                textAlign: "left",
+                opacity: rightOp,
+                transform: `translateY(${rightY.toFixed(1)}px)`,
+              }}
+            >
+              <div
+                style={{
+                  fontFamily: f1,
+                  fontSize: hook.line1Size ?? 50,
+                  color: "#FFFFFF",
+                  lineHeight: 1.25,
+                  textShadow: SHADOW_3L,
+                }}
+              >
+                {lines[2]}
+              </div>
+              <div
+                style={{
+                  fontFamily: f2,
+                  fontSize: hook.line2Size ?? 34,
+                  color: "#FFE44D",
+                  lineHeight: 1.3,
+                  textShadow: SHADOW_3L,
+                }}
+              >
+                {lines[3]}
+              </div>
+            </div>
+          </div>
+        </div>
+      );
+    }
+
     if (lines.length === 3) {
       const f1 = fontFamilyFromFile(hook.line1Font ?? "Kanit-Black.ttf");
       const f2 = fontFamilyFromFile(hook.line2Font ?? "Kanit-ExtraBoldItalic.ttf");
@@ -1013,6 +1153,367 @@ const HookOverlay: React.FC<{
       const s2 = hook.line2Size ?? 48;
       const SHADOW_3L =
         "0 4px 0 rgba(0,0,0,0.55), 0 10px 26px rgba(0,0,0,0.88), 0 2px 12px rgba(0,0,0,0.78)";
+
+      if (hook.layout === "metric-split") {
+        const popS = spring({
+          frame: Math.max(0, frame - 16),
+          fps,
+          config: { damping: 11, stiffness: 240 },
+          from: 0.84,
+          to: 1,
+        });
+        const opPop = interpolate(frame, [16, 22], [0, 1], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+        const op2 = interpolate(frame, [8, 16], [0, 1], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+        const y2 = interpolate(frame, [8, 18], [24, 0], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+        return (
+          <div
+            style={{
+              position: "absolute",
+              left: 80,
+              right: 175,
+              top: hook.top ?? 930,
+              display: "flex",
+              flexDirection: "row",
+              alignItems: "center",
+              justifyContent: "center",
+              gap: 24,
+              zIndex: 20,
+              pointerEvents: "none",
+              transform: hook.offsetX ? `translateX(${hook.offsetX}px)` : undefined,
+            }}
+          >
+            <div
+              style={{
+                fontFamily: f1,
+                fontSize: hook.headlineFontSize ?? 108,
+                color: "#FFE44D",
+                lineHeight: 1.0,
+                textShadow: SHADOW_3L,
+                opacity: opPop,
+                transform: `scale(${popS.toFixed(4)})`,
+                flexShrink: 0,
+              }}
+            >
+              {lines[0]}
+            </div>
+            <div
+              style={{
+                textAlign: "left",
+                opacity: op2,
+                transform: `translateY(${y2.toFixed(1)}px)`,
+              }}
+            >
+              <div
+                style={{
+                  fontFamily: f1,
+                  fontSize: hook.line1Size ?? 36,
+                  color: "#FFFFFF",
+                  lineHeight: 1.35,
+                  textShadow: SHADOW_3L,
+                }}
+              >
+                {lines[1]}
+              </div>
+              <div
+                style={{
+                  fontFamily: f2,
+                  fontSize: hook.line2Size ?? 35,
+                  color: "#FFE44D",
+                  lineHeight: 1.35,
+                  textShadow: SHADOW_3L,
+                }}
+              >
+                {lines[2]}
+              </div>
+            </div>
+          </div>
+        );
+      }
+
+      if (hook.layout === "top-left") {
+        const l1Op = interpolate(frame, [0, 7], [0, 1], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+        const l1X = interpolate(frame, [0, 9], [-24, 0], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+        const l2Op = interpolate(frame, [9, 16], [0, 1], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+        const l2X = interpolate(frame, [9, 18], [-20, 0], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+        const l3S = spring({
+          frame: Math.max(0, frame - 20),
+          fps,
+          config: { damping: 11, stiffness: 250 },
+          from: 0.85,
+          to: 1,
+        });
+        const l3Op = interpolate(frame, [20, 25], [0, 1], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+        const pip = hook.pipVideo;
+        const pipDelayFrames = pip ? Math.round((pip.delaySec ?? 1.2) * fps) : 0;
+        const pipS = pip
+          ? spring({
+              frame: Math.max(0, frame - pipDelayFrames),
+              fps,
+              config: { damping: 12, stiffness: 210 },
+              from: 0.72,
+              to: 1,
+            })
+          : 1;
+        const pipOp = pip
+          ? interpolate(frame, [pipDelayFrames, pipDelayFrames + 6], [0, 1], {
+              extrapolateLeft: "clamp",
+              extrapolateRight: "clamp",
+            })
+          : 0;
+        const pipZoom = interpolate(frame, [0, Math.max(1, durationFrames)], [1.0, 1.06], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+
+        return (
+          <>
+            <div
+              style={{
+                position: "absolute",
+                top: 0,
+                left: 0,
+                right: 0,
+                height: "36%",
+                background:
+                  "linear-gradient(180deg, rgba(0,0,0,0.52) 0%, rgba(0,0,0,0.22) 68%, rgba(0,0,0,0) 100%)",
+                opacity: fadeOut,
+                pointerEvents: "none",
+                zIndex: 10,
+              }}
+            />
+            <div
+              style={{
+                position: "absolute",
+                top: hook.top ?? 175,
+                left: 88,
+                right: 112,
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "flex-start",
+                textAlign: "left",
+                gap: 8,
+                opacity: fadeOut,
+                pointerEvents: "none",
+                zIndex: 20,
+              }}
+            >
+              <div
+                style={{
+                  fontFamily: f1,
+                  fontSize: s1,
+                  lineHeight: 1.06,
+                  color: "#FFE44D",
+                  textShadow: SHADOW_3L,
+                  opacity: l1Op,
+                  transform: `translateX(${l1X}px)`,
+                }}
+              >
+                {lines[0]}
+              </div>
+              <div
+                style={{
+                  fontFamily: f2,
+                  fontSize: s2,
+                  lineHeight: 1.14,
+                  color: "#FFFFFF",
+                  textShadow: SHADOW_3L,
+                  opacity: l2Op,
+                  transform: `translateX(${l2X}px)`,
+                }}
+              >
+                {lines[1]}
+              </div>
+              <div
+                style={{
+                  fontFamily: f1,
+                  fontSize: s1,
+                  lineHeight: 1.06,
+                  color: "#FFE44D",
+                  textShadow: SHADOW_3L,
+                  opacity: l3Op,
+                  transform: `scale(${l3S})`,
+                  transformOrigin: "left center",
+                }}
+              >
+                {lines[2]}
+              </div>
+            </div>
+            {pip && (
+              <div
+                style={{
+                  position: "absolute",
+                  left: pip.left ?? 76,
+                  bottom: pip.bottom ?? 340,
+                  width: pip.width ?? 360,
+                  height: pip.height ?? 460,
+                  zIndex: 22,
+                  opacity: pipOp * fadeOut,
+                  transform: `scale(${pipS}) rotate(${pip.rotateDeg ?? -2}deg)`,
+                  transformOrigin: "bottom left",
+                  pointerEvents: "none",
+                }}
+              >
+                <div
+                  style={{
+                    width: "100%",
+                    height: "100%",
+                    overflow: "hidden",
+                    borderRadius: 26,
+                    border: `4px solid ${pip.borderColor ?? "#FFE44D"}`,
+                    boxShadow: "0 18px 42px rgba(0,0,0,0.65)",
+                    boxSizing: "border-box",
+                  }}
+                >
+                  <OffthreadVideo
+                    src={staticFile(pip.src)}
+                    muted
+                    startFrom={Math.round(pip.startSec * fps)}
+                    style={{
+                      width: "100%",
+                      height: "100%",
+                      objectFit: "cover",
+                      objectPosition: pip.position ?? "50% 48%",
+                      transform: `scale(${pipZoom})`,
+                    }}
+                  />
+                </div>
+              </div>
+            )}
+          </>
+        );
+      }
+
+      if (hook.layout === "impact-giant-tilt") {
+        const l1Op = interpolate(frame, [0, 7], [0, 1], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+        const l1Y = interpolate(frame, [0, 7], [-14, 0], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+        const l2S = spring({
+          frame: Math.max(0, frame - 10),
+          fps,
+          config: { damping: 11, stiffness: 250 },
+          from: 0.78,
+          to: 1,
+        });
+        const l2Op = interpolate(frame, [10, 15], [0, 1], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+        const l3Op = interpolate(frame, [18, 25], [0, 1], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+        const l3Y = interpolate(frame, [18, 25], [14, 0], {
+          extrapolateLeft: "clamp",
+          extrapolateRight: "clamp",
+        });
+
+        return (
+          <>
+            <div
+              style={{
+                position: "absolute",
+                top: 0,
+                left: 0,
+                right: 0,
+                height: "34%",
+                background:
+                  "linear-gradient(180deg, rgba(0,0,0,0.46) 0%, rgba(0,0,0,0.16) 66%, rgba(0,0,0,0) 100%)",
+                opacity: fadeOut,
+                pointerEvents: "none",
+                zIndex: 10,
+              }}
+            />
+            <div
+              style={{
+                position: "absolute",
+                top: hook.top ?? 165,
+                left: 56,
+                right: 56,
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "center",
+                textAlign: "center",
+                gap: 6,
+                transform: "rotate(-2.5deg)",
+                opacity: fadeOut,
+                pointerEvents: "none",
+                zIndex: 20,
+              }}
+            >
+              <div
+                style={{
+                  fontFamily: f2,
+                  fontSize: s2,
+                  lineHeight: 1.15,
+                  color: "#FFFFFF",
+                  textShadow: SHADOW_3L,
+                  opacity: l1Op,
+                  transform: `translateY(${l1Y}px)`,
+                }}
+              >
+                {lines[0]}
+              </div>
+              <div
+                style={{
+                  fontFamily: f1,
+                  fontSize: s1,
+                  lineHeight: 1.02,
+                  color: "#FFE44D",
+                  letterSpacing: 1,
+                  textShadow: SHADOW_3L,
+                  opacity: l2Op,
+                  transform: `scale(${l2S})`,
+                }}
+              >
+                {lines[1]}
+              </div>
+              <div
+                style={{
+                  fontFamily: f2,
+                  fontSize: 48,
+                  lineHeight: 1.15,
+                  color: "#FFFFFF",
+                  textShadow: SHADOW_3L,
+                  opacity: l3Op,
+                  transform: `translateY(${l3Y}px)`,
+                }}
+              >
+                {lines[2]}
+              </div>
+            </div>
+          </>
+        );
+      }
+
       const l1Op = interpolate(frame, [0, 8], [0, 1], {
         extrapolateLeft: "clamp",
         extrapolateRight: "clamp",

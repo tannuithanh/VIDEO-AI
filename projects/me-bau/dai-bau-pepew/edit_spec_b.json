@@ -1,0 +1,341 @@
+{
+  "channel": "me-bau",
+  "durationSec": 49.25,
+  "fps": 30,
+  "textPreset": "honey",
+  "storyboardDir": "projects/me-bau/dai-bau-pepew/storyboard",
+  "autoTransitionSfx": false,
+  "showSafeZone": false,
+  "voiceover": {
+    "src": "projects/me-bau/dai-bau-pepew/voice_v2.wav",
+    "volume": 1.0
+  },
+  "bgm": {
+    "src": "assets/bgm/bgm_upbeat_unbox.mp3",
+    "volume": 0.14
+  },
+  "words": [],
+  "hook": {
+    "styleVariant": "clean-minimal",
+    "layout": "metric-split",
+    "textPreset": "honey",
+    "line1Font": "Kanit-Black.ttf",
+    "line2Font": "Kanit-ExtraBoldItalic.ttf",
+    "headlineFontSize": 108,
+    "line1Size": 36,
+    "line2Size": 35,
+    "top": 930,
+    "startSec": 0.0,
+    "endSec": 3.7,
+    "headlineLines": [
+      "98%",
+      "NHẸ BỤNG ĐỠ ĐAU LƯNG",
+      "Đeo đi cả ngày luôn"
+    ]
+  },
+  "keywordPops": [
+    {
+      "text": "BỤNG NHẸ TÊNH",
+      "highlightWord": "NHẸ TÊNH",
+      "textPreset": "honey",
+      "atSec": 15.2,
+      "durationSec": 1.8,
+      "top": 1040,
+      "style": "clean-minimal",
+      "accentColor": "#FFE44D",
+      "baseFont": "Kanit-ExtraBoldItalic.ttf",
+      "highlightFont": "Kanit-Black.ttf"
+    },
+    {
+      "text": "ĐÚNG CHÂN ÁI",
+      "highlightWord": "CHÂN ÁI",
+      "textPreset": "honey",
+      "atSec": 25.5,
+      "durationSec": 1.6,
+      "top": 1040,
+      "style": "clean-minimal",
+      "accentColor": "#FFE44D",
+      "baseFont": "Kanit-ExtraBoldItalic.ttf",
+      "highlightFont": "Kanit-Black.ttf"
+    }
+  ],
+  "sfx": [
+    {
+      "file": "whoosh_swish_clean.wav",
+      "atSec": 0.0,
+      "volume": 0.5
+    },
+    {
+      "file": "pop_bloop.wav",
+      "atSec": 0.65,
+      "volume": 0.52
+    },
+    {
+      "file": "ding_message.wav",
+      "atSec": 1.4,
+      "volume": 0.48
+    },
+    {
+      "file": "pop_bloop.wav",
+      "atSec": 15.2,
+      "volume": 0.48
+    },
+    {
+      "file": "reveal_cute_pyui.wav",
+      "atSec": 25.5,
+      "volume": 0.52
+    },
+    {
+      "file": "sparkle_magic.wav",
+      "atSec": 38.6,
+      "volume": 0.5
+    },
+    {
+      "file": "ding_message.wav",
+      "atSec": 46.2,
+      "volume": 0.52
+    }
+  ],
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 3.7,
+      "footageSrc": "projects/me-bau/dai-bau-pepew/clips/41d6223a28c24d8b8b3ade7b6c2c5a4a.mp4",
+      "footageStartSec": 6.5,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Hook Mẫu 4 (Gài đai trong phòng)"
+    },
+    {
+      "startSec": 3.7,
+      "endSec": 6.9,
+      "footageSrc": "projects/me-bau/dai-bau-pepew/clips/41d6223a28c24d8b8b3ade7b6c2c5a4a.mp4",
+      "footageStartSec": 10.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.04,
+      "zoomTo": 1.08,
+      "transitionIn": "none",
+      "label": "Sau khi gài đai gọn gàng"
+    },
+    {
+      "startSec": 6.9,
+      "endSec": 10.2,
+      "footageSrc": "projects/me-bau/dai-bau-pepew/clips/aaef774731e24575b1314a35493a1d0c.mp4",
+      "footageStartSec": 0.4,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "whip-left",
+      "transitionFrames": 10,
+      "label": "Vô Long Châu mua thuốc"
+    },
+    {
+      "startSec": 10.2,
+      "endSec": 12.4,
+      "footageSrc": "projects/me-bau/dai-bau-pepew/clips/928a11aac88d4219ad19687f8973dd6a.mp4",
+      "footageStartSec": 0.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Ghé quán ăn phở"
+    },
+    {
+      "startSec": 12.4,
+      "endSec": 15.2,
+      "footageSrc": "projects/me-bau/dai-bau-pepew/clips/c4f6d9aa5aa947989ad4870c9477f923.mp4",
+      "footageStartSec": 14.5,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "whip-left",
+      "transitionFrames": 10,
+      "label": "Chạy qua mua nước dừa"
+    },
+    {
+      "startSec": 15.2,
+      "endSec": 18.4,
+      "footageSrc": "projects/me-bau/dai-bau-pepew/clips/aaef774731e24575b1314a35493a1d0c.mp4",
+      "footageStartSec": 5.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Đi đâu bụng vẫn nhẹ tênh"
+    },
+    {
+      "startSec": 18.4,
+      "endSec": 21.3,
+      "footageSrc": "projects/me-bau/dai-bau-pepew/clips/928a11aac88d4219ad19687f8973dd6a.mp4",
+      "footageStartSec": 3.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Đeo đai chắc chắn đi lại thoải mái"
+    },
+    {
+      "startSec": 21.3,
+      "endSec": 24.3,
+      "footageSrc": "projects/me-bau/dai-bau-pepew/clips/41d6223a28c24d8b8b3ade7b6c2c5a4a.mp4",
+      "footageStartSec": 41.5,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "zoom-blur",
+      "transitionFrames": 10,
+      "label": "Bản lưng chữ X ôm chắc"
+    },
+    {
+      "startSec": 24.3,
+      "endSec": 27.5,
+      "footageSrc": "projects/me-bau/dai-bau-pepew/clips/41d6223a28c24d8b8b3ade7b6c2c5a4a.mp4",
+      "footageStartSec": 14.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Mẹ bầu nặng ký mới thấy chân ái"
+    },
+    {
+      "startSec": 27.5,
+      "endSec": 31.3,
+      "footageSrc": "projects/me-bau/dai-bau-pepew/clips/41d6223a28c24d8b8b3ade7b6c2c5a4a.mp4",
+      "footageStartSec": 49.5,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Nâng đỡ bụng bầu giảm đau lưng",
+      "callout": {
+        "styleVariant": "korean-glass",
+        "textPreset": "honey",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf",
+        "mainLine": "NÂNG ĐỠ BỤNG BẦU",
+        "highlightWord": "NÂNG ĐỠ",
+        "subLine": "Giảm đau lưng và áp lực xương chậu",
+        "top": 910
+      }
+    },
+    {
+      "startSec": 31.3,
+      "endSec": 34.4,
+      "footageSrc": "projects/me-bau/dai-bau-pepew/clips/41d6223a28c24d8b8b3ade7b6c2c5a4a.mp4",
+      "footageStartSec": 17.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Đeo từ sớm hạn chế rạn da"
+    },
+    {
+      "startSec": 34.4,
+      "endSec": 37.8,
+      "footageSrc": "projects/me-bau/dai-bau-pepew/clips/41d6223a28c24d8b8b3ade7b6c2c5a4a.mp4",
+      "footageStartSec": 45.5,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Dây đai chỉnh theo chiều cao",
+      "callout": {
+        "styleVariant": "korean-glass",
+        "textPreset": "honey",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf",
+        "mainLine": "CHỈNH DÂY THEO DÁNG",
+        "highlightWord": "CHỈNH DÂY",
+        "subLine": "Có đủ size theo cân nặng mẹ bầu",
+        "top": 910
+      }
+    },
+    {
+      "startSec": 37.8,
+      "endSec": 41.6,
+      "footageSrc": "projects/me-bau/dai-bau-pepew/clips/41d6223a28c24d8b8b3ade7b6c2c5a4a.mp4",
+      "footageStartSec": 55.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Tặng kèm thanh nối",
+      "callout": {
+        "styleVariant": "korean-glass",
+        "textPreset": "honey",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf",
+        "mainLine": "TẶNG THÊM THANH NỐI",
+        "highlightWord": "THANH NỐI",
+        "subLine": "Tuần cuối bụng to vẫn vừa vặn",
+        "top": 940
+      }
+    },
+    {
+      "startSec": 41.6,
+      "endSec": 45.4,
+      "footageSrc": "projects/me-bau/dai-bau-pepew/clips/41d6223a28c24d8b8b3ade7b6c2c5a4a.mp4",
+      "footageStartSec": 102.5,
+      "footageVolume": 0.3,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Vải lưới mềm mại thoáng khí",
+      "callout": {
+        "styleVariant": "korean-glass",
+        "textPreset": "honey",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf",
+        "mainLine": "VẢI MỀM THOÁNG KHÍ",
+        "highlightWord": "THOÁNG KHÍ",
+        "subLine": "Đeo lâu vẫn êm ái không hầm bí",
+        "top": 940
+      }
+    },
+    {
+      "startSec": 45.4,
+      "endSec": 49.25,
+      "footageSrc": "projects/me-bau/dai-bau-pepew/clips/41d6223a28c24d8b8b3ade7b6c2c5a4a.mp4",
+      "footageStartSec": 94.5,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Logo Peewees & CTA góc trái",
+      "callout": {
+        "styleVariant": "korean-glass",
+        "textPreset": "honey",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf",
+        "mainLine": "ĐAI BẦU PEEWEES",
+        "highlightWord": "PEEWEES",
+        "subLine": "Bấm giỏ hàng góc trái vợt liền nha",
+        "showCartBadge": true,
+        "cartLabel": "Tham khảo đai bầu góc trái ↙",
+        "top": 900
+      }
+    }
+  ]
+}

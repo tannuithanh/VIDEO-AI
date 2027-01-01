@@ -1,0 +1,332 @@
+{
+  "channel": "me-bau",
+  "durationSec": 53.3,
+  "fps": 30,
+  "textPreset": "honey",
+  "storyboardDir": "projects/me-bau/khan-uot-nano-tap-cuoi/storyboard",
+  "autoTransitionSfx": false,
+  "showSafeZone": false,
+  "voiceover": {
+    "src": "projects/me-bau/khan-uot-nano-tap-cuoi/voice_v2.wav",
+    "volume": 1.0
+  },
+  "bgm": {
+    "src": "assets/bgm/bgm_upbeat_unbox.mp3",
+    "volume": 0.14
+  },
+  "words": [],
+  "hook": {
+    "styleVariant": "clean-minimal",
+    "layout": "top-left",
+    "textPreset": "honey",
+    "line1Font": "Kanit-Black.ttf",
+    "line1Size": 64,
+    "line2Font": "Kanit-ExtraBoldItalic.ttf",
+    "line2Size": 46,
+    "top": 175,
+    "startSec": 0.0,
+    "endSec": 5.85,
+    "headlineLines": [
+      "MẸ BẦU ĂN VẶT ĐÊM",
+      "Tay dính mùi trứng tanh...",
+      "NHƯNG ĐỪNG RỬA VỘI!"
+    ],
+    "pipVideo": {
+      "src": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/khan_uot.mp4",
+      "startSec": 34.0,
+      "delaySec": 1.2,
+      "left": 76,
+      "bottom": 340,
+      "width": 360,
+      "height": 460,
+      "rotateDeg": -2,
+      "borderColor": "#FFE44D",
+      "position": "50% 48%"
+    }
+  },
+  "keywordPops": [
+    {
+      "text": "TAY ƯỚT DÍNH VỎ",
+      "highlightWord": "DÍNH VỎ",
+      "textPreset": "honey",
+      "atSec": 9.5,
+      "durationSec": 2.0,
+      "top": 1180,
+      "style": "clean-minimal",
+      "accentColor": "#FFE44D",
+      "baseFont": "Kanit-ExtraBoldItalic.ttf",
+      "highlightFont": "Kanit-Black.ttf"
+    },
+    {
+      "text": "120 TỜ XÀI ĐÃ",
+      "highlightWord": "120 TỜ",
+      "textPreset": "honey",
+      "atSec": 39.2,
+      "durationSec": 2.3,
+      "top": 1160,
+      "style": "clean-minimal",
+      "accentColor": "#FFE44D",
+      "baseFont": "Kanit-ExtraBoldItalic.ttf",
+      "highlightFont": "Kanit-Black.ttf"
+    }
+  ],
+  "sfx": [
+    { "file": "whoosh_swish_clean.wav", "atSec": 0.0, "volume": 0.5 },
+    { "file": "pop_bloop.wav", "atSec": 0.65, "volume": 0.54 },
+    { "file": "ding_message.wav", "atSec": 1.35, "volume": 0.52 },
+    { "file": "pop_bloop.wav", "atSec": 9.5, "volume": 0.5 },
+    { "file": "reveal_cute_pyui.wav", "atSec": 12.8, "volume": 0.54 },
+    { "file": "sparkle_magic.wav", "atSec": 18.5, "volume": 0.5 },
+    { "file": "pop_bloop.wav", "atSec": 30.3, "volume": 0.5 },
+    { "file": "sparkle_magic.wav", "atSec": 39.2, "volume": 0.5 },
+    { "file": "ding_message.wav", "atSec": 49.6, "volume": 0.52 }
+  ],
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 1.95,
+      "footageSrc": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/an_trung_lon.mp4",
+      "footageStartSec": 14.5,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.06,
+      "transitionIn": "none",
+      "label": "Hook 1 — Ăn trứng vịt lộn"
+    },
+    {
+      "startSec": 1.95,
+      "endSec": 3.9,
+      "footageSrc": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/dap_trung.mp4",
+      "footageStartSec": 4.5,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.02,
+      "zoomTo": 1.08,
+      "transitionIn": "none",
+      "label": "Hook 2 — Đập trứng dính tay"
+    },
+    {
+      "startSec": 3.9,
+      "endSec": 5.85,
+      "footageSrc": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/an_trung_lon.mp4",
+      "footageStartSec": 43.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.05,
+      "transitionIn": "none",
+      "label": "Hook 3 — Lau miệng bằng khăn Nano"
+    },
+    {
+      "startSec": 5.85,
+      "endSec": 9.3,
+      "footageSrc": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/dap_trung.mp4",
+      "footageStartSec": 6.45,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.03,
+      "transitionIn": "none",
+      "label": "Đời sống — Đập trứng đêm khuya (sạch chữ)"
+    },
+    {
+      "startSec": 9.3,
+      "endSec": 12.75,
+      "footageSrc": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/dap_trung.mp4",
+      "footageStartSec": 9.9,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.03,
+      "zoomTo": 1.06,
+      "transitionIn": "none",
+      "label": "Đồng cảm — Tay ướt dính vỏ"
+    },
+    {
+      "startSec": 12.75,
+      "endSec": 15.6,
+      "footageSrc": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/khan_uot.mp4",
+      "footageStartSec": 8.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Reveal — Gói khăn ướt gia đình Nano",
+      "callout": {
+        "mainLine": "KHĂN ƯỚT GIA ĐÌNH NANO",
+        "highlightWord": "NANO",
+        "accentColor": "#FFE44D",
+        "styleVariant": "clean-minimal",
+        "textPreset": "honey",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf",
+        "top": 1220
+      }
+    },
+    {
+      "startSec": 15.6,
+      "endSec": 18.45,
+      "footageSrc": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/khan_uot.mp4",
+      "footageStartSec": 16.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Nắp bật giữ ẩm rút từng tờ (sạch chữ)"
+    },
+    {
+      "startSec": 18.45,
+      "endSec": 22.9,
+      "footageSrc": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/khan_uot.mp4",
+      "footageStartSec": 32.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.03,
+      "transitionIn": "none",
+      "label": "Cận cảnh thớ vải 45g khổ 15x20cm",
+      "callout": {
+        "mainLine": "DÀY DAI 45G KHÔNG ĐỔ LÔNG",
+        "subLine": "Khổ 15×20cm kéo căng 2 chiều",
+        "highlightWord": "45G",
+        "accentColor": "#FFE44D",
+        "styleVariant": "clean-minimal",
+        "textPreset": "honey",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf",
+        "top": 1220
+      }
+    },
+    {
+      "startSec": 22.9,
+      "endSec": 27.4,
+      "footageSrc": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/khan_uot.mp4",
+      "footageStartSec": 36.45,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.03,
+      "zoomTo": 1.06,
+      "transitionIn": "none",
+      "label": "Kéo mạnh hai chiều vẫn dai chắc (sạch chữ)"
+    },
+    {
+      "startSec": 27.4,
+      "endSec": 30.25,
+      "footageSrc": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/dap_trung.mp4",
+      "footageStartSec": 35.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Lau sạch tay sau khi đập trứng (sạch chữ)"
+    },
+    {
+      "startSec": 30.25,
+      "endSec": 34.0,
+      "footageSrc": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/an_trung_lon.mp4",
+      "footageStartSec": 44.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Chuẩn 4 không an toàn",
+      "callout": {
+        "mainLine": "CHUẨN 4 KHÔNG AN TOÀN",
+        "subLine": "Không mùi – Không cồn – 100% nước tinh khiết",
+        "highlightWord": "4 KHÔNG",
+        "accentColor": "#FFE44D",
+        "styleVariant": "clean-minimal",
+        "textPreset": "honey",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf",
+        "top": 1220
+      }
+    },
+    {
+      "startSec": 34.0,
+      "endSec": 37.8,
+      "footageSrc": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/khan_uot.mp4",
+      "footageStartSec": 52.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Lau trực tiếp lên da tay mát dịu (sạch chữ)"
+    },
+    {
+      "startSec": 37.8,
+      "endSec": 43.0,
+      "footageSrc": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/khan_uot.mp4",
+      "footageStartSec": 0.5,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Combo gói lớn 80 + 40 = 120 tờ"
+    },
+    {
+      "startSec": 43.0,
+      "endSec": 46.3,
+      "footageSrc": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/khan_uot.mp4",
+      "footageStartSec": 64.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Kèm gói nhỏ Tini 20 tờ bỏ giỏ đi sinh",
+      "callout": {
+        "mainLine": "KÈM GÓI TINI 20 TỜ",
+        "highlightWord": "TINI 20 TỜ",
+        "accentColor": "#FFE44D",
+        "styleVariant": "clean-minimal",
+        "textPreset": "honey",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf",
+        "top": 1220
+      }
+    },
+    {
+      "startSec": 46.3,
+      "endSec": 49.55,
+      "footageSrc": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/an_trung_lon.mp4",
+      "footageStartSec": 27.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.03,
+      "transitionIn": "none",
+      "label": "Tương tác hỏi mẹ bầu (sạch chữ)"
+    },
+    {
+      "startSec": 49.55,
+      "endSec": 53.3,
+      "footageSrc": "projects/me-bau/khan-uot-nano-tap-cuoi/clips/an_trung_lon.mp4",
+      "footageStartSec": 50.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "CTA giỏ hàng góc trái",
+      "callout": {
+        "mainLine": "COMBO KHĂN ƯỚT NANO",
+        "highlightWord": "NANO",
+        "accentColor": "#FFE44D",
+        "styleVariant": "clean-minimal",
+        "textPreset": "honey",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf",
+        "top": 1220,
+        "showCartBadge": true,
+        "cartLabel": "Tham khảo khăn ướt Nano góc trái ↙"
+      }
+    }
+  ]
+}

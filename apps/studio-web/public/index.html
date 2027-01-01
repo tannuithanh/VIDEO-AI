@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>AI Remotion Studio — Drag &amp; Drop Video Editor</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="studio-shell">
+      <!-- Clean Top Toolbar -->
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-name">Studio Editor</span>
+        </div>
+
+        <select id="projectSelect" title="Chọn dự án video"></select>
+
+        <div class="topbar-spacer"></div>
+
+        <div class="topbar-group">
+          <button id="btnUndo" type="button" class="btn btn-ghost" title="Hoàn tác (Ctrl+Z)" disabled>↶</button>
+          <button id="btnRedo" type="button" class="btn btn-ghost" title="Làm lại (Ctrl+Y)" disabled>↷</button>
+          <label class="toggle-pill" title="Bật/tắt khung che của TikTok">
+            <input id="chkSafeZone" type="checkbox" />
+            <span>Safe Zone</span>
+          </label>
+          <button id="btnSave" type="button" class="btn btn-secondary">💾 Lưu</button>
+          <button id="btnValidate" type="button" class="btn btn-ghost">✓ Kiểm tra</button>
+          <button id="btnRender" type="button" class="btn btn-primary">▶ Xuất MP4</button>
+        </div>
+      </header>
+
+      <!-- Middle 3-Column Workspace -->
+      <main class="workspace">
+        <!-- Left Media Bin (Draggable into Timeline!) -->
+        <aside class="panel media-bin" aria-label="Kho footage và âm thanh">
+          <div class="panel-header">
+            <h2>Kéo thả vào Timeline</h2>
+          </div>
+          <div class="tab-bar" role="tablist">
+            <button type="button" class="tab-btn active" data-bin-tab="clips">Video</button>
+            <button type="button" class="tab-btn" data-bin-tab="sfx">SFX</button>
+            <button type="button" class="tab-btn" data-bin-tab="bgm">Nhạc nền</button>
+          </div>
+          <div id="binContent" class="panel-body bin-list"></div>
+        </aside>
+
+        <!-- Center 9:16 Live Drag-and-Drop Monitor -->
+        <section class="monitor-area" aria-label="Màn hình xem trước 9:16">
+          <div class="stage-wrap">
+            <div id="stage916" class="stage-916">
+              <video id="previewVideo" playsinline muted preload="auto"></video>
+
+              <!-- Direct-Manipulation Overlay (Click & Drag text directly on video!) -->
+              <div id="overlayCanvas" class="overlay-canvas"></div>
+
+              <!-- TikTok Safe Zone Overlay (OFF by default) -->
+              <div id="safeZoneOverlay" class="safe-zone-overlay" hidden>
+                <div class="sz-top"><span>Vùng tìm kiếm / Tab TikTok (0–270px)</span></div>
+                <div class="sz-right">
+                  <div class="sz-icon">👤</div>
+                  <div class="sz-icon">♥</div>
+                  <div class="sz-icon">💬</div>
+                  <div class="sz-icon">🔖</div>
+                  <div class="sz-icon">↗</div>
+                </div>
+                <div class="sz-bottom">
+                  <span>Vùng tên kênh / mô tả / nhạc / giỏ hàng</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="transport">
+            <button id="btnStepBack" type="button" class="btn btn-icon" title="Lùi 0.1s (←)">◀</button>
+            <button id="btnPlay" type="button" class="btn btn-play" title="Phát / Tạm dừng (Space)">▶ Phát</button>
+            <button id="btnStepFwd" type="button" class="btn btn-icon" title="Tiến 0.1s (→)">▶</button>
+            <span id="timeReadout" class="time-readout">00:00.00 / 00:00.00</span>
+            <span id="dirtyBadge" class="dirty-badge" hidden>Chưa lưu</span>
+          </div>
+        </section>
+
+        <!-- Right Property Inspector (Basic / Advanced Tabs) -->
+        <aside class="panel inspector" aria-label="Chỉnh sửa nhanh">
+          <div class="panel-header">
+            <h2 id="inspectorTitle">Chỉnh sửa</h2>
+          </div>
+          <div class="tab-bar two-col" role="tablist">
+            <button type="button" class="tab-btn active" data-insp-tab="basic">Cơ bản</button>
+            <button type="button" class="tab-btn" data-insp-tab="advanced">Nâng cao</button>
+          </div>
+          <div id="inspectorBody" class="panel-body inspector-body">
+            <p class="empty-hint">Bấm vào 1 cảnh hoặc chữ trên màn hình để chỉnh. Bạn có thể <strong>kéo trực tiếp chữ trên video</strong> hoặc <strong>kéo thả đổi vị trí cảnh</strong> dưới timeline.</p>
+          </div>
+        </aside>
+      </main>
+
+      <!-- Bottom Clean 4-Track Timeline -->
+      <section class="timeline-dock" aria-label="Timeline kéo thả">
+        <div class="timeline-toolbar">
+          <div class="tl-actions">
+            <button id="btnSplit" type="button" class="btn btn-ghost">✂ Cắt tại kim</button>
+            <button id="btnAddKeyword" type="button" class="btn btn-ghost">+ Chữ bật</button>
+            <button id="btnMuteAll" type="button" class="btn btn-ghost" title="Tắt toàn bộ tiếng footage">🔇 Tắt tiếng gốc</button>
+            <span class="tl-hint">Mẹo: Kéo thân cảnh để đổi chỗ • Kéo mép phải để chỉnh độ dài • Kéo chữ trực tiếp trên video</span>
+          </div>
+          <div class="tl-zoom">
+            <input id="zoomSlider" type="range" min="22" max="120" value="44" title="Phóng to / thu nhỏ timeline" />
+            <span id="zoomVal">44px/s</span>
+          </div>
+        </div>
+
+        <div class="timeline-main">
+          <div class="track-headers">
+            <div class="ruler-corner">Thời gian</div>
+            <div class="track-hdr" data-track="overlay">Chữ &amp; Hook</div>
+            <div class="track-hdr" data-track="video">Video</div>
+            <div class="track-hdr" data-track="voice">Giọng đọc</div>
+            <div class="track-hdr" data-track="audio">SFX / Nhạc</div>
+          </div>
+
+          <div id="timelineScroll" class="timeline-scroll">
+            <div id="timelineContent" class="timeline-content">
+              <div id="timeRuler" class="time-ruler"></div>
+              <div id="trackOverlay" class="track-lane lane-overlay"></div>
+              <div id="trackVideo" class="track-lane lane-video"></div>
+              <div id="trackVoice" class="track-lane lane-voice"></div>
+              <div id="trackAudio" class="track-lane lane-audio"></div>
+              <div id="dropIndicator" class="drop-indicator" hidden></div>
+              <div id="playhead" class="playhead"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <audio id="voiceAudio" preload="auto"></audio>
+    <audio id="bgmAudio" preload="auto" loop></audio>
+
+    <dialog id="validateDialog" class="studio-dialog">
+      <div class="dialog-head">
+        <h3>Kết quả kiểm tra (validate_spec.py)</h3>
+        <button type="button" class="btn btn-ghost" data-close-dialog="validateDialog">✕</button>
+      </div>
+      <pre id="validateOutput" class="dialog-pre"></pre>
+    </dialog>
+
+    <dialog id="renderDialog" class="studio-dialog">
+      <div class="dialog-head">
+        <h3>Xuất Video MP4 (Remotion --crf=14)</h3>
+        <button type="button" class="btn btn-ghost" data-close-dialog="renderDialog">✕</button>
+      </div>
+      <div class="render-status-wrap">
+        <div id="renderStatusText" class="render-status-text">Sẵn sàng...</div>
+        <div class="progress-track">
+          <div id="renderProgressBar" class="progress-bar" style="width: 0%"></div>
+        </div>
+        <pre id="renderLogs" class="dialog-pre"></pre>
+      </div>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

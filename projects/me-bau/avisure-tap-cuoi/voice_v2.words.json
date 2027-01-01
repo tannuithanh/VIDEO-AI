@@ -1,0 +1,970 @@
+{
+  "audio": "d:\\ai-remotion\\projects\\me-bau\\avisure-tap-cuoi\\voice_v2.wav",
+  "model": "small",
+  "language": "vi",
+  "text": "Mẹ bầu 30 tuần tăng 20 ký, ăn gì cũng không quen bộ ba này. 8h56 sáng, tôi uống một viên sắc hủ cơ Avishua Saffoli, em bụng, đỡ lo táo bón. 12h11 trưa, tắt giờ sắc ra là uống canh xì hủ cơ Avishua Hikan, đỡ hẳn chục rút đêm. 5h40 chiều, làm thêm một viên Avishua DHA, viên mềm nhỏ gọn dễ nút, hỗ trợ trí náo và thị lực cho bé. Mấy mong bầu tuần mấy rồi, có uống đủ bộ ba này không? Bình luận bên dưới nha!",
+  "words": [
+    {
+      "word": "Mẹ",
+      "start": 0.0,
+      "end": 0.5
+    },
+    {
+      "word": "bầu",
+      "start": 0.5,
+      "end": 0.7
+    },
+    {
+      "word": "30",
+      "start": 0.7,
+      "end": 1.08
+    },
+    {
+      "word": "tuần",
+      "start": 1.08,
+      "end": 1.42
+    },
+    {
+      "word": "tăng",
+      "start": 1.42,
+      "end": 1.66
+    },
+    {
+      "word": "20",
+      "start": 1.66,
+      "end": 2.04
+    },
+    {
+      "word": "ký,",
+      "start": 2.04,
+      "end": 2.44
+    },
+    {
+      "word": "ăn",
+      "start": 2.8,
+      "end": 2.98
+    },
+    {
+      "word": "gì",
+      "start": 2.98,
+      "end": 3.18
+    },
+    {
+      "word": "cũng",
+      "start": 3.18,
+      "end": 3.38
+    },
+    {
+      "word": "không",
+      "start": 3.38,
+      "end": 3.58
+    },
+    {
+      "word": "quen",
+      "start": 3.58,
+      "end": 3.82
+    },
+    {
+      "word": "bộ",
+      "start": 3.82,
+      "end": 4.0
+    },
+    {
+      "word": "ba",
+      "start": 4.0,
+      "end": 4.18
+    },
+    {
+      "word": "này.",
+      "start": 4.18,
+      "end": 4.36
+    },
+    {
+      "word": "8h56",
+      "start": 5.1,
+      "end": 5.66
+    },
+    {
+      "word": "sáng,",
+      "start": 5.66,
+      "end": 6.22
+    },
+    {
+      "word": "tôi",
+      "start": 6.58,
+      "end": 6.62
+    },
+    {
+      "word": "uống",
+      "start": 6.62,
+      "end": 6.86
+    },
+    {
+      "word": "một",
+      "start": 6.86,
+      "end": 7.02
+    },
+    {
+      "word": "viên",
+      "start": 7.02,
+      "end": 7.24
+    },
+    {
+      "word": "sắc",
+      "start": 7.24,
+      "end": 7.44
+    },
+    {
+      "word": "hủ",
+      "start": 7.44,
+      "end": 7.68
+    },
+    {
+      "word": "cơ",
+      "start": 7.68,
+      "end": 7.96
+    },
+    {
+      "word": "Avishua",
+      "start": 7.96,
+      "end": 8.72
+    },
+    {
+      "word": "Saffoli,",
+      "start": 8.72,
+      "end": 9.34
+    },
+    {
+      "word": "em",
+      "start": 9.82,
+      "end": 10.1
+    },
+    {
+      "word": "bụng,",
+      "start": 10.1,
+      "end": 10.54
+    },
+    {
+      "word": "đỡ",
+      "start": 10.84,
+      "end": 10.98
+    },
+    {
+      "word": "lo",
+      "start": 10.98,
+      "end": 11.18
+    },
+    {
+      "word": "táo",
+      "start": 11.18,
+      "end": 11.38
+    },
+    {
+      "word": "bón.",
+      "start": 11.38,
+      "end": 11.56
+    },
+    {
+      "word": "12h11",
+      "start": 12.46,
+      "end": 13.02
+    },
+    {
+      "word": "trưa,",
+      "start": 13.02,
+      "end": 13.5
+    },
+    {
+      "word": "tắt",
+      "start": 13.92,
+      "end": 14.04
+    },
+    {
+      "word": "giờ",
+      "start": 14.04,
+      "end": 14.28
+    },
+    {
+      "word": "sắc",
+      "start": 14.28,
+      "end": 14.48
+    },
+    {
+      "word": "ra",
+      "start": 14.48,
+      "end": 14.76
+    },
+    {
+      "word": "là",
+      "start": 14.76,
+      "end": 15.12
+    },
+    {
+      "word": "uống",
+      "start": 15.12,
+      "end": 15.42
+    },
+    {
+      "word": "canh",
+      "start": 15.42,
+      "end": 15.68
+    },
+    {
+      "word": "xì",
+      "start": 15.68,
+      "end": 15.82
+    },
+    {
+      "word": "hủ",
+      "start": 15.82,
+      "end": 16.06
+    },
+    {
+      "word": "cơ",
+      "start": 16.06,
+      "end": 16.3
+    },
+    {
+      "word": "Avishua",
+      "start": 16.3,
+      "end": 17.06
+    },
+    {
+      "word": "Hikan,",
+      "start": 17.06,
+      "end": 17.62
+    },
+    {
+      "word": "đỡ",
+      "start": 18.18,
+      "end": 18.38
+    },
+    {
+      "word": "hẳn",
+      "start": 18.38,
+      "end": 18.68
+    },
+    {
+      "word": "chục",
+      "start": 18.68,
+      "end": 18.86
+    },
+    {
+      "word": "rút",
+      "start": 18.86,
+      "end": 19.04
+    },
+    {
+      "word": "đêm.",
+      "start": 19.04,
+      "end": 19.34
+    },
+    {
+      "word": "5h40",
+      "start": 20.06,
+      "end": 20.62
+    },
+    {
+      "word": "chiều,",
+      "start": 20.62,
+      "end": 21.08
+    },
+    {
+      "word": "làm",
+      "start": 21.42,
+      "end": 21.52
+    },
+    {
+      "word": "thêm",
+      "start": 21.52,
+      "end": 21.8
+    },
+    {
+      "word": "một",
+      "start": 21.8,
+      "end": 22.0
+    },
+    {
+      "word": "viên",
+      "start": 22.0,
+      "end": 22.26
+    },
+    {
+      "word": "Avishua",
+      "start": 22.26,
+      "end": 23.02
+    },
+    {
+      "word": "DHA,",
+      "start": 23.02,
+      "end": 23.72
+    },
+    {
+      "word": "viên",
+      "start": 24.14,
+      "end": 24.4
+    },
+    {
+      "word": "mềm",
+      "start": 24.4,
+      "end": 24.76
+    },
+    {
+      "word": "nhỏ",
+      "start": 24.76,
+      "end": 25.14
+    },
+    {
+      "word": "gọn",
+      "start": 25.14,
+      "end": 25.48
+    },
+    {
+      "word": "dễ",
+      "start": 25.48,
+      "end": 25.78
+    },
+    {
+      "word": "nút,",
+      "start": 25.78,
+      "end": 26.06
+    },
+    {
+      "word": "hỗ",
+      "start": 26.44,
+      "end": 26.56
+    },
+    {
+      "word": "trợ",
+      "start": 26.56,
+      "end": 26.78
+    },
+    {
+      "word": "trí",
+      "start": 26.78,
+      "end": 27.0
+    },
+    {
+      "word": "náo",
+      "start": 27.0,
+      "end": 27.32
+    },
+    {
+      "word": "và",
+      "start": 27.32,
+      "end": 27.54
+    },
+    {
+      "word": "thị",
+      "start": 27.54,
+      "end": 27.7
+    },
+    {
+      "word": "lực",
+      "start": 27.7,
+      "end": 27.9
+    },
+    {
+      "word": "cho",
+      "start": 27.9,
+      "end": 28.08
+    },
+    {
+      "word": "bé.",
+      "start": 28.08,
+      "end": 28.26
+    },
+    {
+      "word": "Mấy",
+      "start": 28.26,
+      "end": 28.98
+    },
+    {
+      "word": "mong",
+      "start": 28.98,
+      "end": 29.16
+    },
+    {
+      "word": "bầu",
+      "start": 29.16,
+      "end": 29.36
+    },
+    {
+      "word": "tuần",
+      "start": 29.36,
+      "end": 29.54
+    },
+    {
+      "word": "mấy",
+      "start": 29.54,
+      "end": 29.76
+    },
+    {
+      "word": "rồi,",
+      "start": 29.76,
+      "end": 30.02
+    },
+    {
+      "word": "có",
+      "start": 30.22,
+      "end": 30.46
+    },
+    {
+      "word": "uống",
+      "start": 30.46,
+      "end": 30.7
+    },
+    {
+      "word": "đủ",
+      "start": 30.7,
+      "end": 30.86
+    },
+    {
+      "word": "bộ",
+      "start": 30.86,
+      "end": 31.04
+    },
+    {
+      "word": "ba",
+      "start": 31.04,
+      "end": 31.2
+    },
+    {
+      "word": "này",
+      "start": 31.2,
+      "end": 31.32
+    },
+    {
+      "word": "không?",
+      "start": 31.32,
+      "end": 31.54
+    },
+    {
+      "word": "Bình",
+      "start": 31.92,
+      "end": 32.08
+    },
+    {
+      "word": "luận",
+      "start": 32.08,
+      "end": 32.28
+    },
+    {
+      "word": "bên",
+      "start": 32.28,
+      "end": 32.38
+    },
+    {
+      "word": "dưới",
+      "start": 32.38,
+      "end": 32.66
+    },
+    {
+      "word": "nha!",
+      "start": 32.66,
+      "end": 32.92
+    }
+  ],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 4.36,
+      "text": "Mẹ bầu 30 tuần tăng 20 ký, ăn gì cũng không quen bộ ba này.",
+      "words": [
+        {
+          "word": "Mẹ",
+          "start": 0.0,
+          "end": 0.5
+        },
+        {
+          "word": "bầu",
+          "start": 0.5,
+          "end": 0.7
+        },
+        {
+          "word": "30",
+          "start": 0.7,
+          "end": 1.08
+        },
+        {
+          "word": "tuần",
+          "start": 1.08,
+          "end": 1.42
+        },
+        {
+          "word": "tăng",
+          "start": 1.42,
+          "end": 1.66
+        },
+        {
+          "word": "20",
+          "start": 1.66,
+          "end": 2.04
+        },
+        {
+          "word": "ký,",
+          "start": 2.04,
+          "end": 2.44
+        },
+        {
+          "word": "ăn",
+          "start": 2.8,
+          "end": 2.98
+        },
+        {
+          "word": "gì",
+          "start": 2.98,
+          "end": 3.18
+        },
+        {
+          "word": "cũng",
+          "start": 3.18,
+          "end": 3.38
+        },
+        {
+          "word": "không",
+          "start": 3.38,
+          "end": 3.58
+        },
+        {
+          "word": "quen",
+          "start": 3.58,
+          "end": 3.82
+        },
+        {
+          "word": "bộ",
+          "start": 3.82,
+          "end": 4.0
+        },
+        {
+          "word": "ba",
+          "start": 4.0,
+          "end": 4.18
+        },
+        {
+          "word": "này.",
+          "start": 4.18,
+          "end": 4.36
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 5.1,
+      "end": 11.56,
+      "text": "8h56 sáng, tôi uống một viên sắc hủ cơ Avishua Saffoli, em bụng, đỡ lo táo bón.",
+      "words": [
+        {
+          "word": "8h56",
+          "start": 5.1,
+          "end": 5.66
+        },
+        {
+          "word": "sáng,",
+          "start": 5.66,
+          "end": 6.22
+        },
+        {
+          "word": "tôi",
+          "start": 6.58,
+          "end": 6.62
+        },
+        {
+          "word": "uống",
+          "start": 6.62,
+          "end": 6.86
+        },
+        {
+          "word": "một",
+          "start": 6.86,
+          "end": 7.02
+        },
+        {
+          "word": "viên",
+          "start": 7.02,
+          "end": 7.24
+        },
+        {
+          "word": "sắc",
+          "start": 7.24,
+          "end": 7.44
+        },
+        {
+          "word": "hủ",
+          "start": 7.44,
+          "end": 7.68
+        },
+        {
+          "word": "cơ",
+          "start": 7.68,
+          "end": 7.96
+        },
+        {
+          "word": "Avishua",
+          "start": 7.96,
+          "end": 8.72
+        },
+        {
+          "word": "Saffoli,",
+          "start": 8.72,
+          "end": 9.34
+        },
+        {
+          "word": "em",
+          "start": 9.82,
+          "end": 10.1
+        },
+        {
+          "word": "bụng,",
+          "start": 10.1,
+          "end": 10.54
+        },
+        {
+          "word": "đỡ",
+          "start": 10.84,
+          "end": 10.98
+        },
+        {
+          "word": "lo",
+          "start": 10.98,
+          "end": 11.18
+        },
+        {
+          "word": "táo",
+          "start": 11.18,
+          "end": 11.38
+        },
+        {
+          "word": "bón.",
+          "start": 11.38,
+          "end": 11.56
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 12.46,
+      "end": 19.34,
+      "text": "12h11 trưa, tắt giờ sắc ra là uống canh xì hủ cơ Avishua Hikan, đỡ hẳn chục rút đêm.",
+      "words": [
+        {
+          "word": "12h11",
+          "start": 12.46,
+          "end": 13.02
+        },
+        {
+          "word": "trưa,",
+          "start": 13.02,
+          "end": 13.5
+        },
+        {
+          "word": "tắt",
+          "start": 13.92,
+          "end": 14.04
+        },
+        {
+          "word": "giờ",
+          "start": 14.04,
+          "end": 14.28
+        },
+        {
+          "word": "sắc",
+          "start": 14.28,
+          "end": 14.48
+        },
+        {
+          "word": "ra",
+          "start": 14.48,
+          "end": 14.76
+        },
+        {
+          "word": "là",
+          "start": 14.76,
+          "end": 15.12
+        },
+        {
+          "word": "uống",
+          "start": 15.12,
+          "end": 15.42
+        },
+        {
+          "word": "canh",
+          "start": 15.42,
+          "end": 15.68
+        },
+        {
+          "word": "xì",
+          "start": 15.68,
+          "end": 15.82
+        },
+        {
+          "word": "hủ",
+          "start": 15.82,
+          "end": 16.06
+        },
+        {
+          "word": "cơ",
+          "start": 16.06,
+          "end": 16.3
+        },
+        {
+          "word": "Avishua",
+          "start": 16.3,
+          "end": 17.06
+        },
+        {
+          "word": "Hikan,",
+          "start": 17.06,
+          "end": 17.62
+        },
+        {
+          "word": "đỡ",
+          "start": 18.18,
+          "end": 18.38
+        },
+        {
+          "word": "hẳn",
+          "start": 18.38,
+          "end": 18.68
+        },
+        {
+          "word": "chục",
+          "start": 18.68,
+          "end": 18.86
+        },
+        {
+          "word": "rút",
+          "start": 18.86,
+          "end": 19.04
+        },
+        {
+          "word": "đêm.",
+          "start": 19.04,
+          "end": 19.34
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 20.06,
+      "end": 28.26,
+      "text": "5h40 chiều, làm thêm một viên Avishua DHA, viên mềm nhỏ gọn dễ nút, hỗ trợ trí náo và thị lực cho bé.",
+      "words": [
+        {
+          "word": "5h40",
+          "start": 20.06,
+          "end": 20.62
+        },
+        {
+          "word": "chiều,",
+          "start": 20.62,
+          "end": 21.08
+        },
+        {
+          "word": "làm",
+          "start": 21.42,
+          "end": 21.52
+        },
+        {
+          "word": "thêm",
+          "start": 21.52,
+          "end": 21.8
+        },
+        {
+          "word": "một",
+          "start": 21.8,
+          "end": 22.0
+        },
+        {
+          "word": "viên",
+          "start": 22.0,
+          "end": 22.26
+        },
+        {
+          "word": "Avishua",
+          "start": 22.26,
+          "end": 23.02
+        },
+        {
+          "word": "DHA,",
+          "start": 23.02,
+          "end": 23.72
+        },
+        {
+          "word": "viên",
+          "start": 24.14,
+          "end": 24.4
+        },
+        {
+          "word": "mềm",
+          "start": 24.4,
+          "end": 24.76
+        },
+        {
+          "word": "nhỏ",
+          "start": 24.76,
+          "end": 25.14
+        },
+        {
+          "word": "gọn",
+          "start": 25.14,
+          "end": 25.48
+        },
+        {
+          "word": "dễ",
+          "start": 25.48,
+          "end": 25.78
+        },
+        {
+          "word": "nút,",
+          "start": 25.78,
+          "end": 26.06
+        },
+        {
+          "word": "hỗ",
+          "start": 26.44,
+          "end": 26.56
+        },
+        {
+          "word": "trợ",
+          "start": 26.56,
+          "end": 26.78
+        },
+        {
+          "word": "trí",
+          "start": 26.78,
+          "end": 27.0
+        },
+        {
+          "word": "náo",
+          "start": 27.0,
+          "end": 27.32
+        },
+        {
+          "word": "và",
+          "start": 27.32,
+          "end": 27.54
+        },
+        {
+          "word": "thị",
+          "start": 27.54,
+          "end": 27.7
+        },
+        {
+          "word": "lực",
+          "start": 27.7,
+          "end": 27.9
+        },
+        {
+          "word": "cho",
+          "start": 27.9,
+          "end": 28.08
+        },
+        {
+          "word": "bé.",
+          "start": 28.08,
+          "end": 28.26
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 28.26,
+      "end": 32.92,
+      "text": "Mấy mong bầu tuần mấy rồi, có uống đủ bộ ba này không? Bình luận bên dưới nha!",
+      "words": [
+        {
+          "word": "Mấy",
+          "start": 28.26,
+          "end": 28.98
+        },
+        {
+          "word": "mong",
+          "start": 28.98,
+          "end": 29.16
+        },
+        {
+          "word": "bầu",
+          "start": 29.16,
+          "end": 29.36
+        },
+        {
+          "word": "tuần",
+          "start": 29.36,
+          "end": 29.54
+        },
+        {
+          "word": "mấy",
+          "start": 29.54,
+          "end": 29.76
+        },
+        {
+          "word": "rồi,",
+          "start": 29.76,
+          "end": 30.02
+        },
+        {
+          "word": "có",
+          "start": 30.22,
+          "end": 30.46
+        },
+        {
+          "word": "uống",
+          "start": 30.46,
+          "end": 30.7
+        },
+        {
+          "word": "đủ",
+          "start": 30.7,
+          "end": 30.86
+        },
+        {
+          "word": "bộ",
+          "start": 30.86,
+          "end": 31.04
+        },
+        {
+          "word": "ba",
+          "start": 31.04,
+          "end": 31.2
+        },
+        {
+          "word": "này",
+          "start": 31.2,
+          "end": 31.32
+        },
+        {
+          "word": "không?",
+          "start": 31.32,
+          "end": 31.54
+        },
+        {
+          "word": "Bình",
+          "start": 31.92,
+          "end": 32.08
+        },
+        {
+          "word": "luận",
+          "start": 32.08,
+          "end": 32.28
+        },
+        {
+          "word": "bên",
+          "start": 32.28,
+          "end": 32.38
+        },
+        {
+          "word": "dưới",
+          "start": 32.38,
+          "end": 32.66
+        },
+        {
+          "word": "nha!",
+          "start": 32.66,
+          "end": 32.92
+        }
+      ]
+    }
+  ]
+}

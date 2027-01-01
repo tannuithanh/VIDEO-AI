@@ -26,7 +26,11 @@ Khi người dùng hỏi về danh sách skill hiện có (hoặc muốn chọn 
 
 | Skill | Phong cách / Nội dung | Kênh | Dự án gốc |
 | :--- | :--- | :--- | :--- |
+| **`autonomous-video-studio`** | Studio sản xuất video tự chủ end-to-end (Research đa ngôn ngữ → Phân tích tham khảo → Footage Intelligence OpenCV/Gemini → 3–5 Creative Concepts → Dựng Remotion CRF 14 → QA 4 lớp → Tích lũy `VIDEO_PRODUCTION_KNOWLEDGE/`) | `me-bau` & `tan-rom-beo` | **Nâng cấp hệ thống `d:\ai-remotion` (Phases 01–07)** |
 | **`tiktok-ke-chuyen-ban-hang`** | Kể chuyện để bán hàng (Hook 4 video `2×2` ô dưới phải cầm hộp sản phẩm, bố cục 3 dòng so le `Kanit Black 64px` + `Kanit ExtraBold Italic 48px`, vàng phẳng `#FFE44D` + trắng `#FFFFFF` đổ bóng 3 lớp không viền, thân video Mẫu A `clean-minimal` đồng bộ màu & chữ nhấn `76px / 46px`, nối cảnh `linear` mượt, Tracking 3D bám điểm & tự ẩn) | `me-bau` | **`thuoc-tao-bon`** |
 | **`tiktok-me-bau-video-edit`** | Review sản phẩm mẹ & bé chuẩn 4 cổng duyệt (`HookGallery`, 3 mẫu Storyboard, `validate_spec.py`, render CRF 14, Thumbnail) | `me-bau` | **`dai-do-bung-bau`**, **`tam-lot-san-dich`**, **`co-rua-binh-sua-zaxion`**, **`quan-bau-lysava`** |
 
 *(Mỗi khi lưu thêm skill mới, bắt buộc cập nhật thêm dòng tương ứng kèm tên dự án gốc vào bảng này.)*
+
+## Định tuyến tri thức Studio (`d:\ai-remotion`)
+- Trước khi thực hiện nhiệm vụ sản xuất video, tham khảo bảng định tuyến theo chủ đề tại `d:\ai-remotion\AGENTS.md` để chỉ đọc đúng **2–4 tài liệu cần thiết** trong `d:\ai-remotion\VIDEO_PRODUCTION_KNOWLEDGE/` (tối ưu token).

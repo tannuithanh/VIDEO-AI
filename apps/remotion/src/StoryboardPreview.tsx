@@ -851,6 +851,65 @@ export const StoryboardPreview: React.FC<EditSpec> = (props) => {
           const l1Font = ff(hook.line1Font ?? preset.baseFont);
           const l2Font = ff(hook.line2Font ?? preset.highlightFont);
           const lines = hook.headlineLines ?? [];
+          if (hook.layout === "metric-split" && lines.length === 3) {
+            const f1 = ff(hook.line1Font ?? "Kanit-Black.ttf");
+            const f2 = ff(hook.line2Font ?? "Kanit-ExtraBoldItalic.ttf");
+            const SHADOW_3L =
+              "0 4px 0 rgba(0,0,0,0.55), 0 10px 26px rgba(0,0,0,0.88), 0 2px 12px rgba(0,0,0,0.78)";
+            return (
+              <div
+                style={{
+                  position: "absolute",
+                  left: 80,
+                  right: 175,
+                  top: hook.top ?? 930,
+                  display: "flex",
+                  flexDirection: "row",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  gap: 24,
+                  zIndex: 20,
+                }}
+              >
+                <div
+                  style={{
+                    fontFamily: f1,
+                    fontSize: hook.headlineFontSize ?? 108,
+                    color: "#FFE44D",
+                    lineHeight: 1.0,
+                    textShadow: SHADOW_3L,
+                    flexShrink: 0,
+                  }}
+                >
+                  {lines[0]}
+                </div>
+                <div style={{ textAlign: "left" }}>
+                  <div
+                    style={{
+                      fontFamily: f1,
+                      fontSize: hook.line1Size ?? 36,
+                      color: "#FFFFFF",
+                      lineHeight: 1.35,
+                      textShadow: SHADOW_3L,
+                    }}
+                  >
+                    {lines[1]}
+                  </div>
+                  <div
+                    style={{
+                      fontFamily: f2,
+                      fontSize: hook.line2Size ?? 35,
+                      color: "#FFE44D",
+                      lineHeight: 1.35,
+                      textShadow: SHADOW_3L,
+                    }}
+                  >
+                    {lines[2]}
+                  </div>
+                </div>
+              </div>
+            );
+          }
           return (
             <div
               style={{

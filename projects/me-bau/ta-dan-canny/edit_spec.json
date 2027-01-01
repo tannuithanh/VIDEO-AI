@@ -1,0 +1,325 @@
+{
+  "channel": "me-bau",
+  "durationSec": 34.8,
+  "fps": 30,
+  "textPreset": "honey",
+  "autoTransitionSfx": false,
+  "showSafeZone": false,
+  "voiceover": {
+    "src": "projects/me-bau/ta-dan-canny/voice_v2.wav",
+    "volume": 1.0
+  },
+  "bgm": {
+    "src": "assets/bgm/bgm_upbeat_unbox.mp3",
+    "volume": 0.14
+  },
+  "words": [],
+  "hook": {
+    "styleVariant": "clean-minimal",
+    "layout": "impact-giant-tilt",
+    "textPreset": "honey",
+    "line1Font": "Kanit-Black.ttf",
+    "line1Size": 104,
+    "line2Font": "Kanit-ExtraBoldItalic.ttf",
+    "line2Size": 46,
+    "top": 165,
+    "startSec": 0.0,
+    "endSec": 4.75,
+    "headlineLines": [
+      "Mấy bà tập đầu nhớ nha — bỉm phải",
+      "TO CỠ NÀY",
+      "Mới hứng được sản dịch!"
+    ]
+  },
+  "keywordPops": [
+    {
+      "text": "CHẢY ÀO ÀO",
+      "highlightWord": "ÀO ÀO",
+      "textPreset": "honey",
+      "atSec": 8.0,
+      "durationSec": 1.8,
+      "top": 1180,
+      "style": "clean-minimal",
+      "accentColor": "#FFE44D",
+      "baseFont": "Kanit-ExtraBoldItalic.ttf",
+      "highlightFont": "Kanit-Black.ttf"
+    },
+    {
+      "text": "DÀY, THẤM HÚT TỐT",
+      "highlightWord": "THẤM HÚT TỐT",
+      "textPreset": "honey",
+      "atSec": 14.7,
+      "durationSec": 1.5,
+      "top": 1180,
+      "style": "clean-minimal",
+      "accentColor": "#FFE44D",
+      "baseFont": "Kanit-ExtraBoldItalic.ttf",
+      "highlightFont": "Kanit-Black.ttf"
+    },
+    {
+      "text": "VÀO VIỆN CÒN ĐẮT NỮA",
+      "highlightWord": "CÒN ĐẮT NỮA",
+      "textPreset": "honey",
+      "atSec": 26.0,
+      "durationSec": 1.6,
+      "top": 1180,
+      "style": "clean-minimal",
+      "accentColor": "#FFE44D",
+      "baseFont": "Kanit-ExtraBoldItalic.ttf",
+      "highlightFont": "Kanit-Black.ttf"
+    }
+  ],
+  "sfx": [
+    {
+      "file": "whoosh_swish_clean.wav",
+      "atSec": 0.0,
+      "volume": 0.5
+    },
+    {
+      "file": "pop_bloop.wav",
+      "atSec": 0.65,
+      "volume": 0.54
+    },
+    {
+      "file": "ding_message.wav",
+      "atSec": 1.4,
+      "volume": 0.52
+    },
+    {
+      "file": "fx_negative_glitch_1.wav",
+      "atSec": 8.0,
+      "volume": 0.46
+    },
+    {
+      "file": "reveal_cute_pyui.wav",
+      "atSec": 11.15,
+      "volume": 0.5
+    },
+    {
+      "file": "pop_bloop.wav",
+      "atSec": 14.7,
+      "volume": 0.5
+    },
+    {
+      "file": "sparkle_magic.wav",
+      "atSec": 16.45,
+      "volume": 0.48
+    },
+    {
+      "file": "pop_bloop.wav",
+      "atSec": 26.0,
+      "volume": 0.5
+    },
+    {
+      "file": "ding_message.wav",
+      "atSec": 28.05,
+      "volume": 0.52
+    }
+  ],
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 4.75,
+      "footageSrc": "projects/me-bau/ta-dan-canny/clips/2aedc518068144e285048de8877eee0e.mp4",
+      "footageStartSec": 145.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Hook Mẫu 4 (1 hình giơ bỉm to, nhìn camera)"
+    },
+    {
+      "startSec": 4.75,
+      "endSec": 7.55,
+      "footageSrc": "projects/me-bau/ta-dan-canny/clips/2aedc518068144e285048de8877eee0e.mp4",
+      "footageStartSec": 127.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "focus-zoom",
+      "focusOrigin": [50, 52],
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 6,
+      "label": "Mở rộng bỉm nhìn camera (trống chữ)"
+    },
+    {
+      "startSec": 7.55,
+      "endSec": 9.55,
+      "footageSrc": "projects/me-bau/ta-dan-canny/clips/2aedc518068144e285048de8877eee0e.mp4",
+      "footageStartSec": 69.6,
+      "footageVolume": 0.0,
+      "cameraMotion": "punch-in",
+      "transitionIn": "none",
+      "label": "Giơ dọc bỉm nhìn camera + KeywordPop chảy ào ào"
+    },
+    {
+      "startSec": 9.55,
+      "endSec": 11.05,
+      "footageSrc": "projects/me-bau/ta-dan-canny/clips/2aedc518068144e285048de8877eee0e.mp4",
+      "footageStartSec": 142.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.03,
+      "transitionIn": "none",
+      "label": "Bung bỉm nhìn camera"
+    },
+    {
+      "startSec": 11.05,
+      "endSec": 14.55,
+      "footageSrc": "projects/me-bau/ta-dan-canny/clips/2aedc518068144e285048de8877eee0e.mp4",
+      "footageStartSec": 42.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "whip-left",
+      "transitionFrames": 8,
+      "transitionSfx": "whoosh_whip.wav",
+      "transitionSfxVolume": 0.26,
+      "label": "Cầm bỉm dán XL nhìn camera",
+      "callout": {
+        "mainLine": "BỈM DÁN NGƯỜI LỚN",
+        "highlightWord": "BỈM DÁN",
+        "subLine": "Bản to rộng, đủ sức chứa sản dịch",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 205,
+        "preset": "A",
+        "styleVariant": "clean-minimal",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf"
+      }
+    },
+    {
+      "startSec": 14.55,
+      "endSec": 16.35,
+      "footageSrc": "projects/me-bau/ta-dan-canny/clips/2aedc518068144e285048de8877eee0e.mp4",
+      "footageStartSec": 83.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.03,
+      "transitionIn": "none",
+      "label": "Cận lõi thấm xanh + nhìn camera"
+    },
+    {
+      "startSec": 16.35,
+      "endSec": 19.55,
+      "footageSrc": "projects/me-bau/ta-dan-canny/clips/2aedc518068144e285048de8877eee0e.mp4",
+      "footageStartSec": 110.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.03,
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 6,
+      "label": "Dán hông bỉm nhìn camera",
+      "callout": {
+        "mainLine": "KHÔNG CẤN VẾT MỔ",
+        "highlightWord": "KHÔNG CẤN",
+        "subLine": "Mẹ sinh mổ dán nhẹ hai bên hông",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 205,
+        "preset": "B",
+        "styleVariant": "clean-minimal",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf"
+      }
+    },
+    {
+      "startSec": 19.55,
+      "endSec": 23.45,
+      "footageSrc": "projects/me-bau/ta-dan-canny/clips/2aedc518068144e285048de8877eee0e.mp4",
+      "footageStartSec": 99.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "breathing",
+      "transitionIn": "none",
+      "label": "Cận bề mặt bỉm nhìn camera (trống chữ)"
+    },
+    {
+      "startSec": 23.45,
+      "endSec": 25.75,
+      "footageSrc": "projects/me-bau/ta-dan-canny/clips/2aedc518068144e285048de8877eee0e.mp4",
+      "footageStartSec": 0.5,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.03,
+      "transitionIn": "whip-right",
+      "transitionFrames": 8,
+      "transitionSfx": "whoosh_whip.wav",
+      "transitionSfxVolume": 0.26,
+      "label": "Cầm bịch Canny nhìn camera (trống chữ)"
+    },
+    {
+      "startSec": 25.75,
+      "endSec": 27.95,
+      "footageSrc": "projects/me-bau/ta-dan-canny/clips/2aedc518068144e285048de8877eee0e.mp4",
+      "footageStartSec": 2.8,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.03,
+      "zoomTo": 1.06,
+      "transitionIn": "none",
+      "label": "Nối tiếp mượt + KeywordPop vào viện còn đắt"
+    },
+    {
+      "startSec": 27.95,
+      "endSec": 30.85,
+      "footageSrc": "projects/me-bau/ta-dan-canny/clips/2aedc518068144e285048de8877eee0e.mp4",
+      "footageStartSec": 121.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.03,
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 6,
+      "label": "Chỉ tay góc trái + giỏ hàng",
+      "callout": {
+        "mainLine": "MUA 10 MIẾNG DÙNG VÔ TƯ",
+        "highlightWord": "10 MIẾNG",
+        "subLine": "Tã dán người lớn Canny đủ size",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 205,
+        "preset": "A",
+        "styleVariant": "clean-minimal",
+        "showCartBadge": true,
+        "cartLabel": "Tham khảo tã dán Canny góc trái ↙",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf"
+      }
+    },
+    {
+      "startSec": 30.85,
+      "endSec": 34.8,
+      "footageSrc": "projects/me-bau/ta-dan-canny/clips/2aedc518068144e285048de8877eee0e.mp4",
+      "footageStartSec": 11.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Cận bịch Canny chỉ XL 10 + CTA cuối",
+      "callout": {
+        "mainLine": "SẮM LIỀN ĐI MẤY BÀ ƠI!",
+        "highlightWord": "SẮM LIỀN",
+        "subLine": "Đủ size M, L, XL ở góc trái",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 205,
+        "preset": "B",
+        "styleVariant": "clean-minimal",
+        "showCartBadge": true,
+        "cartLabel": "Tham khảo tã dán Canny góc trái ↙",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf"
+      }
+    }
+  ]
+}

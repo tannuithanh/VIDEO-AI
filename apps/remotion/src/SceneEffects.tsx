@@ -1347,6 +1347,7 @@ export const KeywordPopOverlay: React.FC<{
         pointerEvents: "none",
         zIndex: 12,
         opacity: fadeIn * fadeOut,
+        transform: spec.offsetX ? `translateX(${spec.offsetX}px)` : undefined,
       }}
     >
       <div
@@ -1364,7 +1365,7 @@ export const KeywordPopOverlay: React.FC<{
             <div
               style={{
                 fontFamily,
-                fontSize: 54,
+                fontSize: spec.fontSize ?? 54,
                 lineHeight: 1.35,
                 color: "#FFFFFF",
                 whiteSpace: "nowrap",
@@ -1383,7 +1384,9 @@ export const KeywordPopOverlay: React.FC<{
                       key={i}
                       style={{
                         fontFamily: highlightFontFamily || fontFamily,
-                        fontSize: 76,
+                        fontSize: spec.fontSize
+                          ? Math.round(spec.fontSize * 1.4)
+                          : 76,
                         color: spec.accentColor,
                         margin: "0 10px",
                         textShadow:

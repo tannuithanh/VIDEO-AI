@@ -1,0 +1,701 @@
+{
+  "channel": "me-bau",
+  "durationSec": 33.4,
+  "fps": 30,
+  "textPreset": "honey",
+  "storyboardDir": "projects/me-bau/avisure-tap-cuoi/storyboard",
+  "autoTransitionSfx": false,
+  "showSafeZone": false,
+  "voiceover": {
+    "src": "projects/me-bau/avisure-tap-cuoi/voice_v2.wav",
+    "volume": 1.0
+  },
+  "bgm": {
+    "src": "assets/bgm/bgm_upbeat_unbox.mp3",
+    "volume": 0.14
+  },
+  "words": [],
+  "hook": {
+    "styleVariant": "clean-minimal",
+    "textPreset": "honey",
+    "line1Font": "Kanit-Black.ttf",
+    "line1Size": 54,
+    "line2Font": "Kanit-ExtraBoldItalic.ttf",
+    "line2Size": 42,
+    "startSec": 0.0,
+    "endSec": 4.5,
+    "headlineLines": [
+      "MẸ BẦU 30 TUẦN TĂNG 20KG",
+      "Ăn gì cũng được nhưng không quên",
+      "BỘ 3 SẮT, DHA, CANXI"
+    ]
+  },
+  "keywordPops": [
+    {
+      "text": "ÊM BỤNG KHÔNG TÁO",
+      "highlightWord": "KHÔNG TÁO",
+      "textPreset": "honey",
+      "atSec": 9.85,
+      "durationSec": 1.9,
+      "top": 1160,
+      "style": "clean-minimal",
+      "accentColor": "#FFE44D",
+      "baseFont": "Kanit-ExtraBoldItalic.ttf",
+      "highlightFont": "Kanit-Black.ttf"
+    }
+  ],
+  "sfx": [
+    {
+      "file": "whoosh_swish_clean.wav",
+      "atSec": 0.0,
+      "volume": 0.5
+    },
+    {
+      "file": "pop_bloop.wav",
+      "atSec": 0.6,
+      "volume": 0.54
+    },
+    {
+      "file": "ding_message.wav",
+      "atSec": 1.37,
+      "volume": 0.52
+    },
+    {
+      "file": "reveal_cute_pyui.wav",
+      "atSec": 6.6,
+      "volume": 0.52
+    },
+    {
+      "file": "pop_bloop.wav",
+      "atSec": 9.85,
+      "volume": 0.48
+    },
+    {
+      "file": "sparkle_magic.wav",
+      "atSec": 13.9,
+      "volume": 0.48
+    },
+    {
+      "file": "sparkle_magic.wav",
+      "atSec": 21.4,
+      "volume": 0.48
+    },
+    {
+      "file": "pop_bloop.wav",
+      "atSec": 24.85,
+      "volume": 0.52
+    },
+    {
+      "file": "ding_message.wav",
+      "atSec": 30.22,
+      "volume": 0.52
+    }
+  ],
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 4.5,
+      "footageSrc": "projects/me-bau/avisure-tap-cuoi/clips/img_9120.mp4",
+      "footageStartSec": 10.6,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "transitionIn": "none",
+      "label": "Hook Mẫu 4 (khớp hết câu 1: 0.00-4.36s)",
+      "collage": {
+        "layout": "grid-2x2",
+        "bgColor": "#14110B",
+        "positions": [
+          "50% 35%",
+          "50% 32%",
+          "50% 32%",
+          "50% 55%"
+        ],
+        "videos": [
+          {
+            "src": "projects/me-bau/avisure-tap-cuoi/clips/6bae0f7f23424498950bfa3b7fa8d293.mp4",
+            "startSec": 5.8,
+            "position": "50% 35%"
+          },
+          {
+            "src": "projects/me-bau/avisure-tap-cuoi/clips/9ec981b59db54c64a1fa4796b2c09746.mp4",
+            "startSec": 48.0,
+            "position": "50% 32%"
+          },
+          {
+            "src": "projects/me-bau/avisure-tap-cuoi/clips/a2c25f5a95d745a0998bf40446c9df90.mp4",
+            "startSec": 26.5,
+            "position": "50% 32%"
+          },
+          {
+            "src": "projects/me-bau/avisure-tap-cuoi/clips/img_9120.mp4",
+            "startSec": 10.6,
+            "position": "50% 55%"
+          }
+        ]
+      }
+    },
+    {
+      "startSec": 4.5,
+      "endSec": 6.55,
+      "footageSrc": "projects/me-bau/avisure-tap-cuoi/clips/6bae0f7f23424498950bfa3b7fa8d293.mp4",
+      "footageStartSec": 2.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "whip-left",
+      "transitionFrames": 8,
+      "transitionSfx": "whoosh_whip.wav",
+      "transitionSfxVolume": 0.26,
+      "label": "Giơ điện thoại 08:56 sáng (trống chữ)"
+    },
+    {
+      "startSec": 6.55,
+      "endSec": 9.65,
+      "footageSrc": "projects/me-bau/avisure-tap-cuoi/clips/6bae0f7f23424498950bfa3b7fa8d293.mp4",
+      "footageStartSec": 6.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "focus-zoom",
+      "focusOrigin": [
+        50,
+        48
+      ],
+      "transitionIn": "none",
+      "label": "Hộp đỏ Sắt hữu cơ Safoli",
+      "callout": {
+        "mainLine": "SẮT HỮU CƠ SAFOLI",
+        "subLine": "8h56 sáng, êm bụng dễ hấp thu",
+        "highlightWord": "SAFOLI",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 220,
+        "preset": "A",
+        "styleVariant": "clean-minimal",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf"
+      }
+    },
+    {
+      "startSec": 9.65,
+      "endSec": 12.15,
+      "footageSrc": "projects/me-bau/avisure-tap-cuoi/clips/6bae0f7f23424498950bfa3b7fa8d293.mp4",
+      "footageStartSec": 36.4,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "none",
+      "label": "Uống sắt + KeywordPop êm bụng không táo"
+    },
+    {
+      "startSec": 12.15,
+      "endSec": 13.85,
+      "footageSrc": "projects/me-bau/avisure-tap-cuoi/clips/9ec981b59db54c64a1fa4796b2c09746.mp4",
+      "footageStartSec": 17.8,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "whip-right",
+      "transitionFrames": 8,
+      "transitionSfx": "whoosh_whip.wav",
+      "transitionSfxVolume": 0.26,
+      "label": "Giơ điện thoại 12:11 trưa (trống chữ)"
+    },
+    {
+      "startSec": 13.85,
+      "endSec": 18.0,
+      "footageSrc": "projects/me-bau/avisure-tap-cuoi/clips/9ec981b59db54c64a1fa4796b2c09746.mp4",
+      "footageStartSec": 49.0,
+      "footageVolume": 0.0,
+      "cameraMotion": "focus-zoom",
+      "focusOrigin": [
+        50,
+        48
+      ],
+      "transitionIn": "none",
+      "label": "Hộp xanh + 3 vỉ Canxi hữu cơ Hi-Cal",
+      "callout": {
+        "mainLine": "CANXI HỮU CƠ HI-CAL",
+        "subLine": "12h11 trưa, tách giờ sắt đỡ chuột rút",
+        "highlightWord": "HI-CAL",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 220,
+        "preset": "B",
+        "styleVariant": "clean-minimal",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf"
+      }
+    },
+    {
+      "startSec": 18.0,
+      "endSec": 19.75,
+      "footageSrc": "projects/me-bau/avisure-tap-cuoi/clips/9ec981b59db54c64a1fa4796b2c09746.mp4",
+      "footageStartSec": 88.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.03,
+      "transitionIn": "none",
+      "label": "Uống Canxi (trống chữ)"
+    },
+    {
+      "startSec": 19.75,
+      "endSec": 21.35,
+      "footageSrc": "projects/me-bau/avisure-tap-cuoi/clips/a2c25f5a95d745a0998bf40446c9df90.mp4",
+      "footageStartSec": 3.9,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.04,
+      "transitionIn": "whip-left",
+      "transitionFrames": 8,
+      "transitionSfx": "whoosh_whip.wav",
+      "transitionSfxVolume": 0.26,
+      "label": "Giơ điện thoại 17:40 chiều (trống chữ)"
+    },
+    {
+      "startSec": 21.35,
+      "endSec": 24.05,
+      "footageSrc": "projects/me-bau/avisure-tap-cuoi/clips/a2c25f5a95d745a0998bf40446c9df90.mp4",
+      "footageStartSec": 26.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "breathing",
+      "transitionIn": "none",
+      "label": "Cầm hộp vàng + vỉ Avisure DHA bầu",
+      "callout": {
+        "mainLine": "AVISURE DHA BẦU",
+        "subLine": "17h40 chiều, trí não và thị lực",
+        "highlightWord": "DHA BẦU",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 220,
+        "preset": "A",
+        "styleVariant": "clean-minimal",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf"
+      }
+    },
+    {
+      "startSec": 24.05,
+      "endSec": 27.85,
+      "footageSrc": "projects/me-bau/avisure-tap-cuoi/clips/a2c25f5a95d745a0998bf40446c9df90.mp4",
+      "footageStartSec": 41.2,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.0,
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 6,
+      "label": "Viên mềm DHA (Tracking 3D)",
+      "pointerCallout": {
+        "label": "Viên mềm dễ nuốt",
+        "targetX": 475,
+        "targetY": 775,
+        "labelX": 300,
+        "labelY": 440,
+        "followLabelOffset": [
+          -140,
+          -330
+        ],
+        "minimal": true,
+        "enable3D": true,
+        "delayFrames": 0,
+        "targetTrack": [
+          {
+            "t": 0.0,
+            "x": 462.4,
+            "y": 983.0,
+            "v": 0
+          },
+          {
+            "t": 0.067,
+            "x": 463.2,
+            "y": 981.5,
+            "v": 0
+          },
+          {
+            "t": 0.133,
+            "x": 463.5,
+            "y": 979.5,
+            "v": 0
+          },
+          {
+            "t": 0.2,
+            "x": 462.9,
+            "y": 977.8,
+            "v": 0
+          },
+          {
+            "t": 0.267,
+            "x": 462.0,
+            "y": 978.5,
+            "v": 0
+          },
+          {
+            "t": 0.333,
+            "x": 459.8,
+            "y": 979.7,
+            "v": 0
+          },
+          {
+            "t": 0.4,
+            "x": 457.5,
+            "y": 981.4,
+            "v": 0
+          },
+          {
+            "t": 0.467,
+            "x": 453.7,
+            "y": 983.4,
+            "v": 0
+          },
+          {
+            "t": 0.533,
+            "x": 446.9,
+            "y": 983.1,
+            "v": 0
+          },
+          {
+            "t": 0.6,
+            "x": 437.8,
+            "y": 980.2,
+            "v": 0
+          },
+          {
+            "t": 0.667,
+            "x": 427.9,
+            "y": 967.4,
+            "v": 0
+          },
+          {
+            "t": 0.733,
+            "x": 420.6,
+            "y": 905.3,
+            "v": 0
+          },
+          {
+            "t": 0.8,
+            "x": 416.4,
+            "y": 833.9,
+            "v": 1
+          },
+          {
+            "t": 0.867,
+            "x": 423.4,
+            "y": 788.8,
+            "v": 1
+          },
+          {
+            "t": 0.933,
+            "x": 450.7,
+            "y": 773.2,
+            "v": 1
+          },
+          {
+            "t": 1.0,
+            "x": 474.1,
+            "y": 774.5,
+            "v": 1
+          },
+          {
+            "t": 1.067,
+            "x": 487.3,
+            "y": 777.9,
+            "v": 1
+          },
+          {
+            "t": 1.133,
+            "x": 492.2,
+            "y": 782.2,
+            "v": 1
+          },
+          {
+            "t": 1.2,
+            "x": 493.5,
+            "y": 783.9,
+            "v": 1
+          },
+          {
+            "t": 1.267,
+            "x": 493.2,
+            "y": 783.7,
+            "v": 1
+          },
+          {
+            "t": 1.333,
+            "x": 490.0,
+            "y": 782.8,
+            "v": 1
+          },
+          {
+            "t": 1.4,
+            "x": 486.0,
+            "y": 780.9,
+            "v": 1
+          },
+          {
+            "t": 1.467,
+            "x": 478.1,
+            "y": 777.5,
+            "v": 1
+          },
+          {
+            "t": 1.533,
+            "x": 466.7,
+            "y": 770.7,
+            "v": 1
+          },
+          {
+            "t": 1.6,
+            "x": 459.8,
+            "y": 764.1,
+            "v": 1
+          },
+          {
+            "t": 1.667,
+            "x": 454.8,
+            "y": 763.3,
+            "v": 1
+          },
+          {
+            "t": 1.733,
+            "x": 444.3,
+            "y": 765.5,
+            "v": 1
+          },
+          {
+            "t": 1.8,
+            "x": 435.9,
+            "y": 770.3,
+            "v": 1
+          },
+          {
+            "t": 1.867,
+            "x": 440.7,
+            "y": 776.6,
+            "v": 1
+          },
+          {
+            "t": 1.933,
+            "x": 450.9,
+            "y": 781.3,
+            "v": 1
+          },
+          {
+            "t": 2.0,
+            "x": 459.2,
+            "y": 784.4,
+            "v": 1
+          },
+          {
+            "t": 2.067,
+            "x": 462.9,
+            "y": 786.6,
+            "v": 1
+          },
+          {
+            "t": 2.133,
+            "x": 465.2,
+            "y": 793.4,
+            "v": 1
+          },
+          {
+            "t": 2.2,
+            "x": 475.5,
+            "y": 809.3,
+            "v": 1
+          },
+          {
+            "t": 2.267,
+            "x": 486.2,
+            "y": 834.4,
+            "v": 0
+          },
+          {
+            "t": 2.333,
+            "x": 496.2,
+            "y": 856.8,
+            "v": 0
+          },
+          {
+            "t": 2.4,
+            "x": 515.8,
+            "y": 874.2,
+            "v": 0
+          },
+          {
+            "t": 2.467,
+            "x": 526.2,
+            "y": 885.6,
+            "v": 0
+          },
+          {
+            "t": 2.533,
+            "x": 529.2,
+            "y": 895.4,
+            "v": 0
+          },
+          {
+            "t": 2.6,
+            "x": 527.9,
+            "y": 899.2,
+            "v": 0
+          },
+          {
+            "t": 2.667,
+            "x": 525.2,
+            "y": 896.7,
+            "v": 0
+          },
+          {
+            "t": 2.733,
+            "x": 519.8,
+            "y": 893.4,
+            "v": 0
+          },
+          {
+            "t": 2.8,
+            "x": 505.0,
+            "y": 894.8,
+            "v": 0
+          },
+          {
+            "t": 2.867,
+            "x": 489.5,
+            "y": 907.1,
+            "v": 0
+          },
+          {
+            "t": 2.933,
+            "x": 486.4,
+            "y": 916.5,
+            "v": 0
+          },
+          {
+            "t": 3.0,
+            "x": 490.0,
+            "y": 913.9,
+            "v": 0
+          },
+          {
+            "t": 3.067,
+            "x": 505.3,
+            "y": 903.0,
+            "v": 0
+          },
+          {
+            "t": 3.133,
+            "x": 519.8,
+            "y": 894.5,
+            "v": 0
+          },
+          {
+            "t": 3.2,
+            "x": 529.1,
+            "y": 891.6,
+            "v": 0
+          },
+          {
+            "t": 3.267,
+            "x": 533.8,
+            "y": 893.7,
+            "v": 0
+          },
+          {
+            "t": 3.333,
+            "x": 535.4,
+            "y": 897.6,
+            "v": 0
+          },
+          {
+            "t": 3.4,
+            "x": 534.9,
+            "y": 898.8,
+            "v": 0
+          },
+          {
+            "t": 3.467,
+            "x": 532.3,
+            "y": 898.2,
+            "v": 0
+          },
+          {
+            "t": 3.533,
+            "x": 528.1,
+            "y": 901.2,
+            "v": 0
+          },
+          {
+            "t": 3.6,
+            "x": 510.7,
+            "y": 895.7,
+            "v": 0
+          },
+          {
+            "t": 3.667,
+            "x": 498.1,
+            "y": 888.1,
+            "v": 0
+          },
+          {
+            "t": 3.733,
+            "x": 498.1,
+            "y": 888.1,
+            "v": 0
+          },
+          {
+            "t": 3.8,
+            "x": 498.1,
+            "y": 888.1,
+            "v": 0
+          }
+        ]
+      }
+    },
+    {
+      "startSec": 27.85,
+      "endSec": 30.22,
+      "footageSrc": "projects/me-bau/avisure-tap-cuoi/clips/img_9120.mp4",
+      "footageStartSec": 8.1,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.0,
+      "zoomTo": 1.03,
+      "transitionIn": "cross-dissolve",
+      "transitionFrames": 6,
+      "label": "Trọn bộ 3 hộp nằm yên trên thảm (trống chữ)"
+    },
+    {
+      "startSec": 30.22,
+      "endSec": 33.4,
+      "footageSrc": "projects/me-bau/avisure-tap-cuoi/clips/img_9120.mp4",
+      "footageStartSec": 10.47,
+      "footageVolume": 0.0,
+      "cameraMotion": "linear",
+      "zoomFrom": 1.03,
+      "zoomTo": 1.07,
+      "transitionIn": "none",
+      "label": "CTA + Nút giỏ hàng trên nền trọn 3 hộp (từ 30.22s)",
+      "callout": {
+        "mainLine": "MẤY MOM BẦU TUẦN MẤY?",
+        "subLine": "Bình luận bên dưới cho tui biết nha!",
+        "highlightWord": "TUẦN MẤY?",
+        "textPreset": "honey",
+        "align": "center",
+        "top": 210,
+        "preset": "A",
+        "styleVariant": "clean-minimal",
+        "showCartBadge": true,
+        "cartLabel": "Tham khảo bộ 3 Avisure góc trái ↙",
+        "accentColor": "#FFE44D",
+        "baseFont": "BeVietnamPro-Bold.ttf",
+        "highlightFont": "Kanit-Black.ttf"
+      }
+    }
+  ]
+}
